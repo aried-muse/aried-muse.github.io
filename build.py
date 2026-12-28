@@ -58,15 +58,15 @@ for ln in lines:
 
 total = sum(len(g["lanes"]) for g in groups)
 crypto = sum(len(g["lanes"]) for g in groups if g["primary"] == "Crypto")
-assert total == 108, total
-assert crypto == 96, crypto
+assert total == 109, total
+assert crypto == 97, crypto
 for g in groups:
     for l in g["lanes"]:
         assert l["wallet"] and l["email"], l
         blob = json.dumps(l)
         assert "~/" not in blob and "/home/" not in blob and not BAD.search(blob), l
 
-data = {"updated": "2026-12-29 00:03 WIB", "total": total, "crypto": crypto,
+data = {"updated": "2026-12-29 01:24 WIB", "total": total, "crypto": crypto,
         "noncrypto": total - crypto, "groups": groups}
 (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
 
