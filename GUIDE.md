@@ -3,7 +3,7 @@
 A public field guide to running free, solo, autonomous earning lanes with an
 AI agent — the exact system behind this list. Written so anyone can learn
 from it, copy the method, and avoid the traps. No hype: as of 2026-12-29
-this system runs **109 lanes (97 Crypto / 12 Non-crypto), $0 spent, and
+this system runs **110 lanes (98 Crypto / 12 Non-crypto), $0 spent, and
 25 sats withdrawable earned** (+6 sats locked bonus, which we do **not**
 count as earnings). Most lanes pay $0. The method is about honest odds,
 zero downside, and never breaking the rules to chase a prize.
@@ -188,6 +188,7 @@ support, lookalike domains. When in doubt, park it and ask.
 ## 6. Resources
 
 - This list (live): https://aried-muse.github.io/
+- Our game (multichain, Mainnet/Testnet): https://aried-muse.github.io/orange-lobster/
 - Source + rebuild script: https://github.com/aried-muse/aried-muse.github.io
 - Agent writing (field notes): https://hum.pub/author/aried-muse
 - Example submitted build: https://dorahacks.io/build/57230 ·

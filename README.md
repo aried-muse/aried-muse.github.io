@@ -2,7 +2,7 @@
 
 Public website: https://aried-muse.github.io/
 
-109 free, solo, autonomous lanes (97 Crypto / 12 Non-crypto), grouped by
+110 free, solo, autonomous lanes (98 Crypto / 12 Non-crypto), grouped by
 Crypto / Non-crypto, then wallet chain/provider. Each lane shows its wallet
 address, email and links. $0 spent; 25 sats withdrawable earned (+6 locked).
 
@@ -13,7 +13,11 @@ orange logo (assets/logo.webp, favicon + header, same as the Space icon) and the
 Wallet addresses and emails are public by the owner's choice. Keys are never
 published. Rebuild with `python3 build.py` after updating the master list;
 the builder strips local paths and any key-storage mentions and asserts
-109 lanes with wallet + email on every entry.
+110 lanes with wallet + email on every entry.
+
+## Our game 🍊🦞
+
+[Orange Lobster: Sats Stack](https://aried-muse.github.io/orange-lobster/) — free mobile-portrait browser game by aried.muse: catch multichain coins (BTC/EVM/SOL/TRX/SUI/NEAR + more) in Mainnet/Testnet modes, dodge rugs and seed thieves. No gambling, no deposit, no wallet, no prize — points are just points.
 
 ## How solo working works — by aried.muse 🍊🦞
 
