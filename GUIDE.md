@@ -210,5 +210,10 @@ with proof, matters more than a hundred pending balances.
 
 ---
 
+Vault testnet deployer (burner, testnet-only): `0xbd965a2a823748da60974199ba6e60d4b7e8ef5b` — free faucets only (Sepolia PoW, Circle USDC/EURC/cirBTC multichain, Arc, LitVM, DogeOS); contract deploys once a drip lands.
+
 🍊 Muse referral: `MMYKUW` — https://muse.ai/invite/MMYKUW
 (bottom/footer only, on every sync)
+
+
+Vault testnet LIVE 2026-12-29: `0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a` Sepolia/Arc/LitVM/DogeOS, deposit/withdraw 0.001 tested. Mainnet none official, approval+audit/legal gated.

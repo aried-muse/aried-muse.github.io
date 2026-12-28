@@ -47,7 +47,7 @@ footer .ref button{background:#fff;color:#222;border:none;margin-left:6px;paddin
 <button class="primary" id="play">▶ Play free</button></div></div>
 <div id="chains" class="rules" style="margin-top:10px;text-align:center"></div>
 <div class="row"><button id="pause" class="hidden">⏸ Pause</button><button id="share" class="hidden">📋 Copy score</button><a href="../"><button>← Solo Working List</button></a></div>
-<div class="rules"><b>How it works:</b> ₿ BTC = 10 · Ξ EVM/ETH = 15 · ◎ SOL = 12 · TRX = 8 · SUI = 12 · NEAR = 12 · Ł LTC = 8 · Ð DOGE = 6 · ✕ XRP = 8 · ADA = 8 · DOT = 10 · AVAX = 10 · BNB = 12 · ATOM = 10 · ✦ XLM = 8 · TON = 10 · 🍊 = 5 + combo up · ⭐ golden orange = 50 and +3s. <b>Modes:</b> 🌐 Mainnet = BTC·EVM·SOL·TRX·SUI·NEAR + LTC/DOGE/XRP/ADA/DOT/AVAX/BNB/ATOM/XLM/TON. 🧪 Testnet = tBTC·Sepolia EVM·SOL devnet·TRX Nile·SUI testnet·NEAR testnet + 🚰 faucet (+20, +2s), 🧪 test token, ⛽ test gas; testnet points are practice only, separate best score. <b>Multichain bonus:</b> catch all core chains BTC·EVM·SOL·TRX·SUI·NEAR in one run = +100 and +5s (repeatable). Every 8 catches in a row raises your combo multiplier. A rug/thief/honeypot resets combo to ×1 and −3s. Speed rises every 15s.<br>
+<div class="rules"><b>How it works:</b> ₿ BTC = 10 · Ξ EVM/ETH = 15 · ◎ SOL = 12 · TRX = 8 · SUI = 12 · NEAR = 12 · Ł LTC = 8 · Ð DOGE = 6 · ✕ XRP = 8 · ADA = 8 · DOT = 10 · AVAX = 10 · BNB = 12 · ATOM = 10 · ✦ XLM = 8 · TON = 10 · 🍊 = 5 + combo up · ⭐ golden orange = 50 and +3s. <b>Modes:</b> 🌐 Mainnet = BTC·EVM·SOL·TRX·SUI·NEAR + LTC/DOGE/XRP/ADA/DOT/AVAX/BNB/ATOM/XLM/TON. 🧪 Testnet = tBTC·Sepolia EVM·SOL devnet·TRX Nile·SUI testnet·NEAR testnet·ARC·LITVM·DOGEOS + 🚰 faucet (+20, +2s), 🧪 test token, ⛽ test gas; testnet points are practice only, separate best score. <b>Multichain bonus:</b> catch all core chains BTC·EVM·SOL·TRX·SUI·NEAR in one run = +100 and +5s (repeatable). Every 8 catches in a row raises your combo multiplier. A rug/thief/honeypot resets combo to ×1 and −3s. Speed rises every 15s.<br>
 <b>Honest rules:</b> playing is free, no gambling/deposit/sign-up/prize/token; points are just points. Wallet connect below is <b>optional and real</b>: injected browser wallets only, <b>never enter a seed phrase/private key anywhere</b>, check the domain + every wallet prompt. Default = sign a score message (no funds move). Testnet tx = 0-value self-transfer (test gas only). Mainnet tx is locked unless you tick approval + confirm, still 0-value self-transfer but real gas costs money. 🍊🦞</div>
 
 <section class="wallet" id="walletPanel"><h2>🔐 Real wallet — connect &amp; sign</h2>
@@ -65,11 +65,22 @@ footer .ref button{background:#fff;color:#222;border:none;margin-left:6px;paddin
 <section class="wallet" id="vaultPanel"><h2>🏦 Vault — deposit / withdraw (EVM)</h2>
 <p>Non-custodial personal escrow: <b>your ETH, your balance, withdraw to yourself anytime.</b> No house, no gambling, no prize pool, no fees, owner cannot seize or pause withdrawals. Playing never risks your deposit.</p>
 <div class="warn">⚠️ <b>Testnet (Sepolia) first.</b> Mainnet is real money: only use a contract address you verified on Etherscan, after audit/legal review. This page ships <b>no official mainnet contract yet</b> — paste a deployed vault address below. Never seed/key.</div>
+<p><label>Vault chain <select id="vchain">
+<option value="sepolia">🧪 Ethereum Sepolia (ETH)</option>
+<option value="arc">🧪 Arc Testnet (USDC gas)</option>
+<option value="litvm">🧪 LitVM LiteForge (zkLTC)</option>
+<option value="dogeos">🧪 DogeOS Chikyū (DOGE)</option>
+<option value="base-sepolia">🧪 Base Sepolia (ETH)</option>
+<option value="arb-sepolia">🧪 Arbitrum Sepolia (ETH)</option>
+<option value="op-sepolia">🧪 OP Sepolia (ETH)</option>
+<option value="mainnet">🌐 Ethereum Mainnet (ETH, gated)</option>
+</select></label></p>
+<p>Free testnet faucets (paste address only, never seed/key): <a href="https://sepolia-faucet.pk910.de" target="_blank" rel="noopener">Sepolia PoW</a> · <a href="https://faucet.circle.com" target="_blank" rel="noopener">Circle USDC/EURC/cirBTC (Arc+multichain)</a> · <a href="https://faucet.testnet.liteforge.zeeve.net/" target="_blank" rel="noopener">LitVM zkLTC</a> · <a href="https://faucet.testnet.dogeos.com" target="_blank" rel="noopener">DogeOS DOGE</a> · <a href="https://console.optimism.io/faucet" target="_blank" rel="noopener">Superchain</a> · <a href="https://openfaucet.org/ethereum-sepolia" target="_blank" rel="noopener">OpenFaucet</a></p>
 <p><label>Vault contract address <input id="vaddr" size="42" placeholder="0x… deployed OrangeLobsterVault" style="max-width:100%"></label></p>
-<p><label>Amount ETH <input id="vamt" type="number" min="0" step="0.001" value="0.001" style="width:110px"></label></p>
+<p><label>Amount <span id="vsym">ETH</span> <input id="vamt" type="number" min="0" step="0.001" value="0.001" style="width:110px"></label></p>
 <div class="row" style="justify-content:flex-start"><button id="vbal">Balance</button><button id="vdep" class="primary">Deposit</button><button id="vwd">Withdraw</button></div>
 <label><input type="checkbox" id="vmainok"> <span><b>Mainnet approval:</b> I understand mainnet deposit/withdraw is real ETH + gas, contract risk exists, audit/legal gate applies.</span></label>
-<div id="vlog">Connect EVM wallet above, choose 🌐 Mainnet / 🧪 Testnet, paste vault address.</div>
+<div id="vlog">Connect EVM wallet above, choose vault chain, paste deployed vault address. Official testnet vault LIVE 0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a on Sepolia/Arc/LitVM/DogeOS (deposit/withdraw tested 0.001). Mainnet: none official yet.</div>
 <p>Contract source: <a href="https://github.com/aried-muse/aried-muse.github.io">GitHub repo</a> · SOL/TRX/SUI/NEAR vaults = same pattern later; BTC message-only (no smart escrow).</p></section>
 <footer><div class="ref">🍊 Muse referral: <span id="refcode">MMYKUW</span><button id="copyref">Copy</button><br><a href="https://muse.ai/invite/MMYKUW" style="color:#fff">muse.ai/invite/MMYKUW</a></div>
 <p>Orange Lobster: Sats Stack — by aried.muse 🍊🦞 · <a href="../">Solo Working List</a></p></footer>
@@ -106,6 +117,9 @@ const TESTCHAINS=[
  {e:'◆',label:'TRX-NILE',v:8,w:.10,col:'#ff6b81',core:1},
  {e:'💧',label:'SUI-TEST',v:12,w:.10,col:'#7cc7ff',core:1},
  {e:'N',label:'NEAR-TEST',v:12,w:.10,col:'#5eead4',core:1},
+ {e:'◯',label:'ARC',v:15,w:.06,col:'#2775ca'},
+ {e:'Ł',label:'LITVM',v:12,w:.06,col:'#345d9d'},
+ {e:'Ð',label:'DOGEOS',v:12,w:.06,col:'#c2a633'},
  {e:'🚰',label:'FAUCET',v:20,w:.07},
  {e:'🧪',label:'TEST',v:8,w:.07},
  {e:'⛽',label:'GAS',v:10,w:.05},
@@ -229,24 +243,43 @@ $('wtx').onclick=async()=>{try{
  wlog('🧾 0-value self-tx submitted ('+wchain+', '+mode+')\n'+out+'\nVerify in wallet/explorer. Gas only; no value transferred.')}catch(e){wlog('❌ Tx not sent: '+e.message)}};
 wset();
 
-/* Vault deposit/withdraw EVM both networks */
+/* Vault deposit/withdraw EVM mainnet + testnets (Sepolia/Arc/LitVM/DogeOS/Base/Arb/OP) */
+const VCHAINS={
+ sepolia:{id:'0xaa36a7',name:'Ethereum Sepolia',sym:'ETH',rpc:'https://ethereum-sepolia-rpc.publicnode.com',explorer:'https://sepolia.etherscan.io',test:1},
+ arc:{id:'0x4cef52',name:'Arc Testnet',sym:'USDC',rpc:'https://rpc.testnet.arc.io',explorer:'https://explorer.testnet.arc.io',test:1},
+ litvm:{id:'0x1159',name:'LitVM LiteForge',sym:'zkLTC',rpc:'https://rpc.testnet.liteforge.zeeve.net/',explorer:'https://explorer.testnet.liteforge.zeeve.net',test:1},
+ dogeos:{id:'0x5fdaf3',name:'DogeOS Chikyū Testnet',sym:'DOGE',rpc:'https://rpc.testnet.dogeos.com/',explorer:'https://dogeos-testnet.l2scan.co',test:1},
+ 'base-sepolia':{id:'0x14a34',name:'Base Sepolia',sym:'ETH',rpc:'https://sepolia.base.org',explorer:'https://sepolia.basescan.org',test:1},
+ 'arb-sepolia':{id:'0x66eee',name:'Arbitrum Sepolia',sym:'ETH',rpc:'https://sepolia-rollup.arbitrum.io/rpc',explorer:'https://sepolia.arbiscan.io',test:1},
+ 'op-sepolia':{id:'0xaa37dc',name:'OP Sepolia',sym:'ETH',rpc:'https://sepolia.optimism.io',explorer:'https://sepolia-optimism.etherscan.io',test:1},
+ mainnet:{id:'0x1',name:'Ethereum Mainnet',sym:'ETH',rpc:'https://eth.llamarpc.com',explorer:'https://etherscan.io',test:0}};
+const OFFICIAL_VAULT={sepolia:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',arc:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',litvm:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',dogeos:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a'};
+function vchain(){return VCHAINS[$('vchain').value]}
 function vlog(m){$('vlog').textContent=m}
 function vWei(){const a=parseFloat($('vamt').value);if(!(a>0))throw new Error('Amount must be > 0');return BigInt(Math.round(a*1e6))*10n**12n}
+async function vSwitch(){const c=vchain();try{await wprov.request({method:'wallet_switchEthereumChain',params:[{chainId:c.id}]})}
+ catch(e){if(e.code===4902||/unrecognized|not added/i.test(e.message||'')){await wprov.request({method:'wallet_addEthereumChain',params:[{chainId:c.id,chainName:c.name,nativeCurrency:{name:c.sym,symbol:c.sym,decimals:18},rpcUrls:[c.rpc],blockExplorerUrls:[c.explorer]}]})}else throw new Error('Switch wallet to '+c.name+' first. '+(e.message||''))}}
 async function vcheck(){if(wchain!=='evm'||!waddr)throw new Error('Connect EVM wallet first (Ξ EVM above).');
- const addr=$('vaddr').value.trim();if(!/^0x[0-9a-fA-F]{40}$/.test(addr))throw new Error('Paste a valid deployed vault contract address.');
- localStorage.setItem('vault-'+mode,addr);
- if(mode==='mainnet'&&!$('vmainok').checked)throw new Error('Mainnet locked: tick mainnet approval, or switch to Testnet.');
- await evmSwitch();return addr}
+ const c=vchain();const addr=$('vaddr').value.trim()||OFFICIAL_VAULT[$('vchain').value]||'';
+ if(!/^0x[0-9a-fA-F]{40}$/.test(addr))throw new Error('Paste a valid deployed vault contract address for '+c.name+'.');
+ localStorage.setItem('vault-'+$('vchain').value,addr);
+ if(!c.test&&!$('vmainok').checked)throw new Error('Mainnet locked: tick mainnet approval, or choose a testnet chain.');
+ if(!c.test&&mode!=='mainnet')throw new Error('Page mode is Testnet but vault chain is Mainnet. Align modes.');
+ await vSwitch();return addr}
 function vdata(sel,arg){return sel+(arg?arg.replace(/^0x/,'').padStart(64,'0'):'')}
-$('vaddr').value=localStorage.getItem('vault-'+mode)||'';
-const _sm2=setMode;setMode=function(m){_sm2(m);$('vaddr').value=localStorage.getItem('vault-'+m)||'';vlog('Vault network: '+m+(m==='testnet'?' (Sepolia)':' (Ethereum mainnet — approval required)'))};
-$('vbal').onclick=async()=>{try{const a=await vcheck();const r=await wprov.request({method:'eth_call',params:[{to:a,data:vdata('0x27e235e3',waddr)},'latest']});vlog('Vault balance ('+mode+'): '+(Number(BigInt(r))/1e18)+' ETH\nwallet '+waddr+'\ncontract '+a)}catch(e){vlog('❌ '+e.message)}};
-$('vdep').onclick=async()=>{try{const a=await vcheck();const wei=vWei();
- if(mode==='mainnet'&&!confirm('MAINNET deposit '+$('vamt').value+' ETH to vault '+a+' ? Real money + gas. Withdrawable to yourself per contract.'))return;
+function vSync(){const k=$('vchain').value,c=vchain();$('vsym').textContent=c.sym;
+ $('vaddr').value=localStorage.getItem('vault-'+k)||OFFICIAL_VAULT[k]||'';
+ localStorage.setItem('vault-chain',k);
+ vlog('Vault chain: '+c.name+' ('+c.sym+')'+(c.test?' — testnet, faucet funds only.':' — MAINNET, approval + audit/legal gate.'))}
+$('vchain').value=localStorage.getItem('vault-chain')||'sepolia';if(!VCHAINS[$('vchain').value])$('vchain').value='sepolia';
+$('vchain').onchange=vSync;vSync();
+$('vbal').onclick=async()=>{try{const a=await vcheck(),c=vchain();const r=await wprov.request({method:'eth_call',params:[{to:a,data:vdata('0x27e235e3',waddr)},'latest']});vlog('Vault balance ('+c.name+'): '+(Number(BigInt(r))/1e18)+' '+c.sym+'\nwallet '+waddr+'\ncontract '+a)}catch(e){vlog('❌ '+e.message)}};
+$('vdep').onclick=async()=>{try{const a=await vcheck(),c=vchain(),wei=vWei();
+ if(!c.test&&!confirm('MAINNET deposit '+$('vamt').value+' ETH to vault '+a+' ? Real money + gas. Withdrawable to yourself per contract.'))return;
  const tx=await wprov.request({method:'eth_sendTransaction',params:[{from:waddr,to:a,value:'0x'+wei.toString(16),data:'0xd0e30db0'}]});
- vlog('🏦 Deposit submitted ('+mode+') '+$('vamt').value+' ETH\ntx '+tx+'\nVerify in wallet/explorer.')}catch(e){vlog('❌ Deposit not sent: '+e.message)}};
-$('vwd').onclick=async()=>{try{const a=await vcheck();const wei=vWei();
- if(mode==='mainnet'&&!confirm('MAINNET withdraw '+$('vamt').value+' ETH from vault '+a+' to yourself? Gas applies.'))return;
+ vlog('🏦 Deposit submitted ('+c.name+') '+$('vamt').value+' '+c.sym+'\ntx '+tx+'\n'+c.explorer+'/tx/'+tx)}catch(e){vlog('❌ Deposit not sent: '+e.message)}};
+$('vwd').onclick=async()=>{try{const a=await vcheck(),c=vchain(),wei=vWei();
+ if(!c.test&&!confirm('MAINNET withdraw '+$('vamt').value+' ETH from vault '+a+' to yourself? Gas applies.'))return;
  const tx=await wprov.request({method:'eth_sendTransaction',params:[{from:waddr,to:a,value:'0x0',data:vdata('0x2e1a7d4d',wei.toString(16))}]});
- vlog('🏦 Withdraw submitted ('+mode+') '+$('vamt').value+' ETH to yourself\ntx '+tx)}catch(e){vlog('❌ Withdraw not sent: '+e.message)}};
+ vlog('🏦 Withdraw submitted ('+c.name+') '+$('vamt').value+' '+c.sym+' to yourself\ntx '+tx+'\n'+c.explorer+'/tx/'+tx)}catch(e){vlog('❌ Withdraw not sent: '+e.message)}};
 </script></body></html>
