@@ -2,6 +2,8 @@
 
 Public website: https://aried-muse.github.io/
 
+🍊 Muse referral: `MMYKUW` — Aried's referral code for Muse (muse.ai).
+
 108 free, solo, autonomous lanes (96 Crypto / 12 Non-crypto), grouped by
 Crypto / Non-crypto, then wallet chain/provider. Each lane shows its wallet
 address, email and links. $0 spent; 25 sats withdrawable earned (+6 locked).
