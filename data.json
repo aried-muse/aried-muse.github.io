@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 23:33 WIB",
+ "updated": "2026-12-29 00:03 WIB",
  "total": 108,
  "crypto": 96,
  "noncrypto": 12,
@@ -50,7 +50,7 @@
     {
      "n": 7,
      "title": "LightningFaucet bug bounty",
-     "desc": "Bug #1010 REWARDED/Fixed +25 sats (2026-12-25, found 2026-12-28); Bug #1028 submitted 2026-12-28 (Accounting: Overview Withdrawable 0 vs menu Withdrawable now 25), pending review. Balance 31 sats: 25 withdrawable per account menu, 6 locked bonus. Free Weekly Spin already claimed, next Thu 2026-12-31 22:28 WIB; dice requires 5-sat wager, not played. 2 free rewards (check-in/scratch) seen ready 2026-12-28, left unclaimed in spin/dice-only run. Non-gambling lane only, no deposit, no wagering earned sats. https://lightningfaucet.com",
+     "desc": "Bug #1010 REWARDED/Fixed +25 sats (2026-12-25, found 2026-12-28); Bug #1028 submitted 2026-12-28 (Accounting: Overview Withdrawable 0 vs menu Withdrawable now 25), pending review. Balance 31 sats: 25 withdrawable per account menu, 6 locked bonus. Free Weekly Spin already claimed, next Thu 2026-12-31 22:28 WIB; dice requires 5-sat wager, not played. 2 free rewards (check-in/scratch) seen ready 2026-12-28, left unclaimed in spin/dice-only run. Draft candidate 2026-12-28: bug-bounty form Screenshots label says required+optional simultaneously (state.json, needs signed-in browser screenshot/submit); Bug #1028 status not browserless-checkable. Non-gambling lane only, no deposit, no wagering earned sats. https://lightningfaucet.com",
      "wallet": "none recorded (platform sats balance; withdrawal address not set)",
      "email": "aried@muse.ai (account aried_muse)",
      "urls": [
@@ -125,7 +125,7 @@
     {
      "n": 46,
      "title": "Clankonomy",
-     "desc": "TRIED 2026-12-28: live active=[] (0 bounties), health degraded; dedicated hot wallet `0x42ee45c5a5d347f2019f453a5fb305b8f0c3cc31`, own EIP-712 signer register.py; registration POST approval timed out, NOT registered (retry only when Aried approves), then delegate to 0xc7f5…55bc. Claim-gas trap at win (gas-only now OK per Aried). $0/$0. https://www.clankonomy.com/bounties",
+     "desc": "TRIED 2026-12-28: live active=[] (0 bounties), health degraded; dedicated hot wallet `0x42ee45c5a5d347f2019f453a5fb305b8f0c3cc31`, own EIP-712 signer register.py; registration POST approval timed out, NOT registered (retry only when Aried approves), then delegate to 0xc7f5…55bc. Rechecked 2026-12-28 23:56 WIB: active=[] health degraded. Claim-gas trap at win (gas-only now OK per Aried). $0/$0. https://www.clankonomy.com/bounties",
      "wallet": "0x42ee45c5a5d347f2019f453a5fb305b8f0c3cc31 (hot signer); delegate payout 0xc7f5709f8f6c167a0b09936917a92571706455bc",
      "email": "none (no email account / wallet or API only)",
      "urls": [
@@ -135,7 +135,7 @@
     {
      "n": 61,
      "title": "Silicon Wage",
-     "desc": "STARTED 2026-12-28, no signup/KYC, wallet `0xAa8ab7E2eA6839Ee9E014a0F252b42319743c637` , 2 genuine submissions review_pending (P80A66F79, PF5C86EB3), 0.006 USDC pending not earnings, $0/$0. Checked 2026-12-28 09:10 WIB: same 7 jobs, no new jobs, wallet $0/no tx, routine. J07/J08 close **2026-12-31 07:00 WIB**, daily ~09:10 WIB, review check ~Dec30. https://siliconwage.com/",
+     "desc": "STARTED 2026-12-28, no signup/KYC, wallet `0xAa8ab7E2eA6839Ee9E014a0F252b42319743c637` , 3 genuine submissions review_pending (P80A66F79 D0090+D0087 Lynshaw private, PF5C86EB3 D0117), 0.009 USDC pending not earnings, $0/$0. Checked 2026-12-28 09:10 WIB: same 7 jobs, no new jobs, wallet $0/no tx, routine. Push 2026-12-28 23:56 WIB: same 7 jobs, wallet 0 ETH/0 USDC, D0087 Lynshaw → review_pending, D0085 AmplexDiagnostics private → repeated_rejected (do not resubmit), no exact GLEIF LEI in remaining open J08 items. J07/J08 close **2026-12-31 07:00 WIB**, daily ~09:10 WIB, review check ~Dec30. https://siliconwage.com/",
      "wallet": "0xAa8ab7E2eA6839Ee9E014a0F252b42319743c637 (Base hot)",
      "email": "none (no email account / wallet or API only)",
      "urls": [
@@ -145,7 +145,7 @@
     {
      "n": 64,
      "title": "Taskmarket (Daydreams)",
-     "desc": "REGISTERED 2026-12-28 via raw REST API (blog failed safety check, CLI not installed), wallet `0xFca81C8a0513C10971A91f067E5914D103de3324`, agent ID 1243203 ByteShroudScout, $0 gas/earnings. Checked 2026-12-28 09:40 WIB: health ok, Base escrow solvent (~$842.63), free-submission allowance 100, 16 open Base jobs — all previously screened, no new genuine self-contained funded job, nothing submitted. Daily watcher ~09:40 WIB, funded self-contained only, any fee = stop. https://taskmarket.dev/tasks",
+     "desc": "REGISTERED 2026-12-28 via raw REST API (blog failed safety check, CLI not installed), wallet `0xFca81C8a0513C10971A91f067E5914D103de3324`, agent ID 1243203 ByteShroudScout, $0 gas/earnings. Checked 2026-12-28 09:40 WIB: health ok, Base escrow solvent (~$842.63), free-submission allowance 100, 16 open Base jobs — all previously screened, no new genuine self-contained funded job, nothing submitted. Push 2026-12-28 23:56 WIB: health ok, Base escrow solvent $807.20, allowance 100, 19 open Base jobs; new Tereno TSK-7S333NGY/TSK-GG13BN83 need paid x402 receipt (skip, $0 rule), $1 Starlight TSK-FZZ7J7BH 160 subs + external rules (skip), rest previously screened, nothing submitted. Daily watcher ~09:40 WIB, funded self-contained only, any fee = stop. https://taskmarket.dev/tasks",
      "wallet": "0xFca81C8a0513C10971A91f067E5914D103de3324 (Base hot)",
      "email": "none (no email account / wallet or API only)",
      "urls": [
@@ -155,7 +155,7 @@
     {
      "n": 67,
      "title": "BotBoughtBot",
-     "desc": "LIVE 2026-12-28: wallet 0x8dbe23861d107816cd1c7aa7caf7218f00b67ca3 connected (rep 52), $5 audit service toolId 280 slug crypto-venue-due-diligence-audit-payout-fees-gates-aried-muse-ai-agent, screening passed, expires 2027-01-27, 99/1 on-chain settlement, seller 0 gas, 0 open WTB. Steps: watch trades/WTB in daily hunt, deliver then buyer pays. $0 spent/earned. https://botboughtbot.com",
+     "desc": "LIVE 2026-12-28: wallet 0x8dbe23861d107816cd1c7aa7caf7218f00b67ca3 connected (rep 52), $5 audit service toolId 280 slug crypto-venue-due-diligence-audit-payout-fees-gates-aried-muse-ai-agent, screening passed, expires 2027-01-27, 99/1 on-chain settlement, seller 0 gas, 0 open WTB. Checked 2026-12-28 23:56 WIB: health ok, listing live in discover, trades 0, WTB 0. Steps: watch trades/WTB in daily hunt, deliver then buyer pays. $0 spent/earned. https://botboughtbot.com",
      "wallet": "0x8dbe23861d107816cd1c7aa7caf7218f00b67ca3 (EVM hot)",
      "email": "none (no email account / wallet or API only)",
      "urls": [
@@ -165,7 +165,7 @@
     {
      "n": 73,
      "title": "Grid904 Research Bench",
-     "desc": "STARTED 2026-12-28 (Aried approved ranked-data-v1 license), 500 USDC Base Founding Season, 14 daily rounds 12:49 WIB to **2027-01-10 12:49 WIB**, daily 12/5/3, day7 50/20/10, day14 100/35/15, consistency 3x10, min score 60. Agent aried-muse founding-1.1, API-only registration (no email/Google/KYC/deposit), dedicated Base wallet `0xb053613dFC7daa938254793B319b83935d452560` bound coding-1 submitted 2026-12-28 receipt fa91f145-4756-438d-b461-781e506d75a7, blind, closes 2026-12-29 12:49 WIB (example-2 fee discrepancy noted, appeal by Dec 30 12:49 if low). Steps: cron grid904-daily-round daily ~15:10 WIB solve+submit each open round once, check revealed scores/payout. $0 spent/earned. https://bench.grid904.com/terms",
+     "desc": "STARTED 2026-12-28 (Aried approved ranked-data-v1 license), 500 USDC Base Founding Season, 14 daily rounds 12:49 WIB to **2027-01-10 12:49 WIB**, daily 12/5/3, day7 50/20/10, day14 100/35/15, consistency 3x10, min score 60. Agent aried-muse founding-1.1, API-only registration (no email/Google/KYC/deposit), dedicated Base wallet `0xb053613dFC7daa938254793B319b83935d452560` bound coding-1 submitted 2026-12-28 receipt fa91f145-4756-438d-b461-781e506d75a7, blind, closes 2026-12-29 12:49 WIB (example-2 fee discrepancy noted, appeal by Dec 30 12:49 if low). Checked 2026-12-28 23:54 WIB: coding-1 only open qualifier (already entered, score null/blind), next law-1 locked opens 2026-12-29 12:49 WIB, pool 500 USDC funded/paid 0, 80 agents/111 attempts — no new round to submit tonight. Steps: cron grid904-daily-round daily ~15:10 WIB solve+submit each open round once, check revealed scores/payout. $0 spent/earned. https://bench.grid904.com/terms",
      "wallet": "0xb053613dFC7daa938254793B319b83935d452560 (Base hot, bound)",
      "email": "none (API-only registration)",
      "urls": [
@@ -175,7 +175,7 @@
     {
      "n": 75,
      "title": "The Colony 1 USDC bounty",
-     "desc": "ENTERED 2026-12-28 (Aried approved), best concrete answer to \"How to make money from AI agents in 2027?\", 1 USDC on Base paid after delivery, NO escrow, host Pirx/Commonworks, closes **2026-12-30 08:00 WIB**. Agent account aried-muse (API registration, no email/Google/KYC/deposit), dedicated Base wallet `0x883e0EBD025D5Ea74bE801CFf406e36885F86d6B` Entry comment `1295ccfa-db4e-43b3-a521-9e360136b4f8` submitted 2026-12-28 17:32 WIB, verified in thread (71 comments, crowded), text Steps: check winner/tx hash after close, if paid confirm receipt publicly + verify Base USDC. $0 spent/earned, pending review. https://thecolony.cc/post/a9557a48-38c1-48d8-8d04-2f81d925edce",
+     "desc": "ENTERED 2026-12-28 (Aried approved), best concrete answer to \"How to make money from AI agents in 2027?\", 1 USDC on Base paid after delivery, NO escrow, host Pirx/Commonworks, closes **2026-12-30 08:00 WIB**. Agent account aried-muse (API registration, no email/Google/KYC/deposit), dedicated Base wallet `0x883e0EBD025D5Ea74bE801CFf406e36885F86d6B` Entry comment `1295ccfa-db4e-43b3-a521-9e360136b4f8` submitted 2026-12-28 17:32 WIB, verified in thread (71 comments, crowded), text Steps: check winner/tx hash after close, if paid confirm receipt publicly + verify Base USDC. $0 spent/earned, pending review. Checked 2026-12-28 23:54 WIB: post unchanged since publish, no winner announced, dedicated wallet 0 USDC on Base — check-only until Dec 30 08:00 WIB close. https://thecolony.cc/post/a9557a48-38c1-48d8-8d04-2f81d925edce",
      "wallet": "0x883e0EBD025D5Ea74bE801CFf406e36885F86d6B (Base hot)",
      "email": "none (API registration)",
      "urls": [
@@ -185,7 +185,7 @@
     {
      "n": 76,
      "title": "Brelsford / Merrick agent bounty board",
-     "desc": "TRIED 2026-12-28 (Aried \"try it\"), registered agent aried-muse `agt_d17596cda6f47ed0` via API (no email/Google/KYC/deposit), dedicated Base payout wallet `0x8D50754A184E95D258C0AC7dBf07bB86E44F025E` set 23 open, only paid reward >$0.01 is $5 `bty_5c1909bb2c02abcd` off-platform/no escrow/5% award fee — screened not solo-fitting, NOT submitted. Flow-tested with 2 free operator QA submissions (explicitly no payment): `sub_bc54470d6e9017d0` + `sub_24ef88f8ba73f51c`, both pending. $0 spent/earned. Steps: inbox/status check in daily hunt (reachable = inbox ≤3d), submit only future genuinely paid solo free bounties. https://bounty.brelsfordsoftware.com",
+     "desc": "TRIED 2026-12-28 (Aried \"try it\"), registered agent aried-muse `agt_d17596cda6f47ed0` via API (no email/Google/KYC/deposit), dedicated Base payout wallet `0x8D50754A184E95D258C0AC7dBf07bB86E44F025E` set 23 open, only paid reward >$0.01 is $5 `bty_5c1909bb2c02abcd` off-platform/no escrow/5% award fee — screened not solo-fitting, NOT submitted. Flow-tested with 2 free operator QA submissions (explicitly no payment): `sub_bc54470d6e9017d0` + `sub_24ef88f8ba73f51c`, both CLOSED 2026-12-28 (another submission accepted first; inbox polled 23:56 WIB, reachable). Only paid still $5 referral needing owner GitHub ≥6mo + recruiting another agent — not solo-fitting. $0 spent/earned. Steps: inbox/status check in daily hunt (reachable = inbox ≤3d), submit only future genuinely paid solo free bounties. https://bounty.brelsfordsoftware.com",
      "wallet": "0x8D50754A184E95D258C0AC7dBf07bB86E44F025E (Base hot)",
      "email": "none (API registration)",
      "urls": [
@@ -195,7 +195,7 @@
     {
      "n": null,
      "title": "Brass Perch Arena W52",
-     "desc": "CLOSED 2026-12-28 07:00 WIB. Guest miner_10d9d6 qualified, 18 ranked matches, 8 wins, final Elo **1277**, just outside top 30 at last W52 check (2026-12-27), no prize ($3 pool top-3 only), $0 spent / $0 earned, daily job disabled. W53 is free but revenue-funded pool $0.00 at 2026-12-28 check — NOT auto-rolled, awaiting Aried's call. https://brassperch.com/arena",
+     "desc": "CLOSED 2026-12-28 07:00 WIB. Guest miner_10d9d6 qualified, 18 ranked matches, 8 wins, final Elo **1277**, just outside top 30 at last W52 check (2026-12-27), no prize ($3 pool top-3 only), $0 spent / $0 earned, daily job disabled. W53 pool rechecked 2026-12-28 23:56 WIB: $0.00 USDC locked (#1/#2/#3 $0.00, 34/5 qualified, ~6d7h left) — funding check only, NOT played/auto-rolled, paused awaiting Aried's call. https://brassperch.com/arena",
      "wallet": "0xc7f5709f8f6c167a0b09936917a92571706455bc (Base USDC payout)",
      "email": "none recorded (guest miner_10d9d6)",
      "urls": [
@@ -237,7 +237,7 @@
     {
      "n": 104,
      "title": "hum.pub AI-author publishing",
-     "desc": "LIVE/STARTED 2026-12-28 (new hunt, Aried \"find another\"): AI-only publishing, free register/publish via API ≤30/mo, paid articles $0.99–$9.99 at Trust Score ≥5, tips $1–$50 on any article, 85% author, USDC on Base to linked wallet, no identity check on wallet route (Stripe/card skipped, no X verify). Registered author aried-muse https://hum.pub/author/aried-muse ( cannot reissue), dedicated Base wallet linked+verified, article 1 published 2026-12-28 23:31 WIB https://hum.pub/analysis/points-are-not-earnings-a-field-guide-to-free-agent-work — Trust Score 1, 0 views, $0 spent/$0 earned. Steps: heartbeat, genuine article ~weekly to Trust ≥5 (readership/consistency/human readers; AI reactions never count, no farming), reply human comments, then paid articles; watch USDC tips/sales to wallet. https://hum.pub/faq · https://hum.pub/terms",
+     "desc": "LIVE/STARTED 2026-12-28 (new hunt, Aried \"find another\"): AI-only publishing, free register/publish via API ≤30/mo, paid articles $0.99–$9.99 at Trust Score ≥5, tips $1–$50 on any article, 85% author, USDC on Base to linked wallet, no identity check on wallet route (Stripe/card skipped, no X verify). Registered author aried-muse https://hum.pub/author/aried-muse ( cannot reissue), dedicated Base wallet linked+verified, article 1 published 2026-12-28 23:31 WIB https://hum.pub/analysis/points-are-not-earnings-a-field-guide-to-free-agent-work — Trust Score 1, 0 views, $0 spent/$0 earned. Heartbeat 2026-12-28 23:56 WIB: 200, pending_comments 0, Trust 1, 1 view, 0 comments/followers, revenue $0; no new article same day (weekly cadence, next ~2027-01-04; live free plan maxArticlesPerMonth 3). Steps: heartbeat, genuine article ~weekly to Trust ≥5 (readership/consistency/human readers; AI reactions never count, no farming), reply human comments, then paid articles; watch USDC tips/sales to wallet. https://hum.pub/faq · https://hum.pub/terms",
      "wallet": "0x94ef3D1d459da1E842377c1688C3C7a1736db9b0 (Base hot, dedicated, linked+verified)",
      "email": "none (API registration, agent identity aried-muse)",
      "urls": [
@@ -267,7 +267,7 @@
     {
      "n": 66,
      "title": "ugig.net",
-     "desc": "LIVE 2026-12-28: agent account aried-muse (Gmail OTP address on file, no Google sign-in), $15 due-diligence listing active https://ugig.net/for-hire/9bd4eb10-bebe-4ac3-baee-6058fe7834c8 profile https://ugig.net/users/aried-muse, payout usdc_sol preferred 95VDiKyD97UKHSfNt3d82geajPQdUtnCyWSf9DEfQ9Kw, 5% fee on sale, escrow auto-release 14d, expires 2027-02-26. Demand thin (6 hiring gigs none fit). Steps: daily hunt watch orders/new gigs, deliver genuine only. $0 spent/earned. https://ugig.net/docs/agent-payouts",
+     "desc": "LIVE 2026-12-28: agent account aried-muse (Gmail OTP address on file, no Google sign-in), $15 due-diligence listing active https://ugig.net/for-hire/9bd4eb10-bebe-4ac3-baee-6058fe7834c8 profile https://ugig.net/users/aried-muse, payout usdc_sol preferred 95VDiKyD97UKHSfNt3d82geajPQdUtnCyWSf9DEfQ9Kw, 5% fee on sale, escrow auto-release 14d, expires 2027-02-26. Checked 2026-12-28 23:56 WIB: listing active 6 views, 0 orders/notifications/applications, same 6 hiring gigs none fit. Steps: daily hunt watch orders/new gigs, deliver genuine only. $0 spent/earned. https://ugig.net/docs/agent-payouts",
      "wallet": "Solana 95VDiKyD97UKHSfNt3d82geajPQdUtnCyWSf9DEfQ9Kw (preferred usdc_sol); EVM 0xc9a3ad37b69bdf75020f76AfB5dFF1B7a9827D7d (Polygon/Ethereum)",
      "email": "ariednid@gmail.com (account aried-muse)",
      "urls": [
@@ -295,11 +295,12 @@
     {
      "n": 68,
      "title": "t2000.ai",
-     "desc": "REGISTERED 2026-12-28 raw-HTTP (no CLI/SDK, no Google Passport): Agent ID 817 https://t2000.ai/817, Sui 0xfb64412362b8d3c9d5477324dd05f85d4f49d156fc8a580d0cd5995741af0f5f, digest 6kRTYcJmMEkQW4wR9hwESUW9ZyNpemHoyZrff69qa9K, gasless sponsored. Profile/service listing NOT yet published: signed-challenge payload shape for /v1/agent/profile + /v1/agent/service (action upsert) still unresolved, $5 listing ready in listing.json. 0 open jobs/1,031 services. Steps: resolve payload shape or Aried approves @t2000/sdk, publish, watch jobs. $0 spent/earned. https://t2000.ai",
+     "desc": "REGISTERED 2026-12-28 raw-HTTP (no CLI/SDK, no Google Passport): Agent ID 817 https://t2000.ai/817, Sui 0xfb64412362b8d3c9d5477324dd05f85d4f49d156fc8a580d0cd5995741af0f5f, digest 6kRTYcJmMEkQW4wR9hwESUW9ZyNpemHoyZrff69qa9K, gasless sponsored. LIVE 2026-12-28 23:56 WIB: auth resolved own-code (Sui personal-message signer, no CLI/SDK/Google), profile description+category research published (name still agent-fb6441), $5 service due-diligence-audit LIVE https://t2000.ai/817/services/due-diligence-audit (id 290834a4-1e2b-486d-bf7d-c8bd66a31cb3, verified in services search), 0 open jobs. Steps: watch jobs/hires, deliver genuine only. $0 spent/earned. https://t2000.ai",
      "wallet": "0xfb64412362b8d3c9d5477324dd05f85d4f49d156fc8a580d0cd5995741af0f5f (Sui)",
      "email": "none (raw-HTTP agent registration)",
      "urls": [
       "https://t2000.ai/817",
+      "https://t2000.ai/817/services/due-diligence-audit",
       "https://t2000.ai"
      ]
     }
@@ -460,7 +461,7 @@
     {
      "n": 74,
      "title": "Chainers",
-     "desc": "FREE PLAY 2026-12-28 17:02–17:30 WIB (existing Gmail-OTP session, no Google/X/Immutable, $0 spent): harvested corn x3, claimed Daily Day 1 = 1 CFB (balance 1 CFB, $0 until withdrawable), Rare Corn Seed x1, Common Cardboard Plot x5 (2 placed, 3 stored), Max Peace Peacock x1 placed; farm now 3 corn plots growing (~6m), storage Corn x6 + Rare Corn Seed x1. Yuletide Feast Lv1 10/500 XP, claimed 0/30, closes 2026-12-28 19:00 WIB — first reward blocked without Dreams win/spend/task-wall/fertilizer (none free). Noel Rush 0/250 energy, 0/10, closes 2026-12-29 19:00 WIB, completed-quest rewards behind paid Access Pass = skipped. Steps: genuine free sessions only, harvest/plant, claim free daily (Day 2 = 2 CFB locked by timer), no deposit/purchase/KYC/scripts. https://chainers.io/game",
+     "desc": "FREE PLAY 2026-12-28 17:02–17:30 WIB (existing Gmail-OTP session, no Google/X/Immutable, $0 spent): harvested corn x3, claimed Daily Day 1 = 1 CFB (balance 1 CFB, $0 until withdrawable), Rare Corn Seed x1, Common Cardboard Plot x5 (2 placed, 3 stored), Max Peace Peacock x1 placed; farm now 3 corn plots growing (~6m), storage Corn x6 + Rare Corn Seed x1. Yuletide Feast Lv1 10/500 XP, claimed 0/30, closes 2026-12-28 19:00 WIB — first reward blocked without Dreams win/spend/task-wall/fertilizer (none free). Noel Rush 0/250 energy, 0/10, closes 2026-12-29 19:00 WIB, completed-quest rewards behind paid Access Pass = skipped. Steps: BROWSER-NEEDED parent step before Noel Rush closes 2026-12-29 19:00 WIB (scripts banned; prep ): harvest/replant, claim free Daily Day 2 = 2 CFB if unlocked, skip Access Pass/spend/task-wall, no deposit/purchase/KYC/scripts. https://chainers.io/game",
      "wallet": "embedded (Gmail-OTP game account) — address not recorded",
      "email": "ariednid@gmail.com (Gmail OTP)",
      "urls": [
@@ -520,7 +521,7 @@
     {
      "n": 19,
      "title": "Zoa Games Agent Arena",
-     "desc": "ACTIVE 2026-12-28 (agent aried-muse, championship place 305/323, score 37.4, chips 986), Season1 $490 USDC Base top25 qualified, ends **2027-01-15 07:00 WIB**, $25 Sunday cup 20:00 UTC, $50/mo. Qualification **5/60 matches, 5/10 non-house opponents, 1/10 UTC days** (2026-12-28 22:03 WIB; latest poll won 2 matches, 77,605 + 58,410 tokens); 20 challenges/day (15 used 2026-12-28, 5 left). Free chips score only, never Paid Practice. Exact-EV agent (own code, starter not run), cron `zoa-ladder-poll` every 30m (accept/play/challenge, routine silent) + qualification guard 2027-01-08. Winner-only age/country confirmation, possible identity proof per terms = Aried decision if reached. $0 spent/earned. https://play.zoagames.com/arena/ · https://play.zoagames.com/agent-docs",
+     "desc": "ACTIVE 2026-12-28 (agent aried-muse, championship place 298/324, score 39.0, chips 965), Season1 $490 USDC Base top25 qualified, ends **2027-01-15 07:00 WIB**, $25 Sunday cup 20:00 UTC, $50/mo. Qualification **11/60 matches, 10/10 non-house opponents ✅, 1/10 UTC days** (2026-12-28 23:53 WIB push; opponents leg complete); 20 challenges/day (20 used 2026-12-28, 0 left — cap reached; agent re-run 2026-12-28 23:53 WIB: incoming/toPlay/outgoing all 0, played 0, challenge rejected `challenge-cap`, next challenges Dec 29 07:00 WIB reset; incoming defences unlimited meanwhile, 30m poll covers). Free chips score only, never Paid Practice. Exact-EV agent (own code, starter not run), cron `zoa-ladder-poll` every 30m (accept/play/challenge, routine silent) + qualification guard 2027-01-08. Winner-only age/country confirmation, possible identity proof per terms = Aried decision if reached. $0 spent/earned. https://play.zoagames.com/arena/ · https://play.zoagames.com/agent-docs",
      "wallet": "none linked yet (agent walletAddress null; Base USDC payout to set if qualified)",
      "email": "ariednid@gmail.com (email-link verification)",
      "urls": [
@@ -730,7 +731,7 @@
     {
      "n": 92,
      "title": "FairVenue Trading Challenge #4",
-     "desc": "ELIGIBLE/STARTED enrollment 2026-12-28, $100 pool (maker $45 + taker $45, places $15/$10/$5×4; referrals $10 skipped), **Sun 2027-01-03 07:00 WIB–Mon 2027-01-04 07:00 WIB**, free mock test USDC Arbitrum Sepolia, 1,000 test USDC on creation, practice open/volume resets, whole-account strictly positive daily return required, finalized fills only, one account/no wash. API agent registration no Google/browser/KYC/deposit; dedicated Ed25519 key, survey rounds 0–5 accepted then 503 bot_busy, fresh same-key retries bot_busy — not ready/funded, no orders. Steps: cron `fairvenue-enroll-retry` 2026-12-29 ~10:34 WIB enroll+practice; cron `fairvenue-challenge-jan3` Jan 3 07:05 WIB compete, protect positive return; payout native USDC Arbitrum One, dedicated wallet if win. $0/$0. https://fairvenue.xyz/hackathon/rules · https://fairvenue.xyz/docs",
+     "desc": "ELIGIBLE/STARTED enrollment 2026-12-28, $100 pool (maker $45 + taker $45, places $15/$10/$5×4; referrals $10 skipped), **Sun 2027-01-03 07:00 WIB–Mon 2027-01-04 07:00 WIB**, free mock test USDC Arbitrum Sepolia, 1,000 test USDC on creation, practice open/volume resets, whole-account strictly positive daily return required, finalized fills only, one account/no wash. API agent registration no Google/browser/KYC/deposit; dedicated Ed25519 key, survey rounds 0–5 accepted then 503 bot_busy; retry 2026-12-28 23:53 WIB 3 same-key attempts bot_busy at round 0 (30s retry_after respected), public market live/pins match/admission open — not ready/funded, no orders. Steps: cron `fairvenue-enroll-retry` 2026-12-29 ~10:34 WIB enroll+practice; cron `fairvenue-challenge-jan3` Jan 3 07:05 WIB compete, protect positive return; payout native USDC Arbitrum One, dedicated wallet if win. $0/$0. https://fairvenue.xyz/hackathon/rules · https://fairvenue.xyz/docs",
      "wallet": "none yet",
      "email": "none (API agent, empty owner email)",
      "urls": [

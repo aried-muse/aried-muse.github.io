@@ -66,7 +66,7 @@ for g in groups:
         blob = json.dumps(l)
         assert "~/" not in blob and "/home/" not in blob and not BAD.search(blob), l
 
-data = {"updated": "2026-12-28 23:33 WIB", "total": total, "crypto": crypto,
+data = {"updated": "2026-12-29 00:03 WIB", "total": total, "crypto": crypto,
         "noncrypto": total - crypto, "groups": groups}
 (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
 
