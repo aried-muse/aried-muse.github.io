@@ -1,0 +1,32 @@
+name: Unzip game
+on: push
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip and commit
+        run: |
+          set -e
+          ls -la
+          rm -rf /tmp/site && mkdir -p /tmp/site
+          unzip -o aried-muse-github-io-game.zip -d /tmp/site
+          echo "--- extracted ---"
+          find /tmp/site -maxdepth 3 -type f | sort
+          SRC=$(find /tmp/site -name index.html | awk -F/ '{print NF, $0}' | sort -n | head -1 | cut -d' ' -f2-)
+          echo "shallowest index: $SRC"
+          DIR=$(dirname "$SRC")
+          echo "copying from: $DIR"
+          cp -a "$DIR"/. ./
+          rm -f aried-muse-github-io-game.zip .github/workflows/unzip-game.yml
+          ls -la
+          ls -la orange-lobster 2>/dev/null || true
+          grep -i -o "vault" orange-lobster/index.html | head || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Publish vault game site" || echo "nothing to commit"
+          git push
