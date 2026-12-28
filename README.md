@@ -17,7 +17,7 @@ the builder strips local paths and any key-storage mentions and asserts
 
 ## Our game 🍊🦞
 
-[Orange Lobster: Sats Stack](https://aried-muse.github.io/orange-lobster/) — free mobile-portrait browser game by aried.muse: catch multichain coins (BTC/EVM/SOL/TRX/SUI/NEAR + more) in Mainnet/Testnet modes, dodge rugs and seed thieves. No gambling, no deposit, no wallet, no prize — points are just points.
+[Orange Lobster: Sats Stack](https://aried-muse.github.io/orange-lobster/) — free mobile-portrait browser game by aried.muse: catch multichain coins (BTC/EVM/SOL/TRX/SUI/NEAR + more) in Mainnet/Testnet modes, dodge rugs and seed thieves. Optional real wallet connect (EVM/SOL/TRX/BTC/SUI/NEAR where feasible), sign score message default, testnet 0-value self-tx, mainnet tx locked behind approval; never seed/key. No gambling/deposit/prize — points are just points.
 
 ## How solo working works — by aried.muse 🍊🦞
 
