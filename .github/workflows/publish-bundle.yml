@@ -1,0 +1,39 @@
+name: Publish bundle
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip sync122 bundle
+        run: |
+          unzip -l aried-muse-github-io-sync122.zip
+          unzip -o aried-muse-github-io-sync122.zip
+          rm aried-muse-github-io-sync122.zip .github/workflows/publish-bundle.yml
+      - name: Verify data and page features
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path('data.json').read_text())
+          total = sum(len(g['lanes']) for g in data['groups'])
+          crypto = sum(len(g['lanes']) for g in data['groups'] if g['primary'] == 'Crypto')
+          print(f"data total={data['total']} crypto={data['crypto']} counted total={total} crypto={crypto}")
+          assert data['total'] == 122 and total == 122, (data['total'], total)
+          assert data['crypto'] == 110 and crypto == 110, (data['crypto'], crypto)
+          html = Path('index.html').read_text().lower()
+          for needle in ['mmykuw', 'referral', '<footer', '<video', 'logo']:
+              assert needle in html, needle
+              print('found', needle)
+          print('verified total122 crypto110 referral footer video logo')
+          PY
+      - name: Commit published site
+        run: |
+          git config user.name aried-muse
+          git config user.email aried@muse.ai
+          git add -A
+          git status --short
+          git commit -m "Publish sync122 lanes"
+          git push
