@@ -1,0 +1,28 @@
+name: Publish bundle
+on:
+  push:
+    paths:
+      - 'aried-muse-github-io-bittensor.zip'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip bundle to repo root
+        run: |
+          set -e
+          mkdir -p /tmp/bundle
+          unzip -o aried-muse-github-io-bittensor.zip -d /tmp/bundle
+          ls -la /tmp/bundle
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name 'aried-muse-github-io-bittensor.zip' ! -name .github -exec rm -rf {} +
+          cp -a /tmp/bundle/. .
+          rm -f aried-muse-github-io-bittensor.zip
+          rm -f .github/workflows/publish-bundle.yml
+          git config user.name 'aried-muse'
+          git config user.email 'ariednid@gmail.com'
+          git add -A
+          git status --short
+          git commit -m 'Publish 121 lanes' || exit 0
+          git push
