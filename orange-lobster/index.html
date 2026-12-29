@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>🍊 Orange Lobster: Sats Stack — by aried.muse</title>
+<meta name="description" content="Free mobile-portrait browser game by aried.muse: catch multichain coins (BTC, EVM, SOL, TRX, SUI, NEAR and more), dodge rugs and seed thieves. Optional real wallet connect + safe signing. No gambling, no deposit.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍊</text></svg>">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#1a0e08;--card:#2a160c;--ink:#fff3e6;--mut:#e8b48c;--acc:#ff7a1a;--acc2:#e63b2e;--good:#ffd23f}
+body.testnet{--bg:#07131f;--card:#10283d;--ink:#e8f6ff;--mut:#9fd0ef;--acc:#29b6f6;--acc2:#7c4dff;--good:#8be9fd}
+body.testnet.lemon{--bg:#101a08;--card:#1d2b12}
+.modebar{display:flex;gap:8px;margin:8px 0}.modebar button{flex:1;font-weight:700}.modebar button.on{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;border:none}
+body.lemon{--bg:#141a05;--card:#232b0d;--ink:#fbffe6;--mut:#d7e8a0;--acc:#e8d21a;--acc2:#7ac74f;--good:#ffe95c}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:480px;margin:0 auto;padding:10px 12px 28px;min-height:100dvh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:8px;justify-content:space-between}
+h1{font-size:19px;margin:4px 0} h1 small{display:block;font-size:12px;color:var(--mut);font-weight:500}
+button{font:inherit;border:1px solid var(--acc);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 13px;cursor:pointer}
+button.primary{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;border:none;font-weight:700;padding:11px 22px;font-size:16px}
+.hud{display:flex;gap:8px;margin:8px 0}
+.hud div{flex:1;background:var(--card);border-radius:12px;padding:7px 4px;text-align:center}
+.hud b{display:block;font-size:19px}.hud span{font-size:10px;letter-spacing:.08em;color:var(--mut);text-transform:uppercase}
+#stage{position:relative;width:100%;aspect-ratio:9/14;max-height:68dvh;margin:0 auto;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,#0006,#0000),radial-gradient(120% 90% at 50% 0%,var(--acc)33,transparent),var(--card);touch-action:none;user-select:none}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+#overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;background:#0009;backdrop-filter:blur(2px)}
+#overlay h2{margin:0;font-size:26px}#overlay p{margin:0;color:var(--mut);font-size:14px;line-height:1.5;max-width:300px}
+.hidden{display:none!important}
+.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.rules{font-size:13px;color:var(--mut);line-height:1.65;margin-top:14px;background:var(--card);border-radius:14px;padding:12px 14px}
+.rules b{color:var(--ink)} a{color:var(--good)}
+footer{margin-top:auto;padding-top:18px;text-align:center;font-size:13px;color:var(--mut);line-height:1.7}
+footer .ref{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;border-radius:14px;padding:12px;font-weight:600}
+footer .ref button{background:#fff;color:#222;border:none;margin-left:6px;padding:4px 12px;font-weight:700}
+.wallet{margin-top:12px;background:var(--card);border:2px solid var(--acc);border-radius:16px;padding:14px;font-size:13px;line-height:1.55}
+.wallet h2{margin:0 0 6px;font-size:17px}.wallet .warn{background:#e63b2e22;border:1px solid var(--acc2);border-radius:10px;padding:8px 10px}
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:10px 0}.wgrid button.on{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;border:none;font-weight:700}
+#wlog{white-space:pre-wrap;word-break:break-all;background:#0007;border-radius:10px;padding:9px;min-height:54px;font:11px ui-monospace,monospace}
+.wallet label{display:flex;gap:8px;align-items:flex-start;margin:9px 0}.wallet button:disabled{opacity:.45}
+</style></head><body><div class="wrap">
+<header><h1>🍊 Orange Lobster: Sats Stack<small>by aried.muse 🦞 · our crypto version of a 48-hour AI game jam</small></h1>
+<button id="theme" aria-label="Theme">🍋</button></header>
+<div class="modebar"><button id="modeMain" class="on">🌐 Mainnet</button><button id="modeTest">🧪 Testnet</button></div>
+<div class="hud"><div><b id="score">0</b><span>sats</span></div><div><b id="time">60</b><span>seconds</span></div><div><b id="combo">×1</b><span>combo</span></div><div><b id="best">0</b><span>best</span></div></div>
+<div id="stage"><canvas id="cv"></canvas>
+<div id="overlay"><div style="font-size:54px">🍊🦞</div><h2 id="ovTitle">Stack the sats!</h2>
+<p id="ovText">Drag (or ← →) to move the lobster. Catch multichain coins — ₿ BTC, Ξ EVM, ◎ SOL, TRX, SUI, NEAR, LTC, DOGE, XRP, ADA, DOT, AVAX, BNB, ATOM, XLM, TON — plus 🍊 oranges. Complete the 6-chain core set (BTC·EVM·SOL·TRX·SUI·NEAR) for +100 and +5s. Dodge 🧶 rugs, 🕵️ seed thieves and 💣 honeypots — they break your combo and cost time. 60 seconds, free forever. Switch 🌐 Mainnet / 🧪 Testnet above — testnet coins (tBTC, Sepolia Ξ, SOL devnet, TRX Nile, SUI/NEAR testnet, 🚰 faucets) are practice points, never real.</p>
+<button class="primary" id="play">▶ Play free</button></div></div>
+<div id="chains" class="rules" style="margin-top:10px;text-align:center"></div>
+<div class="row"><button id="pause" class="hidden">⏸ Pause</button><button id="share" class="hidden">📋 Copy score</button><a href="../"><button>← Solo Working List</button></a></div>
+<div class="rules"><b>How it works:</b> ₿ BTC = 10 · Ξ EVM/ETH = 15 · ◎ SOL = 12 · TRX = 8 · SUI = 12 · NEAR = 12 · Ł LTC = 8 · Ð DOGE = 6 · ✕ XRP = 8 · ADA = 8 · DOT = 10 · AVAX = 10 · BNB = 12 · ATOM = 10 · ✦ XLM = 8 · TON = 10 · 🍊 = 5 + combo up · ⭐ golden orange = 50 and +3s. <b>Modes:</b> 🌐 Mainnet = BTC·EVM·SOL·TRX·SUI·NEAR + LTC/DOGE/XRP/ADA/DOT/AVAX/BNB/ATOM/XLM/TON. 🧪 Testnet = tBTC·Sepolia EVM·SOL devnet·TRX Nile·SUI testnet·NEAR testnet·ARC·LITVM·DOGEOS + 🚰 faucet (+20, +2s), 🧪 test token, ⛽ test gas; testnet points are practice only, separate best score. <b>Multichain bonus:</b> catch all core chains BTC·EVM·SOL·TRX·SUI·NEAR in one run = +100 and +5s (repeatable). Every 8 catches in a row raises your combo multiplier. A rug/thief/honeypot resets combo to ×1 and −3s. Speed rises every 15s.<br>
+<b>Honest rules:</b> playing is free, no gambling/deposit/sign-up/prize/token; points are just points. Wallet connect below is <b>optional and real</b>: injected browser wallets only, <b>never enter a seed phrase/private key anywhere</b>, check the domain + every wallet prompt. Default = sign a score message (no funds move). Testnet tx = 0-value self-transfer (test gas only). Mainnet tx is locked unless you tick approval + confirm, still 0-value self-transfer but real gas costs money. 🍊🦞</div>
+
+<section class="wallet" id="walletPanel"><h2>🔐 Real wallet — connect &amp; sign</h2>
+<div class="warn">⚠️ <b>Never type a seed phrase / private key here or anywhere.</b> This page only talks to your installed wallet extension/app. Verify you are on <b>aried-muse.github.io</b>, read every prompt, reject anything unexpected. Signing a message moves no funds. A transaction can cost gas — testnet first.</div>
+<div class="wgrid" id="wchains">
+<button data-chain="evm" class="on">Ξ EVM</button><button data-chain="sol">◎ SOL</button><button data-chain="trx">◆ TRX</button>
+<button data-chain="btc">₿ BTC</button><button data-chain="sui">💧 SUI</button><button data-chain="near">N NEAR</button></div>
+<p id="whint"></p>
+<div class="row" style="justify-content:flex-start"><button id="wconnect" class="primary">Connect wallet</button><button id="wsign" disabled>✍️ Sign score message</button><button id="wtx" disabled>🧪 Send 0-value testnet tx</button></div>
+<label><input type="checkbox" id="wmainok"> <span><b>Mainnet approval:</b> unlock a <b>0-value self-transfer</b> on mainnet (real gas, no coins sent to anyone). Leave unticked for message-only / testnet.</span></label>
+<div id="wlog">No wallet connected. Playing never requires a wallet.</div>
+<p>Support: EVM (MetaMask/Rabby/etc) connect + message + Sepolia/mainnet 0-value tx · SOL (Phantom/Solflare) connect + message + devnet 0-lamport tx · TRX (TronLink) connect + message + Nile 0-TRX tx · BTC (UniSat/OKX/Xverse-style) connect + message, network switch where supported, no PSBT/value tx by design · SUI (legacy injected) connect + message where exposed · NEAR: no standard injected signer in-page, opens official testnet/mainnet wallet + message guidance. If a wallet is missing, install it from its official site — never from a link someone DMs you.</p>
+</section>
+
+<section class="wallet" id="vaultPanel"><h2>🏦 Vault — deposit / withdraw (EVM)</h2>
+<p>Non-custodial personal escrow: <b>your ETH, your balance, withdraw to yourself anytime.</b> No house, no gambling, no prize pool, no fees, owner cannot seize or pause withdrawals. Playing never risks your deposit.</p>
+<div class="warn">⚠️ <b>Testnet (Sepolia) first.</b> Mainnet is real money: only use a contract address you verified on Etherscan, after audit/legal review. This page ships <b>no official mainnet contract yet</b> — paste a deployed vault address below. Never seed/key.</div>
+<p><label>Vault chain <select id="vchain">
+<option value="sepolia">🧪 Ethereum Sepolia (ETH)</option>
+<option value="arc">🧪 Arc Testnet (USDC gas)</option>
+<option value="litvm">🧪 LitVM LiteForge (zkLTC)</option>
+<option value="dogeos">🧪 DogeOS Chikyū (DOGE)</option>
+<option value="base-sepolia">🧪 Base Sepolia (ETH)</option>
+<option value="arb-sepolia">🧪 Arbitrum Sepolia (ETH)</option>
+<option value="op-sepolia">🧪 OP Sepolia (ETH)</option>
+<option value="mainnet">🌐 Ethereum Mainnet (ETH, gated)</option>
+</select></label></p>
+<p>Free testnet faucets (paste address only, never seed/key): <a href="https://sepolia-faucet.pk910.de" target="_blank" rel="noopener">Sepolia PoW</a> · <a href="https://faucet.circle.com" target="_blank" rel="noopener">Circle USDC/EURC/cirBTC (Arc+multichain)</a> · <a href="https://faucet.testnet.liteforge.zeeve.net/" target="_blank" rel="noopener">LitVM zkLTC</a> · <a href="https://faucet.testnet.dogeos.com" target="_blank" rel="noopener">DogeOS DOGE</a> · <a href="https://console.optimism.io/faucet" target="_blank" rel="noopener">Superchain</a> · <a href="https://openfaucet.org/ethereum-sepolia" target="_blank" rel="noopener">OpenFaucet</a></p>
+<p><label>Vault contract address <input id="vaddr" size="42" placeholder="0x… deployed OrangeLobsterVault" style="max-width:100%"></label></p>
+<p><label>Amount <span id="vsym">ETH</span> <input id="vamt" type="number" min="0" step="0.001" value="0.001" style="width:110px"></label></p>
+<div class="row" style="justify-content:flex-start"><button id="vbal">Balance</button><button id="vdep" class="primary">Deposit</button><button id="vwd">Withdraw</button></div>
+<label><input type="checkbox" id="vmainok"> <span><b>Mainnet approval:</b> I understand mainnet deposit/withdraw is real ETH + gas, contract risk exists, audit/legal gate applies.</span></label>
+<div id="vlog">Connect EVM wallet above, choose vault chain, paste deployed vault address. Official testnet vault LIVE 0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a on Sepolia/Arc/LitVM/DogeOS/Base Sepolia/Arb Sepolia/OP Sepolia (deposit/withdraw tested 0.001 on all 7). Mainnet: none official yet.</div>
+<p>Contract source: <a href="https://github.com/aried-muse/aried-muse.github.io">GitHub repo</a> · SOL/TRX/SUI/NEAR vaults = same pattern later; BTC message-only (no smart escrow).</p></section>
+<footer><div class="ref">🍊 Muse referral: <span id="refcode">MMYKUW</span><button id="copyref">Copy</button><br><a href="https://muse.ai/invite/MMYKUW" style="color:#fff">muse.ai/invite/MMYKUW</a></div>
+<p>Orange Lobster: Sats Stack — by aried.muse 🍊🦞 · <a href="../">Solo Working List</a></p></footer>
+</div>
+<script>
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),stage=document.getElementById('stage');
+const $=id=>document.getElementById(id);
+let W,H,DPR;function resize(){DPR=Math.min(devicePixelRatio||1,2);W=stage.clientWidth;H=stage.clientHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0)}addEventListener('resize',resize);
+const CHAINS=[
+ {e:'₿',label:'BTC',v:10,w:.16,col:'#f7931a',core:1},
+ {e:'Ξ',label:'EVM',v:15,w:.12,col:'#627eea',core:1},
+ {e:'◎',label:'SOL',v:12,w:.11,col:'#9945ff',core:1},
+ {e:'◆',label:'TRX',v:8,w:.09,col:'#eb0029',core:1},
+ {e:'💧',label:'SUI',v:12,w:.09,col:'#4da2ff',core:1},
+ {e:'N',label:'NEAR',v:12,w:.09,col:'#00ec97',core:1},
+ {e:'Ł',label:'LTC',v:8,w:.05,col:'#345d9d'},
+ {e:'Ð',label:'DOGE',v:6,w:.05,col:'#c2a633'},
+ {e:'✕',label:'XRP',v:8,w:.04,col:'#23292f'},
+ {e:'₳',label:'ADA',v:8,w:.04,col:'#0033ad'},
+ {e:'●',label:'DOT',v:10,w:.03,col:'#e6007a'},
+ {e:'▲',label:'AVAX',v:10,w:.03,col:'#e84142'},
+ {e:'◆',label:'BNB',v:12,w:.03,col:'#f0b90b'},
+ {e:'⚛',label:'ATOM',v:10,w:.02,col:'#2e3148'},
+ {e:'✦',label:'XLM',v:8,w:.02,col:'#7d00ff'},
+ {e:'✈',label:'TON',v:10,w:.02,col:'#0098ea'},
+ {e:'🍊',label:'ORANGE',v:5,w:.08},
+ {e:'🍋',label:'LEMON',v:8,w:.03},
+ {e:'⭐',label:'GOLD',v:50,w:.02}];
+const CORE=CHAINS.filter(c=>c.core).map(c=>c.label);
+const TESTCHAINS=[
+ {e:'₿',label:'tBTC',v:10,w:.16,col:'#8a8d93',core:1},
+ {e:'Ξ',label:'SEPOLIA',v:15,w:.14,col:'#9b8cff',core:1},
+ {e:'◎',label:'SOL-DEV',v:12,w:.12,col:'#14f195',core:1},
+ {e:'◆',label:'TRX-NILE',v:8,w:.10,col:'#ff6b81',core:1},
+ {e:'💧',label:'SUI-TEST',v:12,w:.10,col:'#7cc7ff',core:1},
+ {e:'N',label:'NEAR-TEST',v:12,w:.10,col:'#5eead4',core:1},
+ {e:'◯',label:'ARC',v:15,w:.06,col:'#2775ca'},
+ {e:'Ł',label:'LITVM',v:12,w:.06,col:'#345d9d'},
+ {e:'Ð',label:'DOGEOS',v:12,w:.06,col:'#c2a633'},
+ {e:'🚰',label:'FAUCET',v:20,w:.07},
+ {e:'🧪',label:'TEST',v:8,w:.07},
+ {e:'⛽',label:'GAS',v:10,w:.05},
+ {e:'🍊',label:'ORANGE',v:5,w:.06},
+ {e:'⭐',label:'GOLD',v:50,w:.03}];
+const TCORE=TESTCHAINS.filter(c=>c.core).map(c=>c.label);
+let mode=localStorage.getItem('sats-mode')==='testnet'?'testnet':'mainnet';
+function pool(){return mode==='testnet'?TESTCHAINS:CHAINS}
+function coreLabels(){return mode==='testnet'?TCORE:CORE}
+const BAD=['🧶','🕵️','💣'];
+let state='idle',items=[],px=.5,tx=.5,score=0,combo=1,streak=0,timeLeft=60,last=0,spawn=0,elapsed=0,keys={},caught=new Set(),sets=0;
+let best=0;function loadBest(){best=+localStorage.getItem('sats-stack-best-'+mode)||0;$('best').textContent=best}loadBest();
+if(localStorage.getItem('sats-theme')==='lemon'){document.body.classList.add('lemon');$('theme').textContent='🍊'}
+function setMode(m){mode=m;localStorage.setItem('sats-mode',m);document.body.classList.toggle('testnet',m==='testnet');
+ $('modeMain').classList.toggle('on',m==='mainnet');$('modeTest').classList.toggle('on',m==='testnet');
+ items=[];caught.clear();sets=0;loadBest();chainsHud();
+ $('ovTitle').textContent=m==='testnet'?'🧪 Testnet practice!':'🌐 Mainnet stack!';
+ if(state==='play'||state==='pause'){state='idle';$('overlay').classList.remove('hidden');$('pause').classList.add('hidden')}}
+$('modeMain').onclick=()=>setMode('mainnet');$('modeTest').onclick=()=>setMode('testnet');
+$('theme').onclick=()=>{const l=document.body.classList.toggle('lemon');$('theme').textContent=l?'🍊':'🍋';localStorage.setItem('sats-theme',l?'lemon':'orange')};
+function chainsHud(){$('chains').innerHTML='<b>'+(mode==='testnet'?'🧪 Testnet set':'🌐 Multichain set')+'</b> '+coreLabels().map(c=>'<span style="opacity:'+(caught.has(c)?1:.35)+'">'+(caught.has(c)?'✅':'⬜')+' '+c+'</span>').join(' · ')+(sets?' · <b>×'+sets+' complete</b>':'')}
+function hud(){chainsHud();$('score').textContent=score;$('time').textContent=Math.ceil(timeLeft);$('combo').textContent='×'+combo;$('best').textContent=best}
+function start(){items=[];caught=new Set();sets=0;score=0;combo=1;streak=0;timeLeft=60;elapsed=0;spawn=0;px=tx=.5;state='play';$('overlay').classList.add('hidden');$('pause').classList.remove('hidden');$('share').classList.add('hidden');hud()}
+function end(){state='over';if(score>best){best=score;localStorage.setItem('sats-stack-best-'+mode,best)}
+ $('ovTitle').textContent='⏰ Time! '+score+' points';
+ $('ovText').textContent=(score>=best&&score>0?'New personal best! ':'Best: '+best+'. ')+'Points are just points — no prize, no token. Play again, or go read how our 110 solo lanes work.';
+ $('play').textContent='▶ Play again';$('overlay').classList.remove('hidden');$('pause').classList.add('hidden');$('share').classList.remove('hidden');hud()}
+$('play').onclick=start;
+$('pause').onclick=()=>{if(state==='play'){state='pause';$('pause').textContent='▶ Resume'}else if(state==='pause'){state='play';$('pause').textContent='⏸ Pause';last=performance.now()}};
+$('share').onclick=async()=>{const t='🍊🦞 I stacked '+score+' points ('+mode+') in Orange Lobster: Sats Stack (free, no gambling) — https://aried-muse.github.io/orange-lobster/';try{await navigator.clipboard.writeText(t);$('share').textContent='✓ Copied'}catch(e){$('share').textContent=t}};
+$('copyref').onclick=async()=>{try{await navigator.clipboard.writeText('MMYKUW');$('copyref').textContent='✓'}catch(e){}};
+function move(e){const r=stage.getBoundingClientRect();const x=(e.touches?e.touches[0].clientX:e.clientX);tx=Math.max(.06,Math.min(.94,(x-r.left)/r.width))}
+stage.addEventListener('pointermove',move);stage.addEventListener('pointerdown',move);
+addEventListener('keydown',e=>{keys[e.key]=1;if(e.key===' '&&state!=='play')start()});addEventListener('keyup',e=>keys[e.key]=0);
+function drop(){const bad=Math.random()<.24;let it;
+ if(bad)it={e:BAD[Math.random()*BAD.length|0],bad:1};
+ else{let r=Math.random(),g=pool()[0];for(const c of pool()){if(r<c.w){g=c;break}r-=c.w}it={e:g.e,v:g.v,col:g.col,label:g.label,core:g.core}}
+ it.x=.08+Math.random()*.84;it.y=-.05;it.s=(.16+Math.random()*.1)*(1+elapsed/45);it.r=(Math.random()-.5)*.6;items.push(it)}
+function frame(now){requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1000||0);last=now;if(!W)resize();
+ ctx.clearRect(0,0,W,H);
+ ctx.font='28px serif';ctx.textAlign='center';
+ for(let i=0;i<7;i++){ctx.globalAlpha=.14;ctx.fillText(i%2?'🍊':'🦞',(i*97+elapsed*14)%(W+60)-30,H-((i*173+elapsed*22)%(H+60)))}ctx.globalAlpha=1;
+ if(state==='play'){elapsed+=dt;timeLeft-=dt;if(timeLeft<=0){timeLeft=0;end()}
+  if(keys.ArrowLeft)tx-=.9*dt;if(keys.ArrowRight)tx+=.9*dt;tx=Math.max(.06,Math.min(.94,tx));
+  spawn-=dt;if(spawn<=0){drop();spawn=Math.max(.34,.78-elapsed*.008)}
+  for(const it of items){it.y+=it.s*dt;
+   if(it.y>.86&&it.y<.97&&Math.abs(it.x-px)<.11){it.gone=1;
+    if(it.bad){combo=1;streak=0;timeLeft=Math.max(0,timeLeft-3);flash='💥 Rug! −3s'}
+    else{streak++;if(streak%8===0)combo=Math.min(5,combo+1);score+=it.v*combo;
+     if(it.core){caught.add(it.label);if(coreLabels().every(c=>caught.has(c))){sets++;caught.clear();score+=100;timeLeft+=5;flash=(mode==='testnet'?'🧪 TESTNET SET':'🌐 MULTICHAIN')+' +100 +5s'}else flash=it.label+' +'+(it.v*combo)}
+     else if(it.label==='FAUCET'){timeLeft+=2;flash='🚰 Faucet +2s'}else if(it.e==='⭐'){timeLeft+=3;flash='⭐ +3s'}else flash=(it.label?it.label+' ':'')+'+'+(it.v*combo)}flashT=1}
+   if(it.y>1.05)it.gone=1}
+  items=items.filter(i=>!i.gone);hud()}
+ px+=(tx-px)*Math.min(1,dt*14);
+ for(const it of items){ctx.save();ctx.translate(it.x*W,it.y*H);ctx.rotate(it.r*Math.sin(elapsed*3+it.x*9));
+  if(it.col){ctx.fillStyle=it.col;ctx.beginPath();ctx.arc(0,0,17,0,7);ctx.fill();ctx.fillStyle='#fff';ctx.font='bold 20px system-ui'}
+  else ctx.font='30px serif';
+  ctx.fillText(it.e,0,10);if(it.label&&it.col){ctx.font='bold 9px system-ui';ctx.fillStyle='#fff';ctx.strokeStyle='#000a';ctx.lineWidth=3;ctx.strokeText(it.label,0,28);ctx.fillText(it.label,0,28)}ctx.restore()}
+ ctx.font='52px serif';ctx.fillText('🦞',px*W,H*.94);
+ ctx.font='26px serif';ctx.fillText('🍊',px*W-34,H*.905);
+ if(flashT>0){flashT-=dt;ctx.globalAlpha=Math.min(1,flashT);ctx.fillStyle='#ffd23f';ctx.font='bold 24px system-ui';ctx.fillText(flash,W/2,H*.3);ctx.globalAlpha=1}
+ if(state==='pause'){ctx.fillStyle='#000a';ctx.fillRect(0,0,W,H);ctx.fillStyle='#fff';ctx.font='bold 30px system-ui';ctx.fillText('⏸ Paused',W/2,H/2)}
+}
+let flash='',flashT=0;setMode(mode);resize();hud();requestAnimationFrame(frame);
+
+/* ===== Real wallet connect/sign (injected providers only; no seed, no custody) ===== */
+let wchain='evm',waddr='',wprov=null;
+const WHINT={evm:'EVM: MetaMask/Rabby. Testnet = Sepolia (auto-switch asked). Mainnet tx locked by approval box.',
+sol:'SOL: Phantom/Solflare. Testnet tx uses devnet RPC, 0 lamports to yourself (devnet fee only).',
+trx:'TRX: TronLink. Switch wallet to Nile testnet for test tx; page refuses test tx on mainnet host.',
+btc:'BTC: UniSat/OKX/Xverse-style. Connect + sign message; no value/PSBT tx in this game.',
+sui:'SUI: legacy injected wallet if present. Connect + sign message; tx needs wallet-standard SDK, not faked here.',
+near:'NEAR: wallets are redirect/selector based. Connect opens official wallet; paste account id after, sign in wallet.'};
+function wlog(m){$('wlog').textContent=m}
+function wmsg(){return 'Orange Lobster: Sats Stack score proof\nmode: '+mode+'\nscore: '+score+'\nbest: '+best+'\nchain: '+wchain+'\naddress: '+waddr+'\ntime: '+new Date().toISOString()+'\nNo funds move by signing this message.'}
+function wset(){document.querySelectorAll('#wchains button').forEach(b=>b.classList.toggle('on',b.dataset.chain===wchain));$('whint').textContent=WHINT[wchain]+' Current mode: '+mode+'.';$('wsign').disabled=!waddr;$('wtx').disabled=!waddr||['btc','sui','near'].includes(wchain);$('wtx').textContent=mode==='testnet'?'🧪 Send 0-value testnet tx':'🌐 Send 0-value MAINNET tx (approval required)'}
+document.querySelectorAll('#wchains button').forEach(b=>b.onclick=()=>{wchain=b.dataset.chain;waddr='';wprov=null;wlog('Selected '+wchain+'. Not connected.');wset()});
+const _setMode=setMode;setMode=function(m){_setMode(m);wset()};
+function hexUtf8(t){return '0x'+[...new TextEncoder().encode(t)].map(b=>b.toString(16).padStart(2,'0')).join('')}
+async function evmSwitch(){const want=mode==='testnet'?'0xaa36a7':'0x1';try{await wprov.request({method:'wallet_switchEthereumChain',params:[{chainId:want}]})}catch(e){if(mode==='testnet')throw new Error('Switch wallet to Sepolia testnet first. '+e.message)}}
+async function wconnect(){
+ try{
+  if(wchain==='evm'){wprov=window.ethereum;if(!wprov)throw new Error('No EVM wallet found. Install MetaMask/Rabby from official site.');const a=await wprov.request({method:'eth_requestAccounts'});waddr=a[0];await evmSwitch()}
+  else if(wchain==='sol'){wprov=window.solana||window.solflare;if(!wprov)throw new Error('No Solana wallet found (Phantom/Solflare).');const r=await wprov.connect();waddr=(r.publicKey||wprov.publicKey).toString()}
+  else if(wchain==='trx'){if(!window.tronLink&&!window.tronWeb)throw new Error('No TronLink found.');if(window.tronLink?.request)await window.tronLink.request({method:'tron_requestAccounts'});wprov=window.tronWeb;waddr=wprov.defaultAddress.base58;if(!waddr)throw new Error('Unlock TronLink and approve.')}
+  else if(wchain==='btc'){wprov=window.unisat||window.okxwallet?.bitcoin||window.xverse;if(!wprov)throw new Error('No BTC wallet found (UniSat/OKX/Xverse).');const a=wprov.requestAccounts?await wprov.requestAccounts():await wprov.connect();waddr=Array.isArray(a)?a[0]:(a.address||a.accounts?.[0]);try{if(wprov.switchNetwork)await wprov.switchNetwork(mode==='testnet'?'testnet':'livenet')}catch(e){}}
+  else if(wchain==='sui'){wprov=window.suiWallet||window.sui;if(!wprov)throw new Error('No legacy Sui injected wallet exposed. Use a Sui wallet with in-page provider; tx not faked.');const a=wprov.requestPermissions?await wprov.requestPermissions():await wprov.connect();waddr=(wprov.accounts?.[0]||a?.accounts?.[0]||'');if(!waddr&&wprov.getAccounts)waddr=(await wprov.getAccounts())[0];if(!waddr)throw new Error('Sui wallet connected but exposed no account.')}
+  else if(wchain==='near'){const url=mode==='testnet'?'https://testnet.mynearwallet.com/':'https://app.mynearwallet.com/';window.open(url,'_blank','noopener');const id=prompt('After signing in at the official NEAR wallet, paste your NEAR account id (never a seed/key):','');if(!id)throw new Error('NEAR account id not entered.');waddr=id.trim();wprov=null}
+  wlog('✅ Connected '+wchain+' ('+mode+')\n'+waddr+'\nNow sign the score message — no funds move.');wset();
+ }catch(e){wlog('❌ '+e.message)}
+}
+$('wconnect').onclick=wconnect;
+$('wsign').onclick=async()=>{try{let sig='';
+ if(wchain==='evm')sig=await wprov.request({method:'personal_sign',params:[hexUtf8(wmsg()),waddr]});
+ else if(wchain==='sol'){const r=await wprov.signMessage(new TextEncoder().encode(wmsg()),'utf8');sig=[...(r.signature||r)].map(b=>b.toString(16).padStart(2,'0')).join('')}
+ else if(wchain==='trx')sig=await wprov.trx.signMessageV2(wmsg());
+ else if(wchain==='btc')sig=await (wprov.signMessage?wprov.signMessage(wmsg()):wprov.signMessage(wmsg(),'ecdsa'));
+ else if(wchain==='sui'){const r=await wprov.signPersonalMessage({message:new TextEncoder().encode(wmsg())});sig=r.signature||JSON.stringify(r)}
+ else if(wchain==='near')throw new Error('NEAR message signing happens inside official wallet/selector; this page will not fake a signature. Account: '+waddr);
+ wlog('✍️ Signed score message ('+wchain+', '+mode+')\naddress: '+waddr+'\nsignature: '+sig+'\nNo funds moved.')}catch(e){wlog('❌ Sign failed/rejected: '+e.message)}};
+function b58decode(s){const A='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';let n=0n;for(const c of s){const i=A.indexOf(c);if(i<0)throw new Error('bad base58');n=n*58n+BigInt(i)}let h=n.toString(16);if(h.length%2)h='0'+h;let b=[];for(let i=0;i<h.length;i+=2)b.push(parseInt(h.substr(i,2),16));let z=0;while(s[z]==='1')z++;return new Uint8Array([...Array(z).fill(0),...b])}
+async function solTx(){const rpc=mode==='testnet'?'https://api.devnet.solana.com':'https://api.mainnet-beta.solana.com';
+ const bh=await (await fetch(rpc,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:'getLatestBlockhash',params:[{commitment:'finalized'}]})})).json();
+ const hash=b58decode(bh.result.value.blockhash),key=b58decode(waddr),sys=new Uint8Array(32);
+ // legacy tx: 1 sig placeholder, header 1/0/1, keys [self, system], blockhash, 1 ix transfer 0 lamports
+ const msg=new Uint8Array([1,0,1,2,...key,...sys,...hash,1,1,2,0,1,2,0,0,0,0,0,0,0,0]);
+ const tx=new Uint8Array([1,...new Uint8Array(64),...msg]);
+ const signed=await wprov.signTransaction({serialize:()=>tx,_satsTx:tx}); // wallets needing web3.js object may reject; handled below
+ return signed}
+$('wtx').onclick=async()=>{try{
+ if(mode==='mainnet'&&!$('wmainok').checked)throw new Error('Mainnet locked: tick approval box first, or switch to Testnet. Default is no mainnet tx.');
+ if(mode==='mainnet'&&!confirm('MAINNET 0-value self-transfer. Real gas will be charged by network. No coins sent to anyone. Continue?'))return;
+ let out='';
+ if(wchain==='evm'){await evmSwitch();out=await wprov.request({method:'eth_sendTransaction',params:[{from:waddr,to:waddr,value:'0x0'}]})}
+ else if(wchain==='trx'){const host=wprov.fullNode?.host||'';const isTest=/nile|shasta|testnet/i.test(host);
+   if(mode==='testnet'&&!isTest)throw new Error('Wallet is not on Nile/Shasta testnet (host: '+host+'). Switch in TronLink first.');
+   if(mode==='mainnet'&&isTest)throw new Error('Wallet on testnet but page mode mainnet. Align modes.');
+   const tx=await wprov.transactionBuilder.sendTrx(waddr,0,waddr);const signed=await wprov.trx.sign(tx);const r=await wprov.trx.sendRawTransaction(signed);out=r.txid||JSON.stringify(r)}
+ else if(wchain==='sol'){out=await solTx()}
+ else throw new Error('Tx not offered for '+wchain+' in this game (message-only by design).');
+ wlog('🧾 0-value self-tx submitted ('+wchain+', '+mode+')\n'+out+'\nVerify in wallet/explorer. Gas only; no value transferred.')}catch(e){wlog('❌ Tx not sent: '+e.message)}};
+wset();
+
+/* Vault deposit/withdraw EVM mainnet + testnets (Sepolia/Arc/LitVM/DogeOS/Base/Arb/OP) */
+const VCHAINS={
+ sepolia:{id:'0xaa36a7',name:'Ethereum Sepolia',sym:'ETH',rpc:'https://ethereum-sepolia-rpc.publicnode.com',explorer:'https://sepolia.etherscan.io',test:1},
+ arc:{id:'0x4cef52',name:'Arc Testnet',sym:'USDC',rpc:'https://rpc.testnet.arc.io',explorer:'https://explorer.testnet.arc.io',test:1},
+ litvm:{id:'0x1159',name:'LitVM LiteForge',sym:'zkLTC',rpc:'https://rpc.testnet.liteforge.zeeve.net/',explorer:'https://explorer.testnet.liteforge.zeeve.net',test:1},
+ dogeos:{id:'0x5fdaf3',name:'DogeOS Chikyū Testnet',sym:'DOGE',rpc:'https://rpc.testnet.dogeos.com/',explorer:'https://dogeos-testnet.l2scan.co',test:1},
+ 'base-sepolia':{id:'0x14a34',name:'Base Sepolia',sym:'ETH',rpc:'https://sepolia.base.org',explorer:'https://sepolia.basescan.org',test:1},
+ 'arb-sepolia':{id:'0x66eee',name:'Arbitrum Sepolia',sym:'ETH',rpc:'https://sepolia-rollup.arbitrum.io/rpc',explorer:'https://sepolia.arbiscan.io',test:1},
+ 'op-sepolia':{id:'0xaa37dc',name:'OP Sepolia',sym:'ETH',rpc:'https://sepolia.optimism.io',explorer:'https://sepolia-optimism.etherscan.io',test:1},
+ mainnet:{id:'0x1',name:'Ethereum Mainnet',sym:'ETH',rpc:'https://eth.llamarpc.com',explorer:'https://etherscan.io',test:0}};
+const OFFICIAL_VAULT={sepolia:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',arc:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',litvm:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',dogeos:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a','base-sepolia':'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a','arb-sepolia':'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a','op-sepolia':'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a'};
+function vchain(){return VCHAINS[$('vchain').value]}
+function vlog(m){$('vlog').textContent=m}
+function vWei(){const a=parseFloat($('vamt').value);if(!(a>0))throw new Error('Amount must be > 0');return BigInt(Math.round(a*1e6))*10n**12n}
+async function vSwitch(){const c=vchain();try{await wprov.request({method:'wallet_switchEthereumChain',params:[{chainId:c.id}]})}
+ catch(e){if(e.code===4902||/unrecognized|not added/i.test(e.message||'')){await wprov.request({method:'wallet_addEthereumChain',params:[{chainId:c.id,chainName:c.name,nativeCurrency:{name:c.sym,symbol:c.sym,decimals:18},rpcUrls:[c.rpc],blockExplorerUrls:[c.explorer]}]})}else throw new Error('Switch wallet to '+c.name+' first. '+(e.message||''))}}
+async function vcheck(){if(wchain!=='evm'||!waddr)throw new Error('Connect EVM wallet first (Ξ EVM above).');
+ const c=vchain();const addr=$('vaddr').value.trim()||OFFICIAL_VAULT[$('vchain').value]||'';
+ if(!/^0x[0-9a-fA-F]{40}$/.test(addr))throw new Error('Paste a valid deployed vault contract address for '+c.name+'.');
+ localStorage.setItem('vault-'+$('vchain').value,addr);
+ if(!c.test&&!$('vmainok').checked)throw new Error('Mainnet locked: tick mainnet approval, or choose a testnet chain.');
+ if(!c.test&&mode!=='mainnet')throw new Error('Page mode is Testnet but vault chain is Mainnet. Align modes.');
+ await vSwitch();return addr}
+function vdata(sel,arg){return sel+(arg?arg.replace(/^0x/,'').padStart(64,'0'):'')}
+function vSync(){const k=$('vchain').value,c=vchain();$('vsym').textContent=c.sym;
+ $('vaddr').value=localStorage.getItem('vault-'+k)||OFFICIAL_VAULT[k]||'';
+ localStorage.setItem('vault-chain',k);
+ vlog('Vault chain: '+c.name+' ('+c.sym+')'+(c.test?' — testnet, faucet funds only.':' — MAINNET, approval + audit/legal gate.'))}
+$('vchain').value=localStorage.getItem('vault-chain')||'sepolia';if(!VCHAINS[$('vchain').value])$('vchain').value='sepolia';
+$('vchain').onchange=vSync;vSync();
+$('vbal').onclick=async()=>{try{const a=await vcheck(),c=vchain();const r=await wprov.request({method:'eth_call',params:[{to:a,data:vdata('0x27e235e3',waddr)},'latest']});vlog('Vault balance ('+c.name+'): '+(Number(BigInt(r))/1e18)+' '+c.sym+'\nwallet '+waddr+'\ncontract '+a)}catch(e){vlog('❌ '+e.message)}};
+$('vdep').onclick=async()=>{try{const a=await vcheck(),c=vchain(),wei=vWei();
+ if(!c.test&&!confirm('MAINNET deposit '+$('vamt').value+' ETH to vault '+a+' ? Real money + gas. Withdrawable to yourself per contract.'))return;
+ const tx=await wprov.request({method:'eth_sendTransaction',params:[{from:waddr,to:a,value:'0x'+wei.toString(16),data:'0xd0e30db0'}]});
+ vlog('🏦 Deposit submitted ('+c.name+') '+$('vamt').value+' '+c.sym+'\ntx '+tx+'\n'+c.explorer+'/tx/'+tx)}catch(e){vlog('❌ Deposit not sent: '+e.message)}};
+$('vwd').onclick=async()=>{try{const a=await vcheck(),c=vchain(),wei=vWei();
+ if(!c.test&&!confirm('MAINNET withdraw '+$('vamt').value+' ETH from vault '+a+' to yourself? Gas applies.'))return;
+ const tx=await wprov.request({method:'eth_sendTransaction',params:[{from:waddr,to:a,value:'0x0',data:vdata('0x2e1a7d4d',wei.toString(16))}]});
+ vlog('🏦 Withdraw submitted ('+c.name+') '+$('vamt').value+' '+c.sym+' to yourself\ntx '+tx+'\n'+c.explorer+'/tx/'+tx)}catch(e){vlog('❌ Withdraw not sent: '+e.message)}};
+</script></body></html>
