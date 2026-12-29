@@ -1,0 +1,39 @@
+name: Publish bundle
+on:
+  push:
+    paths:
+      - 'aried-muse-github-io-tari.zip'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip bundle to repo root
+        run: |
+          set -e
+          mkdir -p /tmp/bundle
+          unzip -o aried-muse-github-io-tari.zip -d /tmp/bundle
+          ls -la /tmp/bundle
+          src=/tmp/bundle
+          if [ ! -f "$src/index.html" ]; then
+            for d in /tmp/bundle/*/; do
+              if [ -f "${d}index.html" ]; then src="${d%/}"; break; fi
+            done
+          fi
+          echo "Bundle source: $src"
+          ls -la "$src"
+          rm -rf "$src/.git"
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name 'aried-muse-github-io-tari.zip' ! -name .github -exec rm -rf {} +
+          cp -a "$src"/. .
+          find . -mindepth 2 -name .git -prune -exec rm -rf {} + || true
+          rm -f aried-muse-github-io-tari.zip
+          rm -f .github/workflows/publish-bundle.yml
+          ls -la
+          git config user.name 'aried-muse'
+          git config user.email 'ariednid@gmail.com'
+          git add -A
+          git status --short
+          git commit -m 'Publish 122 lanes' || exit 0
+          git push
