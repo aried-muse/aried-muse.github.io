@@ -66,7 +66,8 @@ for g in groups:
         blob = json.dumps(l)
         assert "~/" not in blob and "/home/" not in blob and not BAD.search(blob), l
 
-data = {"updated": "2026-12-29 01:40 WIB", "total": total, "crypto": crypto,
+updated_m = re.search(r"Updated: ([0-9-]+ [0-9:]+ WIB)", SRC.read_text())
+data = {"updated": updated_m.group(1) if updated_m else "2026-12-29 07:11 WIB", "total": total, "crypto": crypto,
         "noncrypto": total - crypto, "groups": groups}
 (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
 
