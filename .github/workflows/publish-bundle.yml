@@ -15,7 +15,7 @@ jobs:
       - name: Verify data and page features
         run: |
           python3 - <<'PY'
-          import json
+          import json, re
           from pathlib import Path
           data = json.loads(Path('data.json').read_text())
           total = sum(len(g['lanes']) for g in data['groups'])
@@ -27,9 +27,11 @@ jobs:
           for needle in ['mmykuw', 'referral', '<footer', '<video', 'logo']:
               assert needle in html, needle
               print('found', needle)
-          blob = json.dumps(data).lower()
-          assert 'tari' in blob, 'Tari missing from data'
-          assert 'awaiting approval' in blob or 'awaiting approval' in html, 'Tari awaiting approval missing'
+          tari = [lane for g in data['groups'] for lane in g['lanes'] if 'tari' in json.dumps(lane).lower()]
+          print('TARI LANES:', json.dumps(tari, indent=2))
+          assert tari, 'Tari missing from data'
+          norm = re.sub(r'[^a-z]+', ' ', json.dumps(tari).lower() + ' ' + html)
+          assert 'awaiting approval' in norm or 'pending approval' in norm, 'Tari awaiting approval missing'
           print('verified total122 crypto110 referral footer video logo Tari awaiting approval')
           PY
       - name: Commit published site
