@@ -29,3 +29,7 @@ then paste the address into the game UI vault panel. Never share deployer key.
 Game page vault panel: Sepolia-only deposit / withdraw / balance via injected
 EVM wallet, amount + contract address inputs, warnings, mainnet locked.
 Referral MMYKUW bottom/footer only.
+
+Burner deployer (testnet-only, key owner-only, never fund mainnet): `0xbd965a2a823748da60974199ba6e60d4b7e8ef5b`. Faucet sweep + claim queue: FAUCETS.md (Sepolia/Arc/LitVM/DogeOS + Circle USDC/EURC/cirBTC multichain). Deploy: `python3 deploy.py sepolia|arc|litvm|dogeos`. Balances 0 at 2026-12-29 03:05 WIB, awaiting captcha/PoW claims. Referral MMYKUW bottom/footer only.
+
+Vault testnet LIVE 2026-12-29: `0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a` Sepolia/Arc/LitVM/DogeOS + Base/Arb/OP Sepolia (expanded ~09:26 WIB, deploy txs `0xa7646ae5…f0686`/`0x4dc3d5c2…f0b0`/`0x240bcfa7…346b`), deposit/withdraw 0.001 tested all 7. Mainnet none official, approval+audit/legal gated.

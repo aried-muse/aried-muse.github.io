@@ -35,4 +35,6 @@ Vault testnet deployer (burner, testnet-only): `0xbd965a2a823748da60974199ba6e60
 
 Vault testnet LIVE 2026-12-29: `0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a` Sepolia/Arc/LitVM/DogeOS, deposit/withdraw 0.001 tested. Mainnet none official, approval+audit/legal gated.
 
+Vault expanded 2026-12-29 ~09:26 WIB: same contract deployed Base/Arb/OP Sepolia (deploy txs `0xa7646ae5…f0686`, `0x4dc3d5c2…f0b0`, `0x240bcfa7…346b`), deposit/withdraw 0.001 tested all 3 — 7 testnets total, testnet only, mainnet approval+audit/legal gated.
+
 🍊 Muse referral: `MMYKUW` — Aried's referral code for Muse (muse.ai). Keep at bottom/footer only on every sync.

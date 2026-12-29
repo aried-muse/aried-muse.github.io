@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.24;
+pragma solidity ^0.6.12; // testnet artifact; mainnet: bump to ^0.8.24 (drop constructor visibility) + audit
 
 /// @title OrangeLobsterVault — non-custodial personal escrow for playing
 /// @notice Deposit your own ETH, withdraw your own ETH anytime. That is all.
@@ -18,67 +18,64 @@ contract OrangeLobsterVault {
     event Withdrawn(address indexed user, uint256 amount, uint256 newBalance);
     event DepositsPaused(bool paused);
 
-    error ZeroAmount();
-    error InsufficientBalance(uint256 have, uint256 want);
-    error DepositsArePaused();
-    error NotOwner();
-    error Reentrant();
-    error TransferFailed();
-
     modifier nonReentrant() {
-        if (_lock != 0) revert Reentrant();
+        require(_lock == 0, "reentrant");
         _lock = 1;
         _;
         _lock = 0;
     }
 
-    constructor() {
+    constructor() public {
         owner = msg.sender;
     }
 
     /// @notice Deposit ETH into your own vault balance. Refundable anytime.
     function deposit() external payable nonReentrant {
-        if (depositsPaused) revert DepositsArePaused();
-        if (msg.value == 0) revert ZeroAmount();
-        balances[msg.sender] += msg.value;
+        require(!depositsPaused, "deposits paused");
+        require(msg.value > 0, "zero amount");
+        uint256 newBal = balances[msg.sender] + msg.value;
+        require(newBal >= balances[msg.sender], "overflow");
+        balances[msg.sender] = newBal;
         totalDeposited += msg.value;
         emit Deposited(msg.sender, msg.value, balances[msg.sender]);
     }
 
     receive() external payable {
         // Plain sends are treated as deposits to the sender's own balance.
-        if (depositsPaused) revert DepositsArePaused();
-        if (msg.value == 0) revert ZeroAmount();
-        balances[msg.sender] += msg.value;
+        require(!depositsPaused, "deposits paused");
+        require(msg.value > 0, "zero amount");
+        uint256 newBal = balances[msg.sender] + msg.value;
+        require(newBal >= balances[msg.sender], "overflow");
+        balances[msg.sender] = newBal;
         totalDeposited += msg.value;
         emit Deposited(msg.sender, msg.value, balances[msg.sender]);
     }
 
     /// @notice Withdraw up to your own balance, to yourself only. Always open.
     function withdraw(uint256 amount) external nonReentrant {
-        if (amount == 0) revert ZeroAmount();
+        require(amount > 0, "zero amount");
         uint256 bal = balances[msg.sender];
-        if (amount > bal) revert InsufficientBalance(bal, amount);
+        require(amount <= bal, "insufficient balance");
         balances[msg.sender] = bal - amount; // effects before interaction
         totalDeposited -= amount;
         (bool ok, ) = msg.sender.call{value: amount}("");
-        if (!ok) revert TransferFailed();
+        require(ok, "transfer failed");
         emit Withdrawn(msg.sender, amount, balances[msg.sender]);
     }
 
     function withdrawAll() external nonReentrant {
         uint256 bal = balances[msg.sender];
-        if (bal == 0) revert ZeroAmount();
+        require(bal > 0, "zero amount");
         balances[msg.sender] = 0;
         totalDeposited -= bal;
         (bool ok, ) = msg.sender.call{value: bal}("");
-        if (!ok) revert TransferFailed();
+        require(ok, "transfer failed");
         emit Withdrawn(msg.sender, bal, 0);
     }
 
     /// @notice Emergency brake for NEW deposits only. Cannot touch balances.
     function setDepositsPaused(bool paused) external {
-        if (msg.sender != owner) revert NotOwner();
+        require(msg.sender == owner, "not owner");
         depositsPaused = paused;
         emit DepositsPaused(paused);
     }

@@ -214,5 +214,7 @@ Vault testnet deployer (burner, testnet-only): `0xbd965a2a823748da60974199ba6e60
 
 Vault testnet LIVE 2026-12-29: `0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a` Sepolia/Arc/LitVM/DogeOS, deposit/withdraw 0.001 tested. Mainnet none official, approval+audit/legal gated.
 
+Vault expanded 2026-12-29 ~09:26 WIB: same contract `0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a` deployed Base Sepolia (tx `0xa7646ae5d4d86f81e4c05f0e5854dfdbbb8232ea2e62eb391b8d4ffb677f0686`), Arb Sepolia (tx `0x4dc3d5c2e89ed3b406b7db70d2bf7c8ed32921c6b589ab790bead3eec335f0b0`), OP Sepolia (tx `0x240bcfa7dcc13734f9d2f1413221a127fcba47bdcf90834ebc9e2aafc1ba346b`) from burner funded by free OpenFaucet PoW 0.012 ETH each; deposit/withdraw 0.001 tested all 3 (0→0.001→0, status 0x1). Now 7 testnets total. Mainnet still none official, Aried approval+audit/legal gated.
+
 🍊 Muse referral: `MMYKUW` — https://muse.ai/invite/MMYKUW
 (bottom/footer only, on every sync)

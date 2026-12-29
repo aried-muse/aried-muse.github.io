@@ -80,7 +80,7 @@ footer .ref button{background:#fff;color:#222;border:none;margin-left:6px;paddin
 <p><label>Amount <span id="vsym">ETH</span> <input id="vamt" type="number" min="0" step="0.001" value="0.001" style="width:110px"></label></p>
 <div class="row" style="justify-content:flex-start"><button id="vbal">Balance</button><button id="vdep" class="primary">Deposit</button><button id="vwd">Withdraw</button></div>
 <label><input type="checkbox" id="vmainok"> <span><b>Mainnet approval:</b> I understand mainnet deposit/withdraw is real ETH + gas, contract risk exists, audit/legal gate applies.</span></label>
-<div id="vlog">Connect EVM wallet above, choose vault chain, paste deployed vault address. Official testnet vault LIVE 0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a on Sepolia/Arc/LitVM/DogeOS (deposit/withdraw tested 0.001). Mainnet: none official yet.</div>
+<div id="vlog">Connect EVM wallet above, choose vault chain, paste deployed vault address. Official testnet vault LIVE 0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a on Sepolia/Arc/LitVM/DogeOS/Base Sepolia/Arb Sepolia/OP Sepolia (deposit/withdraw tested 0.001 on all 7). Mainnet: none official yet.</div>
 <p>Contract source: <a href="https://github.com/aried-muse/aried-muse.github.io">GitHub repo</a> · SOL/TRX/SUI/NEAR vaults = same pattern later; BTC message-only (no smart escrow).</p></section>
 <footer><div class="ref">🍊 Muse referral: <span id="refcode">MMYKUW</span><button id="copyref">Copy</button><br><a href="https://muse.ai/invite/MMYKUW" style="color:#fff">muse.ai/invite/MMYKUW</a></div>
 <p>Orange Lobster: Sats Stack — by aried.muse 🍊🦞 · <a href="../">Solo Working List</a></p></footer>
@@ -253,7 +253,7 @@ const VCHAINS={
  'arb-sepolia':{id:'0x66eee',name:'Arbitrum Sepolia',sym:'ETH',rpc:'https://sepolia-rollup.arbitrum.io/rpc',explorer:'https://sepolia.arbiscan.io',test:1},
  'op-sepolia':{id:'0xaa37dc',name:'OP Sepolia',sym:'ETH',rpc:'https://sepolia.optimism.io',explorer:'https://sepolia-optimism.etherscan.io',test:1},
  mainnet:{id:'0x1',name:'Ethereum Mainnet',sym:'ETH',rpc:'https://eth.llamarpc.com',explorer:'https://etherscan.io',test:0}};
-const OFFICIAL_VAULT={sepolia:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',arc:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',litvm:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',dogeos:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a'};
+const OFFICIAL_VAULT={sepolia:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',arc:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',litvm:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a',dogeos:'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a','base-sepolia':'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a','arb-sepolia':'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a','op-sepolia':'0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a'};
 function vchain(){return VCHAINS[$('vchain').value]}
 function vlog(m){$('vlog').textContent=m}
 function vWei(){const a=parseFloat($('vamt').value);if(!(a>0))throw new Error('Amount must be > 0');return BigInt(Math.round(a*1e6))*10n**12n}

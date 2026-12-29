@@ -58,8 +58,8 @@ for ln in lines:
 
 total = sum(len(g["lanes"]) for g in groups)
 crypto = sum(len(g["lanes"]) for g in groups if g["primary"] == "Crypto")
-assert total == 110, total
-assert crypto == 98, crypto
+assert total == 120, total
+assert crypto == 108, crypto
 for g in groups:
     for l in g["lanes"]:
         assert l["wallet"] and l["email"], l
