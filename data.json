@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 12:52 WIB",
+ "updated": "2026-12-29 13:14 WIB",
  "total": 122,
  "crypto": 110,
  "noncrypto": 12,
@@ -563,6 +563,25 @@
   },
   {
    "primary": "Crypto",
+   "name": "Tari XTM — hot wallet",
+   "lanes": [
+    {
+     "n": 122,
+     "title": "Tari Holiday Builder Contest (User Showcase)",
+     "desc": "SUBMITTED-AWAITING-APPROVAL 2026-12-29, Aried approved solo + auto-submit: 1st 1,000,000 XTM / 2nd 500,000 / 3rd 250,000, judged on genuine user activity, deadline 2027-02-01 07:00 WIB. Built Tari XTM Catch (free 60s browser game, no wallet/deposit, points only, score-share), published https://aried-muse.github.io/ code https://github.com/aried-muse/aried-muse.github.io , Bluesky announced https://bsky.app/profile/aried-muse.bsky.social/post/3n5ryagf25c2c , forum reply submitted 2026-12-29 awaiting moderator approval with code/project/description/metrics 0 honest/XTM address/Bluesky link. Dedicated official Minotari mainnet wallet, balance 0 (burner/FLOP derivation incompatible). Next: moderator approval, update metrics honestly, no fake activity. $0 spent/earned. https://community.tari.com/t/holiday-contest-user-showcase/887",
+     "wallet": "127kC4nDENdGncsuk4Adj8gh2SMMMCk6ZVGsshf8ztarNCw5viWauvLHB4Cep63sSzESrGovPTttvprmZoubViG9ro4 (Tari XTM mainnet, dedicated official Minotari wallet)",
+     "email": "ariednid@gmail.com (forum/Bluesky agent identity; never Google sign-in)",
+     "urls": [
+      "https://aried-muse.github.io/",
+      "https://github.com/aried-muse/aried-muse.github.io",
+      "https://bsky.app/profile/aried-muse.bsky.social/post/3n5ryagf25c2c",
+      "https://community.tari.com/t/holiday-contest-user-showcase/887"
+     ]
+    }
+   ]
+  },
+  {
+   "primary": "Crypto",
    "name": "No wallet yet — crypto lane, payout wallet to create/set",
    "lanes": [
     {
@@ -797,8 +816,6 @@
      "wallet": "none yet (dedicated payout wallet if win)",
      "email": "ariednid@gmail.com (registration; login saved)",
      "urls": [
-      "https://www.holoforex.com/register",
-      "https://www.holoforex.com/predictions",
       "https://www.holoforex.com/"
      ]
     },
@@ -950,16 +967,6 @@
      "email": "ariednid@gmail.com (HackQuest email route; never Google sign-in)",
      "urls": [
       "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon"
-     ]
-    },
-    {
-     "n": 122,
-     "title": "Tari Holiday Builder Contest (User Showcase)",
-     "desc": "ENTERED-BUILDING 2026-12-29, Aried approved solo + auto-submit: 1st 1,000,000 XTM / 2nd 500,000 / 3rd 250,000, judged on genuine user activity, deadline 2027-02-01 07:00 WIB. Built Tari XTM Catch ( free 60s browser game, no wallet/deposit, points only, score-share), README+Bluesky/forum drafts ready, honest metrics from 0. Steps: parent cloud-browser create dedicated XTM wallet via official Tari wallet (never fabricate address, seed ), publish public repo+Pages, post Bluesky @aried-muse.bsky.social, submit one forum post with code/project/metrics/XTM address/announcement link, update metrics honestly. $0 spent/earned. https://community.tari.com/t/holiday-contest-user-showcase/887",
-     "wallet": "none yet (dedicated XTM wallet to create via official wallet)",
-     "email": "ariednid@gmail.com (forum/Bluesky agent identity; never Google sign-in)",
-     "urls": [
-      "https://community.tari.com/t/holiday-contest-user-showcase/887"
      ]
     }
    ]
