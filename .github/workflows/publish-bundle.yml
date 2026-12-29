@@ -10,7 +10,7 @@ jobs:
       - name: Unzip sync122 bundle
         run: |
           unzip -l aried-muse-github-io-sync122.zip
-          unzip -o aried-muse-github-io-sync122.zip
+          unzip -o aried-muse-github-io-sync122.zip -x '.git/*'
           rm aried-muse-github-io-sync122.zip .github/workflows/publish-bundle.yml
       - name: Verify data and page features
         run: |
@@ -36,4 +36,4 @@ jobs:
           git add -A
           git status --short
           git commit -m "Publish sync122 lanes"
-          git push
+          git push origin HEAD:main
