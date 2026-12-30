@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-flavor="orange" data-mode="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$SOLO Pair Registry — Orange Lobster 🍊</title>
+<meta name="description" content="Canonical registry of the five Orange Lobster ($SOLO) pairs created on Zora. None were bought and no liquidity exists.">
+<style>
+:root{--radius:16px}
+html[data-flavor="orange"]{--a:#ff8a00;--b:#e63b2e;--glow:rgba(255,122,0,.35)}
+html[data-flavor="lemon"]{--a:#f5c400;--b:#7ac70c;--glow:rgba(245,196,0,.35)}
+html[data-mode="dark"]{--bg:#17100c;--card:rgba(38,26,20,.92);--ink:#fff4e8;--mut:#cdb6a4;--line:rgba(255,180,120,.22)}
+html[data-mode="light"]{--bg:#fff7ec;--card:rgba(255,255,255,.92);--ink:#2b1a10;--mut:#7a5c48;--line:rgba(180,110,50,.25)}
+@media (prefers-color-scheme:dark){html[data-mode="auto"]{--bg:#17100c;--card:rgba(38,26,20,.92);--ink:#fff4e8;--mut:#cdb6a4;--line:rgba(255,180,120,.22)}}
+@media (prefers-color-scheme:light){html[data-mode="auto"]{--bg:#fff7ec;--card:rgba(255,255,255,.92);--ink:#2b1a10;--mut:#7a5c48;--line:rgba(180,110,50,.25)}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+video.bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28;z-index:-2}
+.veil{position:fixed;inset:0;background:linear-gradient(180deg,transparent,var(--bg) 85%);z-index:-1}
+header,main,footer{max-width:980px;margin:0 auto;padding:16px clamp(12px,4vw,40px)}
+.logo{font-size:2rem}
+h1{font-size:clamp(1.7rem,5vw,3rem);margin:.2em 0;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);max-width:70ch}
+.switch{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.switch button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit}
+.warn{border:2px solid var(--b);background:var(--card);border-radius:var(--radius);padding:18px 20px;margin:20px 0;box-shadow:0 8px 30px var(--glow)}
+.warn strong{font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.card h2{margin:.1em 0 .4em;font-size:1.25rem}
+.chain{color:var(--mut);font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}
+.addr{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;word-break:break-all;background:rgba(127,127,127,.12);border-radius:10px;padding:10px;margin:10px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row a,.row button{font:inherit;font-size:.92rem;border-radius:999px;padding:7px 14px;cursor:pointer;text-decoration:none}
+.row a{background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border:0}
+.row button{background:transparent;color:var(--ink);border:1px solid var(--line)}
+footer{color:var(--mut);font-size:.92rem;border-top:1px solid var(--line);margin-top:28px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<video class="bg" autoplay muted loop playsinline src="../../assets/background.mp4"></video>
+<div class="veil"></div>
+<header>
+  <div class="logo">🍊</div>
+  <h1>Orange Lobster ($SOLO) Pair Registry</h1>
+  <p class="sub">The canonical list of the five $SOLO pairs created on Zora on 2026-12-30 by <a href="https://zora.co/@rorode">@rorode</a> (aried.muse 🍊🦞), free tier, $0 spent. If an address is not on this page, it is not ours.</p>
+  <div class="switch" aria-label="Theme">
+    <button onclick="setFlavor('orange')">🍊 Orange</button>
+    <button onclick="setFlavor('lemon')">🍋 Lemon</button>
+    <button onclick="setMode('auto')">Auto</button>
+    <button onclick="setMode('light')">Light</button>
+    <button onclick="setMode('dark')">Dark</button>
+  </div>
+</header>
+<main>
+  <section class="warn">
+    <strong>⚠️ No liquidity — please read before anything else.</strong>
+    <p>None of these $SOLO pairs were bought, and <b>no liquidity exists</b> behind any of them. They were created for free as a registry experiment only. Any market-cap figure a platform displays for them is a formula artifact, <b>not real value</b> — there is nothing to sell into. Do not buy expecting a market, and beware copycat tokens using the same name or logo.</p>
+  </section>
+  <section class="grid" id="pairs"></section>
+  <p class="sub">Created 2026-12-30, all five available pairs, free tier only. Nothing was bought, funded, or given liquidity — and nothing will be without a public update on this page first.</p>
+</main>
+<footer>
+  <p>🍊 Orange Lobster by aried.muse · <a href="../../">Solo Working List</a> · <a href="../">Play Sats Stack</a></p>
+  <p>Built with Muse — try it: <a href="https://muse.ai/invite/MMYKUW">muse.ai/invite/MMYKUW</a></p>
+</footer>
+<script>
+const PAIRS=[
+ {pair:"SOLO / USDG",chain:"Robinhood Chain (rh)",addr:"0xc82169f187bdcbaa51a5bd450b551d62edfd016f",url:"https://zora.co/token/rh:0xc82169f187bdcbaa51a5bd450b551d62edfd016f"},
+ {pair:"SOLO / SOL",chain:"Solana (sol)",addr:"8jF4aDKoVNpwxk4fngo4QTnj8wc77tf6xxPWvqThFN3z",url:"https://zora.co/token/sol:8jF4aDKoVNpwxk4fngo4QTnj8wc77tf6xxPWvqThFN3z"},
+ {pair:"SOLO / USDC",chain:"Base",addr:"0x70d92e5f25c79b13f2f700b9a5fd987a31c69df9",url:"https://zora.co/token/base:0x70d92e5f25c79b13f2f700b9a5fd987a31c69df9"},
+ {pair:"SOLO / ZORA",chain:"Base",addr:"0xa2f5b59156112e3b67efa2ac45fce89b84fa45f9",url:"https://zora.co/token/base:0xa2f5b59156112e3b67efa2ac45fce89b84fa45f9"},
+ {pair:"SOLO / ANSEM",chain:"Solana (sol)",addr:"FpVUtHUnfQ1zwcohfbXm6AqRSrYC4oynhsoGJ3HMwg2B",url:"https://zora.co/token/sol:FpVUtHUnfQ1zwcohfbXm6AqRSrYC4oynhsoGJ3HMwg2B"}
+];
+document.getElementById('pairs').innerHTML=PAIRS.map(p=>`
+ <article class="card">
+  <div class="chain">${p.chain}</div>
+  <h2>🍊 ${p.pair}</h2>
+  <div class="addr">${p.addr}</div>
+  <div class="row">
+    <a href="${p.url}" target="_blank" rel="noopener">View on Zora</a>
+    <button onclick="navigator.clipboard.writeText('${p.addr}');this.textContent='Copied ✓'">Copy address</button>
+  </div>
+ </article>`).join('');
+function setFlavor(f){document.documentElement.dataset.flavor=f}
+function setMode(m){document.documentElement.dataset.mode=m}
+</script>
+</body>
+</html>
