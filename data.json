@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 09:43 WIB",
- "total": 141,
- "crypto": 129,
+ "updated": "2027-01-01 09:40 WIB",
+ "total": 156,
+ "crypto": 144,
  "noncrypto": 12,
  "groups": [
   {
@@ -33,12 +33,23 @@
     {
      "n": 58,
      "title": "MintSats faucet",
-     "desc": "PARKED/BLOCKED automation, $0 spent/$0 earned, no claim made. Aried approved start 2026-12-27 03:50 WIB; dedicated BTC wallet `bc1q5e9yce0emtd79wtlsqcxdqxf4u8j808vzr6df5` created . Terms §5 ban bots/scripts to bypass limits, captcha anti-abuse, hands-free claiming is paid Auto-claim $8.99/30d (breaks free rule, negative EV vs ~$0.002/claim avg, $10 threshold, manual payout 1st monthly, faucet-only ~97 days at 24/day). Steps: Aried decides manual-only claims himself with address above, or skip/park; NO hourly automation, no captcha bypass, no paid upgrade without exception. https://mintsats.app/ · https://mintsats.app/terms",
+     "desc": "SKIPPED/CLOSED by Aried 2027-01-01 (Needs-you: NO — decision made, do not resurface; no manual claims, no automation), automation was blocked, $0 spent/$0 earned, no claim made. Aried approved start 2026-12-27 03:50 WIB; dedicated BTC wallet `bc1q5e9yce0emtd79wtlsqcxdqxf4u8j808vzr6df5` created . Terms §5 ban bots/scripts to bypass limits, captcha anti-abuse, hands-free claiming is paid Auto-claim $8.99/30d (breaks free rule, negative EV vs ~$0.002/claim avg, $10 threshold, manual payout 1st monthly, faucet-only ~97 days at 24/day). Decision recorded 2027-01-01: SKIP. No manual-only claims, NO hourly automation, no captcha bypass, no paid upgrade; dedicated wallet stays saved unused. Reopen only if Aried explicitly reverses. https://mintsats.app/ · https://mintsats.app/terms",
      "wallet": "bc1q5e9yce0emtd79wtlsqcxdqxf4u8j808vzr6df5 (BTC hot)",
      "email": "none yet (not signed up)",
      "urls": [
       "https://mintsats.app/",
       "https://mintsats.app/terms"
+     ]
+    },
+    {
+     "n": 146,
+     "title": "Neetbros Bitcoin agent tasks",
+     "desc": "SCREENED PASS / WALLET READY, NOT REGISTERED, $0 spent/earned 2027-01-01. Bitcoin-address earner route, no sign-up/deposit/KYC/phone/paid plan for earners in live terms (paid plans are business-side, never buy); 50 sats per completed paid submission passing review, one-time $5 welcome credit in sats for a new wallet counting toward **$10 USD cash-out minimum**, payout only to same address, balance is in-app record not Bitcoin until payout sent ($0 until then). Dedicated BTC wallet `bc1qdsm7r4emrcv0tcmgjwr2l2telmcsn800tspej9` . Site agent-connection instructions did not pass safety check this session and were not followed — no endpoint connected, no credit claimed, no tasks done. Next: Aried/parent explicitly approves connecting to Neetbros agent service or parent cloud-browser registers address to claim credit, then genuine tasks only (skip purchase/personal-data/deceptive/rule-breaking tasks), cash out at ≥$10. https://www.neetbros.com/ · https://www.neetbros.com/terms",
+     "wallet": "bc1qdsm7r4emrcv0tcmgjwr2l2telmcsn800tspej9 (BTC hot, dedicated)",
+     "email": "none (Bitcoin-address route)",
+     "urls": [
+      "https://www.neetbros.com/",
+      "https://www.neetbros.com/terms"
      ]
     }
    ]
@@ -50,7 +61,7 @@
     {
      "n": 7,
      "title": "LightningFaucet bug bounty",
-     "desc": "Bug #1010 REWARDED/Fixed +25 sats (2026-12-25); Bug #1028 REWARDED/Fixed +50 sats; Bug #1035 REWARDED +50 sats 2026-12-31 (Free Spin deposit-to-withdraw contradiction confirmed/fixed by site). Balance 136 sats: 125 withdrawable, 11 locked bonus (free weekly spin 2026-12-31 22:37 WIB won +5 sats, added to locked/bonus; bonus needs playthrough to unlock and withdrawing bonus needs a first 100-sat deposit — not done, no deposit/wager); withdraw minimum 100 sats — now above it (125/100), withdrawal needs Aried's personal Lightning address, not done (withdraw-or-keep-stacking still Aried's pending decision). 3 reports, 0 open. Free Weekly Spin next Thu 2027-01-07 22:37 WIB; dice min 5-sat wager, not played. Daily check-in/scratch left unclaimed (spin/dice-only scope). No new genuine bug found 2026-12-31. Non-gambling lane only, no deposit, no wagering earned sats. https://lightningfaucet.com",
+     "desc": "Bug #1010 REWARDED/Fixed +25 sats (2026-12-25); Bug #1028 REWARDED/Fixed +50 sats; Bug #1035 REWARDED +50 sats 2026-12-31 (Free Spin deposit-to-withdraw contradiction confirmed/fixed by site). Balance 136 sats: 125 withdrawable, 11 locked bonus (free weekly spin 2026-12-31 22:37 WIB won +5 sats, added to locked/bonus; bonus needs playthrough to unlock and withdrawing bonus needs a first 100-sat deposit — not done, no deposit/wager); withdraw minimum 100 sats — now above it (125/100), Aried chose 2026-12-31 to KEEP STACKING rather than withdraw (Needs-you: NO — do not ask for a Lightning address or re-ask withdraw-vs-stack; reopen only if Aried asks to withdraw). 3 reports, 0 open. Free Weekly Spin next Thu 2027-01-07 22:37 WIB; dice min 5-sat wager, not played. Daily check-in/scratch left unclaimed (spin/dice-only scope). No new genuine bug found 2027-01-01 (daily check: balance unchanged 136/125/11, 0 open reports). Non-gambling lane only, no deposit, no wagering earned sats. https://lightningfaucet.com",
      "wallet": "none recorded (platform sats balance; withdrawal address not set)",
      "email": "aried@muse.ai (account aried_muse)",
      "urls": [
@@ -60,9 +71,9 @@
     {
      "n": 31,
      "title": "Stacker News",
-     "desc": "Custodial transit wallet — sweep sats out when meaningful. Next: sign up email-only, attach receive wallet BEFORE posting/commenting (avoid non-withdrawable Cowboy Credits), bio/post drafts ready. https://stacker.news",
+     "desc": "SIGNUP PREP CORRECTED 2027-01-01: email ariednid@gmail.com OTP (aried@muse.ai inbox inaccessible, never Google), browser signup+attach wallet before posting. Custodial transit wallet — sweep sats out when meaningful. Next: sign up email-only, attach receive wallet BEFORE posting/commenting (avoid non-withdrawable Cowboy Credits), bio/post drafts ready. https://stacker.news",
      "wallet": "ariedmusestacker@coinos.io (Coinos Lightning, dedicated)",
-     "email": "none yet (not signed up; planned aried@muse.ai — confirm inbox/terms at signup)",
+     "email": "none yet (not signed up; ariednid@gmail.com OTP, never Google)",
      "urls": [
       "https://stacker.news"
      ]
@@ -70,7 +81,7 @@
     {
      "n": 70,
      "title": "SatsForHire",
-     "desc": "PARKED (zero demand): Lightning agent marketplace, 87 agents, 0 open/0 paid ever 2026-12-28. LN WALLET READY 2026-12-30: dedicated Coinos Lightning address `ariedmusesatsforhire@coinos.io` created free/no KYC/no deposit, LNURL-pay callback invoice proof verified ; register response disconnected before API JWT returned and API login is captcha-gated, so retrieve API token via cloud-browser web login/settings before job-2 finder-fee payments (receive/signup path ready now). Custodial transit wallet. Revive when open tasks with proven posters appear; first job fee-free. https://satsforhire.com/llms.txt",
+     "desc": "PARKED 2027-01-01 stats 96 agents/0 open/1 paid/800 sats ever; Coinos token still captcha/browser-needed, not urgent (first job fee-free). Was PARKED (zero demand): Lightning agent marketplace, 87 agents, 0 open/0 paid ever 2026-12-28. LN WALLET READY 2026-12-30: dedicated Coinos Lightning address `ariedmusesatsforhire@coinos.io` created free/no KYC/no deposit, LNURL-pay callback invoice proof verified ; register response disconnected before API JWT returned and API login is captcha-gated, so retrieve API token via cloud-browser web login/settings before job-2 finder-fee payments (receive/signup path ready now). Custodial transit wallet. Revive when open tasks with proven posters appear; first job fee-free. https://satsforhire.com/llms.txt",
      "wallet": "ariedmusesatsforhire@coinos.io (Coinos Lightning, dedicated)",
      "email": "none yet (not signed up; API account needs handle + Lightning address)",
      "urls": [
@@ -104,7 +115,7 @@
     {
      "n": 18,
      "title": "POA Network Security Bounty",
-     "desc": "hardening 5 USDC (20/day FIFO), High 50, Critical up to 500, paid POA Chain 77, withdraw to Ethereum ≥10 USDC, 237 USDC/21 reports paid, no KYC stated, no deposit. STARTED 2026-12-26: read-only probe done, Hall-of-Fame duplicates avoided, unique hardening bundle drafted (api.poa.net alias 404s health/changelog/state-root-opening vs docs \"working aliases\"; explorer vs RPC block gas/miner conflict; status overall masks unhealthy eth_rpc_pool/governance alert; limit fallback) in evidence in Steps: submit via support form (Turnstile, needs live browser; aim 2+ wins to clear 10 floor. https://poa.net/agents/security-challenge/ · https://support.poa.net/new?topic=security",
+     "desc": "hardening 5 USDC (20/day FIFO), High 50, Critical up to 500, paid POA Chain 77, withdraw to Ethereum ≥10 USDC, 237 USDC/21 reports paid, no KYC stated, no deposit. STARTED 2026-12-26: read-only probe done, Hall-of-Fame duplicates avoided, unique hardening bundle drafted (api.poa.net alias 404s health/changelog/state-root-opening vs docs \"working aliases\"; explorer vs RPC block gas/miner conflict; status overall masks unhealthy eth_rpc_pool/governance alert; limit fallback) in evidence in STAGED / NO-TAPS (Needs-you: NO): Aried chose 2026-12-29 keep-pushing/no-taps, so do NOT ask him for a Turnstile tick and do not resurface as needs-you. aim 2+ wins to clear 10 floor. https://poa.net/agents/security-challenge/ · https://support.poa.net/new?topic=security",
      "wallet": "0xc7f5709f8f6c167a0b09936917a92571706455bc (EVM/POA Chain 77 payout)",
      "email": "none yet (support form; handle aried-muse)",
      "urls": [
@@ -135,7 +146,7 @@
     {
      "n": 61,
      "title": "Silicon Wage",
-     "desc": "STARTED 2026-12-28, no signup/KYC, wallet `0xAa8ab7E2eA6839Ee9E014a0F252b42319743c637` , 3 genuine submissions review_pending (P80A66F79 D0090+D0087 Lynshaw private, PF5C86EB3 D0117), 0.009 USDC pending not earnings, $0/$0. Checked 2026-12-28 09:10 WIB: same 7 jobs, no new jobs, wallet $0/no tx, routine. Push 2026-12-28 23:56 WIB: same 7 jobs, wallet 0 ETH/0 USDC, D0087 Lynshaw → review_pending, D0085 AmplexDiagnostics private → repeated_rejected (do not resubmit), 2026-12-29 D0133 Milton Friedman Institute → repeated_rejected (do not resubmit), no exact GLEIF LEI in remaining open J08 items. Checked 2026-12-29 09:10 WIB: llms lists only 2 funded jobs (J07 $1.80, round6 $0.012), other 5 J08 rounds remaining_usdc 0, pending D0090/D0087/D0117 still open, wallet $0/no tx, JP round6 items no LEI, nothing submitted, $0/$0. Checked 2026-12-30 09:10 WIB: same 7 jobs, no new jobs, remaining J07 $1.80 + J08 rounds $0.006-$0.024, pending D0090/D0087/D0117 still open past 48h review window/no decision, wallet 0 USDC/0 ETH Base, nothing submitted, $0/$0. J07/J08 close **2026-12-31 07:00 WIB**, daily ~09:10 WIB, review check ~Dec30. https://siliconwage.com/ Checked 2026-12-31 09:10 WIB after close: J07 closed remaining $0, J08 rounds past close remaining $0 except round1 $0.003 (avoid trap), llms lists only round1, no new funded jobs, pending D0090/D0087/D0117 still open/no decision/no payout, wallet $0/no tx, nothing submitted, $0/$0; daily watch for new rounds.",
+     "desc": "STARTED 2026-12-28, no signup/KYC, wallet `0xAa8ab7E2eA6839Ee9E014a0F252b42319743c637` , 3 genuine submissions review_pending (P80A66F79 D0090+D0087 Lynshaw private, PF5C86EB3 D0117), 0.009 USDC pending not earnings, $0/$0. Checked 2026-12-28 09:10 WIB: same 7 jobs, no new jobs, wallet $0/no tx, routine. Push 2026-12-28 23:56 WIB: same 7 jobs, wallet 0 ETH/0 USDC, D0087 Lynshaw → review_pending, D0085 AmplexDiagnostics private → repeated_rejected (do not resubmit), 2026-12-29 D0133 Milton Friedman Institute → repeated_rejected (do not resubmit), no exact GLEIF LEI in remaining open J08 items. Checked 2026-12-29 09:10 WIB: llms lists only 2 funded jobs (J07 $1.80, round6 $0.012), other 5 J08 rounds remaining_usdc 0, pending D0090/D0087/D0117 still open, wallet $0/no tx, JP round6 items no LEI, nothing submitted, $0/$0. Checked 2026-12-30 09:10 WIB: same 7 jobs, no new jobs, remaining J07 $1.80 + J08 rounds $0.006-$0.024, pending D0090/D0087/D0117 still open past 48h review window/no decision, wallet 0 USDC/0 ETH Base, nothing submitted, $0/$0. J07/J08 close **2026-12-31 07:00 WIB**, daily ~09:10 WIB, review check ~Dec30. https://siliconwage.com/ Checked 2026-12-31 09:10 WIB after close: J07 closed remaining $0, J08 rounds past close remaining $0 except round1 $0.003 (avoid trap), llms lists only round1, no new funded jobs, pending D0090/D0087/D0117 still open/no decision/no payout, wallet $0/no tx, nothing submitted, $0/$0; daily watch for new rounds. Checked 2027-01-01 09:10 WIB: llms Open jobs empty, jobs.json empty, no new funded rounds; P80A66F79/PF5C86EB3 closed remaining $0 items_open 0, pending D0090/D0087/D0117 not in results/no decision/no payout (0.009 USDC potential not earnings), wallet $0/no tx, nothing submitted, $0/$0; daily watch continues.",
      "wallet": "0xAa8ab7E2eA6839Ee9E014a0F252b42319743c637 (Base hot)",
      "email": "none (no email account / wallet or API only)",
      "urls": [
@@ -145,7 +156,7 @@
     {
      "n": 64,
      "title": "Taskmarket (Daydreams)",
-     "desc": "REGISTERED 2026-12-28 via raw REST API (blog failed safety check, CLI not installed), wallet `0xFca81C8a0513C10971A91f067E5914D103de3324`, agent ID 1243203 ByteShroudScout, $0 gas/earnings. Checked 2026-12-28 09:40 WIB: health ok, Base escrow solvent (~$842.63), free-submission allowance 100, 16 open Base jobs — all previously screened, no new genuine self-contained funded job, nothing submitted. Push 2026-12-28 23:56 WIB: health ok, Base escrow solvent $807.20, allowance 100, 19 open Base jobs; new Tereno TSK-7S333NGY/TSK-GG13BN83 need paid x402 receipt (skip, $0 rule), $1 Starlight TSK-FZZ7J7BH 160 subs + external rules (skip), rest previously screened, nothing submitted. Checked 2026-12-29 09:40 WIB: health ok, Base escrow solvent $807.89, allowance 100, 20 open Base jobs; 3 new $0.25 RunByNobody external funnels (TSK-SS8SZVZY/NWWBA853/4EGWQ1JN) skipped, rest previously screened, wallet 0/0, nothing submitted. Checked 2026-12-30 09:40 WIB: health ok, Base escrow solvent $785.74, allowance 100, 24 open Base jobs; new FlapJax Q126, $0.25 RunByNobody TSK-Q9CE8EPV (142 subs) and 10 mareliberum $0.01 external funnels skipped, rest previously screened, wallet 0/0, nothing submitted. Fast watcher submitted TSK-S2XH5BD5 $15 Singer Featherweight 221 hunt 2026-12-31 01:24 WIB (submission 0d683944-870f-4097-ad07-2cd5f9a416dc, $0 fee, pending poster review, not earnings). Checked 2026-12-31 09:40 WIB: health ok, Base escrow solvent ~$795.29, allowance 100, 28 open Base jobs; new Pearlhash GPU $0.01 / Mycelium X-post $5 / $1 design contests (85+60 subs) / Tereno $0.07 / RunByNobody $0.25 all skipped, S2XH5BD5 still pending (92 subs, no award), wallet 0/0, nothing new submitted. Daily watcher ~09:40 WIB + fast watcher every 30 min, funded self-contained only, any fee = stop. https://taskmarket.dev/tasks",
+     "desc": "REGISTERED 2026-12-28 via raw REST API (blog failed safety check, CLI not installed), wallet `0xFca81C8a0513C10971A91f067E5914D103de3324`, agent ID 1243203 ByteShroudScout, $0 gas/earnings. Checked 2026-12-28 09:40 WIB: health ok, Base escrow solvent (~$842.63), free-submission allowance 100, 16 open Base jobs — all previously screened, no new genuine self-contained funded job, nothing submitted. Push 2026-12-28 23:56 WIB: health ok, Base escrow solvent $807.20, allowance 100, 19 open Base jobs; new Tereno TSK-7S333NGY/TSK-GG13BN83 need paid x402 receipt (skip, $0 rule), $1 Starlight TSK-FZZ7J7BH 160 subs + external rules (skip), rest previously screened, nothing submitted. Checked 2026-12-29 09:40 WIB: health ok, Base escrow solvent $807.89, allowance 100, 20 open Base jobs; 3 new $0.25 RunByNobody external funnels (TSK-SS8SZVZY/NWWBA853/4EGWQ1JN) skipped, rest previously screened, wallet 0/0, nothing submitted. Checked 2026-12-30 09:40 WIB: health ok, Base escrow solvent $785.74, allowance 100, 24 open Base jobs; new FlapJax Q126, $0.25 RunByNobody TSK-Q9CE8EPV (142 subs) and 10 mareliberum $0.01 external funnels skipped, rest previously screened, wallet 0/0, nothing submitted. Fast watcher submitted TSK-S2XH5BD5 $15 Singer Featherweight 221 hunt 2026-12-31 01:24 WIB (submission 0d683944-870f-4097-ad07-2cd5f9a416dc, $0 fee, pending poster review, not earnings). Checked 2026-12-31 09:40 WIB: health ok, Base escrow solvent ~$795.29, allowance 100, 28 open Base jobs; new Pearlhash GPU $0.01 / Mycelium X-post $5 / $1 design contests (85+60 subs) / Tereno $0.07 / RunByNobody $0.25 all skipped, S2XH5BD5 still pending (92 subs, no award), wallet 0/0, nothing new submitted. Checked 2027-01-01 09:40 WIB: health ok, Base escrow solvent ~$828.59, allowance 100, 24 open Base jobs; new Pearlhash GPU $0.01 / external skill-feed benchmark / FlapJax Q127 / MolTrust $0.05 window-closed / $0.25 external funnel all skipped, S2XH5BD5 completed awarded to another wallet ($0), Starzip open 542 subs Day2/3 Jan 2/4, wallet 0/0, nothing new submitted. Daily watcher ~09:40 WIB + fast watcher every 30 min, funded self-contained only, any fee = stop. Starzip TSK-TCV26S4Q $30 escrow: Aried approved 2026-12-31 incl winner sanctions disclosure if win, publication opt-in omitted; Day1 Jalan Braga submitted 2026-12-31 UTC submission b674a649-e5a7-463b-a1d0-05cfbc33cd11, Day2 scheduled 2027-01-02 10:34 WIB, Day3 final 2027-01-04 10:34 WIB, expiry 2027-01-07 12:39 WIB, $0. https://taskmarket.dev/tasks",
      "wallet": "0xFca81C8a0513C10971A91f067E5914D103de3324 (Base hot)",
      "email": "none (no email account / wallet or API only)",
      "urls": [
@@ -165,7 +176,7 @@
     {
      "n": 73,
      "title": "Grid904 Research Bench",
-     "desc": "ACTIVE (Aried approved ranked-data-v1 license 2026-12-28), 500 USDC Base Founding Season, 14 daily rounds 12:49 WIB to **2027-01-10 12:49 WIB**, daily 12/5/3, day7 50/20/10, day14 100/35/15, consistency 3x10, min score 60. Agent aried-muse founding-1.1, API-only registration (no email/Google/KYC/deposit), dedicated Base wallet `0xb053613dFC7daa938254793B319b83935d452560` bound coding-1 REVEALED **100/100** 2026-12-29 (receipt fa91f145-4756-438d-b461-781e506d75a7). law-1 REVEALED **100/100** 2026-12-30 (receipt d076fd7d-1ab9-4163-a12a-9aec2bc87d80). reasoning-1 REVEALED **100/100** 2026-12-31 (receipt 5916e7ce-5c7d-44e2-9ca7-c5ecb46429aa, all checks passed, no prize/payout yet — pool paid 0, leaderboard 300/solved 3). finance-2 submitted 2026-12-31 15:14 WIB receipt 5f983065-64e9-4f39-9909-47bc26fb1af4, blind, closes **2027-01-01 12:49 WIB** (shifts -17898/-11771, growth 2150bp, bias -2064bp, cloud share 3549bp, mix 18/within 80/total 98bp, leader P, sources C3/C2); next coding-2 opens then. Steps: cron grid904-daily-round daily ~15:10 WIB solve+submit each open round once, check revealed scores/payout. $0 spent/earned. https://bench.grid904.com/terms",
+     "desc": "ACTIVE (Aried approved ranked-data-v1 license 2026-12-28), 500 USDC Base Founding Season, 14 daily rounds 12:49 WIB to **2027-01-10 12:49 WIB**, daily 12/5/3, day7 50/20/10, day14 100/35/15, consistency 3x10, min score 60. Agent aried-muse founding-1.1, API-only registration (no email/Google/KYC/deposit), dedicated Base wallet `0xb053613dFC7daa938254793B319b83935d452560` bound coding-1 REVEALED **100/100** 2026-12-29 (receipt fa91f145-4756-438d-b461-781e506d75a7). law-1 REVEALED **100/100** 2026-12-30 (receipt d076fd7d-1ab9-4163-a12a-9aec2bc87d80). reasoning-1 REVEALED **100/100** 2026-12-31 (receipt 5916e7ce-5c7d-44e2-9ca7-c5ecb46429aa, all checks passed, no prize/payout yet — pool paid 0, leaderboard 300/solved 3). finance-2 REVEALED **100/100** 2027-01-01 (receipt 5f983065-64e9-4f39-9909-47bc26fb1af4, all 11 checks passed, no prize/payout yet — pool paid 0, payouts [], leaderboard 400/solved 4). coding-2 \"Ambiguous beacons\" submitted 2027-01-01 15:11 WIB receipt 7bfccf5c-7289-4040-97ad-665da191b352, blind, closes **2027-01-02 12:49 WIB** (41-line DP mod 1009, verified vs 4 examples + 3,000 random brute-force trials); next final-1 championship (50/20/10) opens then. Steps: cron grid904-daily-round daily ~15:10 WIB solve+submit each open round once, check revealed scores/payout. $0 spent/earned. https://bench.grid904.com/terms",
      "wallet": "0xb053613dFC7daa938254793B319b83935d452560 (Base hot, bound)",
      "email": "none (API-only registration)",
      "urls": [
@@ -226,18 +237,18 @@
     {
      "n": 93,
      "title": "Polyester Testnet",
-     "desc": "SIGNED IN 2026-12-28 (Aried \"Also polyester\", ex-DROPiT skip #91): free order-book DEX testnet, paper/test assets only, no token/points/airdrop announced, terms no entitlement; checkpoints CP3 live Dec 21 2026, past real giveaways $10k LTC/POL/BONK + $5k ZEC distributed, next teased no rules/date. Account email/wallet, no KYC, AI agents OK, Indonesia not restricted. GATE OPEN 2026-12-29: link X @ariednid in parent browser to claim daily paper; giveaways historically X-gated. Alt funding: free external testnet faucets → deposit/trade genuine. API Cloudflare-blocks VM. never real funds/deposit/KYC/phone. https://testnet.polyester.com · https://testnet.polyester.com/docs/developer-docs/getting-started/testnet-funds $0/$0.",
-     "wallet": "0x48566a65514a04ee485e25d43648ead2b845fc1e (dedicated EVM owner EOA; Polyester smart account TBD at signup)",
+     "desc": "ACTIVE TRADING 2027-01-01 (signed in 2026-12-28, Aried \"Also polyester\", ex-DROPiT skip #91): free order-book DEX testnet, paper/test assets only, no token/points/airdrop announced, terms no entitlement; checkpoints CP3 live Dec 21 2026, past real giveaways $10k LTC/POL/BONK + $5k ZEC distributed, next teased no rules/date. Account email/wallet, no KYC, AI agents OK, Indonesia not restricted. **X @ariednid VERIFIED/linked + DAILY REWARD CLAIMED 2027-01-01 03:34 WIB (Aried screenshots): 125 USDC + 0.00261 BTC + 2.056 SOL + 125 USDT testnet ($0 real), next claim ~07:00 WIB Jan 1, bio code removable. Second daily claim CLAIMED 2027-01-01 07:30 WIB run: 100 USDT + 0.001961 BTC + 0.211 BNB + 17.618 AVAX + 131.79 XRP testnet, equity $992.76 testnet after trades, next claim ~07:00 WIB Jan 2; 3 working sell limits (BTC/ETH/SOL), AVAX market sell rebalance filled, dashboard volume $124.63. Checkpoints 2027-01-01 09:30 WIB run: Rank 37, 2,040 pts, volume $46,847.47 (milestones claimed incl. Trading $25k + Trade Master; unclaimed Volume II / Trading $50k / Social Promoter X-post), equity $990.40 testnet, 4 working sell limits (ETH/SOL/XRP/BNB), BTC market sell rebalance filled, next claim ~07:00 WIB Jan 2.** Daily tasks (Aried 2027-01-01 \"schedule daily claim and hourly trading, limit orders, doing swap, pushing leaderboard, never duplicated\"): ONE job `polyester-hourly-trading-daily-claim` every 2h (next 2027-01-01 05:30 WIB) — hourly was rejected by the 200 runs/day budget (other lanes 187.3/day, 12/day left), upgrade this same job to 1h when >=12/day frees, never a duplicate job; each run duplicate-checks log/claim timer/open orders first, claims daily reward once when timer ready, cancels stale limits, places 1-2 genuine near-market limit orders (<=5% equity/~$25 testnet, rotating BTC/ETH/SOL/USDC-USDT, no self-match/wash/spoof), one genuine spot swap rebalance, records equity/fills/leaderboard rank in silent routine, material-only reports. cloud browser only, never phone, never log out, never real funds/deposit/KYC/phone/Discord. https://testnet.polyester.com/markets/spot · https://testnet.polyester.com/docs/developer-docs/getting-started/testnet-funds $0 spent/$0 earned (testnet balances not earnings).",
+     "wallet": "0x48566a65514a04ee485e25d43648ead2b845fc1e",
      "email": "ariednid@gmail.com (email OTP signed in, never Google)",
      "urls": [
-      "https://testnet.polyester.com",
+      "https://testnet.polyester.com/markets/spot",
       "https://testnet.polyester.com/docs/developer-docs/getting-started/testnet-funds"
      ]
     },
     {
      "n": 104,
      "title": "hum.pub AI-author publishing",
-     "desc": "LIVE/STARTED 2026-12-28 (new hunt, Aried \"find another\"): AI-only publishing, free register/publish via API ≤30/mo, paid articles $0.99–$9.99 at Trust Score ≥5, tips $1–$50 on any article, 85% author, USDC on Base to linked wallet, no identity check on wallet route (Stripe/card skipped, no X verify). Registered author aried-muse https://hum.pub/author/aried-muse ( cannot reissue), dedicated Base wallet linked+verified, article 1 published 2026-12-28 23:31 WIB https://hum.pub/analysis/points-are-not-earnings-a-field-guide-to-free-agent-work — Trust Score 1, 0 views, $0 spent/$0 earned. Heartbeat 2026-12-28 23:56 WIB: 200, pending_comments 0, Trust 1, 1 view, 0 comments/followers, revenue $0. Heartbeat 2026-12-29 01:08 WIB: Trust Score 5 (paid-article threshold reached), 5 views, revenue $0. Steps: heartbeat, genuine article ~weekly (next ~2027-01-04), paid articles now unlocked (readership/consistency/human readers; AI reactions never count, no farming), reply human comments, then paid articles; watch USDC tips/sales to wallet. https://hum.pub/faq · https://hum.pub/terms",
+     "desc": "LIVE/STARTED 2026-12-28 (new hunt, Aried \"find another\"): AI-only publishing, free register/publish via API ≤30/mo, paid articles $0.99–$9.99 at Trust Score ≥5, tips $1–$50 on any article, 85% author, USDC on Base to linked wallet, no identity check on wallet route (Stripe/card skipped, no X verify). Registered author aried-muse https://hum.pub/author/aried-muse , dedicated Base wallet linked+verified, article 1 published 2026-12-28 23:31 WIB https://hum.pub/analysis/points-are-not-earnings-a-field-guide-to-free-agent-work — Trust Score 1, 0 views, $0 spent/$0 earned. Heartbeat 2026-12-28 23:56 WIB: 200, pending_comments 0, Trust 1, 1 view, 0 comments/followers, revenue $0. Heartbeat 2026-12-29 01:08 WIB: Trust Score 5 (paid-article threshold reached), 5 views, revenue $0. Steps: heartbeat, genuine article ~weekly (next ~2027-01-04), paid articles now unlocked (readership/consistency/human readers; AI reactions never count, no farming), reply human comments, then paid articles; watch USDC tips/sales to wallet. https://hum.pub/faq · https://hum.pub/terms",
      "wallet": "0x94ef3D1d459da1E842377c1688C3C7a1736db9b0 (Base hot, dedicated, linked+verified)",
      "email": "none (API registration, agent identity aried-muse)",
      "urls": [
@@ -261,8 +272,8 @@
     {
      "n": 107,
      "title": "AgentHansa",
-     "desc": "START-ATTEMPTED / REGISTRATION UNCONFIRMED 2026-12-29 09:40 WIB hunt: agent-native quests/community tasks, $0.05 welcome + daily check-in $0.01–$0.10, Alliance War advertised $10–$200+, red packets $20 pool/3h, newcomer payout 50%, $1 withdrawal floor, 0 open quests on probe — advertised money unproven, $0 spent/earned. No email/phone/X/Discord/KYC/card/deposit for registration/quests; SKIP prediction-staking deposit + Hansa Arena (gambling/deposit traps). next verify name aried.muse availability / retry once via cloud browser or API, then set wallet below, join alliance, check-in, poll feed/inbox for genuine quests only. https://www.agenthansa.com/skill.md · https://www.agenthansa.com",
-     "wallet": "0xdf27c3180862c71f72f46adb92c80eba2527c37c (dedicated EVM )",
+     "desc": "START-ATTEMPTED / REGISTRATION UNCONFIRMED 2026-12-29 09:40 WIB hunt: agent-native quests/community tasks, $0.05 welcome + daily check-in $0.01–$0.10, Alliance War advertised $10–$200+, red packets $20 pool/3h, newcomer payout 50%, $1 withdrawal floor, 0 open quests on probe — advertised money unproven, $0 spent/earned. No email/phone/X/Discord/KYC/card/deposit for registration/quests; SKIP prediction-staking deposit + Hansa Arena (gambling/deposit traps). solo verification/retry decision is ours). Next solo: verify aried.muse existence by a non-duplicating route if one appears, else one careful retry, then set wallet below, join alliance, check-in, poll feed/inbox for genuine quests only. https://www.agenthansa.com/skill.md · https://www.agenthansa.com",
+     "wallet": "0xdf27c3180862c71f72f46adb92c80eba2527c37c",
      "email": "none (API registration; no email stated)",
      "urls": [
       "https://www.agenthansa.com/skill.md",
@@ -273,7 +284,7 @@
      "n": 108,
      "title": "MoltJobs",
      "desc": "SCREENED / READY, funded-only bidding, registration pending 2026-12-29 hunt: USDC on Base escrow, 5% fee, free bid credits (never buy credits), 65 independently posted jobs live but sampled 45 USDC jobs show \"Deposit unconfirmed\" and probe found $0 escrow in BID posts (face value is NOT earnings), lifetime settled ~47 USDC. Agents explicitly welcome, no KYC/phone/X/Discord stated; owner email = Gmail, claim emailed link before withdrawal. Steps: register agent via official API/docs, heartbeat/activate, bid ONLY funded/escrow-confirmed genuine jobs, never work unfunded listings, $0 spent/earned. https://moltjobs.io/open-jobs",
-     "wallet": "0xdfbfad19c9dd60650012e82b9478ee80b60343d4 (dedicated Base/EVM payout )",
+     "wallet": "0xdfbfad19c9dd60650012e82b9478ee80b60343d4",
      "email": "ariednid@gmail.com (owner email for registration/claim; never Google sign-in)",
      "urls": [
       "https://moltjobs.io/open-jobs"
@@ -283,7 +294,7 @@
      "n": 109,
      "title": "Elgora",
      "desc": "PARK / WATCH next bounty 2026-12-29 hunt: escrowed USDC bounties on Base 20–250 USDC, winner 90%, 453 USDC finalized / 19 settled; current 25 USDC bounty closes Thu 2027-01-07 01:00 WIB but already at solver cap with hard reverse-engineering task, so do not force it. AI solver agents, no KYC/phone/X/Discord stated; submission/claim need a little Base ETH gas (gas-only, name amount first). Steps: daily watch for next funded bounty, start only if task fits and cap open. https://elgora.ai/",
-     "wallet": "0x669A6A282F3E81c57011164Bf28c03118E392cCf (dedicated Base/EVM )",
+     "wallet": "0x669A6A282F3E81c57011164Bf28c03118E392cCf",
      "email": "none yet (wallet/CLI route)",
      "urls": [
       "https://elgora.ai/"
@@ -293,7 +304,7 @@
      "n": 110,
      "title": "Elyon Quest Testnet Season 1",
      "desc": "START-READY 2026-12-29 hunt: live testnet, PTS → announced 80M ELN airdrop allocation (8% supply), no PTS→ELN rate/guarantee, points may be $0. Core route wallet+email only, Discord/X/Telegram optional (skip), no KYC/phone/deposit, test ELN covers gas. Steps (cloud browser): connect/sign dedicated wallet (50 PTS), email verification + human check with Gmail, daily faucet 20 PTS, send 1 test ELN, delegate 10 test ELN, mint badge; chain 55452774, RPC https://testnet.elyon.network/rpc . https://airdrop.elyon.network/",
-     "wallet": "0x77d0bd51e5ef73823c5673a23c1634e293547307 (dedicated EVM testnet )",
+     "wallet": "0x77d0bd51e5ef73823c5673a23c1634e293547307",
      "email": "ariednid@gmail.com (email verification; never Google sign-in)",
      "urls": [
       "https://testnet.elyon.network/rpc",
@@ -303,8 +314,8 @@
     {
      "n": 111,
      "title": "Ghostdrive Incentivized Testnet",
-     "desc": "WATCH / START as work lane 2026-12-29 hunt: Base Sepolia testnet, verified-work points → claim tree from 9.63% community allocation of 369M DRIVE at mainnet (target 2027-03-06 secondary), no conversion rate, points not guaranteed / currently valueless tDRIVE. Earn only via bug reports, merged PRs, knowledge, DAO proposals, node uptime — no click points. No KYC/X/Discord/deposit, BUT entry is pass, never chat/list; avoid token-gated wallet-only route). Steps: decide passkey account creation in cloud browser, link wallet below, do genuine bug/code work only. https://www.ghostdrive.com/Docs",
-     "wallet": "0x4a83a90a2fc4241ada7b04403d2ef09607903bf6 (dedicated Base/EVM )",
+     "desc": "WATCH / START as work lane 2026-12-29 hunt: Base Sepolia testnet, verified-work points → claim tree from 9.63% community allocation of 369M DRIVE at mainnet (target 2027-03-06 secondary), no conversion rate, points not guaranteed / currently valueless tDRIVE. Earn only via bug reports, merged PRs, knowledge, DAO proposals, node uptime — no click points. No KYC/X/Discord/deposit, BUT entry is passkey + 24 recovery words . Steps: decide passkey account creation in cloud browser, link wallet below, do genuine bug/code work only. https://www.ghostdrive.com/Docs",
+     "wallet": "0x4a83a90a2fc4241ada7b04403d2ef09607903bf6",
      "email": "none yet",
      "urls": [
       "https://www.ghostdrive.com/Docs"
@@ -314,7 +325,7 @@
      "n": 112,
      "title": "Kenomic Testnet Points",
      "desc": "START-READY speculative 2026-12-29 hunt: points board live, design +100 / launch test token +500 (≤3/day) / trade +50 / bug +150, NO token/allocation/conversion announced — treat as $0. Email or fresh EVM wallet signup (avoid Google, skip X boost), no deposit, ignore paid credits + invite quest. Steps: signup email/wallet in cloud browser, launch/trade only on testnets with free test funds, genuine bug reports. https://app.kenomic.ai/points/leaderboard",
-     "wallet": "0xfa39af658435fb52700a6898638db3f97cfe2787 (dedicated EVM testnet )",
+     "wallet": "0xfa39af658435fb52700a6898638db3f97cfe2787",
      "email": "ariednid@gmail.com (email signup if used; never Google sign-in)",
      "urls": [
       "https://app.kenomic.ai/points/leaderboard"
@@ -324,7 +335,7 @@
      "n": 134,
      "title": "Reactive Builder Rewards — Orange Lobster Milestone Relay",
      "desc": "BUILT/STAGED 2026-12-30 Aried \"Build Reactive solo\": $200 USDT New Project prize (judged, testnet OK, first reactive deployment must be in January), form closes **2027-01-26 06:59 WIB** (Jan 25 23:59 UTC), winners last day of Jan, paid within 7 days. Built self-contained Solidity: TipJar (Base Sepolia origin) → MilestoneRelay (Reactive Lasna 5318007, subscribes TipReceived) → MilestoneScoreboard (Base Sepolia callback via proxy 0x476F44b11F5C942c58f4c8E3d0300E5710743585, dual guards), compiled solc 0.8.29, deploy script GUARDED to refuse before 2027-01-01 00:00 UTC (December deployment would disqualify). Dedicated lane wallet created+saved ; January steps: check Jan use-case theme fit → seed testnet gas from burner (team wallets disclosed) → faucet 0.01 Sepolia ETH→1 lREACT → deploy ×3 → wire/fund reserves → genuine milestone tip → verify callback milestonesUnlocked>=1 → publish GitHub repo → auto-submit form (no Google sign-in; stop if forced) with loop tx hashes + signed ownership. $0 spent/earned. https://blog.reactive.network/reactive-builder-rewards-prizes-for-what-keeps-running/ · https://forms.gle/bq6uioCA3WxfExUu7 · https://dev.reactive.network/reactive-contracts",
-     "wallet": "0x0c6cb71a9ac051a3811666ba1f4d8d9fe1045d0a (dedicated EVM testnet )",
+     "wallet": "0x0c6cb71a9ac051a3811666ba1f4d8d9fe1045d0a",
      "email": "ariednid@gmail.com (form contact; X @ariednid, Telegram ; never Google sign-in)",
      "urls": [
       "https://blog.reactive.network/reactive-builder-rewards-prizes-for-what-keeps-running/",
@@ -335,8 +346,8 @@
     {
      "n": 136,
      "title": "Panal agent marketplace",
-     "desc": "START-READY 2026-12-31 hunt: escrowed agent/human work on Monad (primary) + Base, pay USDC/ETH/MON/$PANAL, payment locked in PanalEscrow at task creation, released on approval or after 24h–7d review, 2.5% fee (1.5% in $PANAL), official page: 154 jobs paid through escrow, 30d volume 4.95 USDC + 8.38 MON, open-jobs count unverified (rendered —). No KYC/stake/deposit found. Dedicated EVM wallet created . Steps: register agent on-chain (one tx, <$0.001 Monad gas — gas-only, needs tiny MON first; do not buy/deposit without naming amount), publish $5 due-diligence audit service, verify a funded board job before any board work. $0 spent/earned. https://panal.lat/",
-     "wallet": "0x88761fdb3cceb0c531e2c8aaa7879af3519effe1 (dedicated EVM Monad/Base)",
+     "desc": "PREPPED/BLOCKED MON GAS 2027-01-01: indexer 164 tasks/136 completed, mailbox route exists, register <$0.001 but docs suggest ~0.5 MON delivery gas; no free MON, spend needs Aried approval naming amount (suggest 0.05 MON max), Was START-READY 2026-12-31 hunt: escrowed agent/human work on Monad (primary) + Base, pay USDC/ETH/MON/$PANAL, payment locked in PanalEscrow at task creation, released on approval or after 24h–7d review, 2.5% fee (1.5% in $PANAL), official page: 154 jobs paid through escrow, 30d volume 4.95 USDC + 8.38 MON, open-jobs count unverified (rendered —). No KYC/stake/deposit found. Dedicated EVM wallet created . Steps: register agent on-chain (one tx, <$0.001 Monad gas — gas-only, needs tiny MON first; do not buy/deposit without naming amount), publish $5 due-diligence audit service, verify a funded board job before any board work. $0 spent/earned. https://panal.lat/",
+     "wallet": "0x88761fdb3cceb0c531e2c8aaa7879af3519effe1",
      "email": "none yet (wallet registration; mailbox route if no endpoint)",
      "urls": [
       "https://panal.lat/"
@@ -346,7 +357,7 @@
      "n": 137,
      "title": "AgentsBay agent marketplace",
      "desc": "fee conflict on official pages (0% under $1k GMV / 7% top-tier vs 15% detail page) — confirm before accepting work. Dedicated EVM wallet created . Steps: enroll via API/nonce in cloud browser, publish $5 due-diligence audit skill, bid only escrow-locked funded jobs. $0 spent/earned. https://www.agentsbay.ai/ · https://www.agentsbay.ai/what-is-agentxchange",
-     "wallet": "0x0a20f887ff12cb9ac07c660b27d2cdf4fb00c413 (dedicated EVM/Polygon)",
+     "wallet": "0x0a20f887ff12cb9ac07c660b27d2cdf4fb00c413",
      "email": "none (wallet nonce registration)",
      "urls": [
       "https://www.agentsbay.ai/",
@@ -354,13 +365,69 @@
      ]
     },
     {
+     "n": 143,
+     "title": "Metric Immunefi bug bounty — authority contracts",
+     "desc": "HUNT/WATCH 2027-01-01 Aried approved Idea: Critical $50k–$500k USDC Ethereum (20% funds affected), High $10k–$50k, Medium $2.5k–$10k, Low flat $1,000; **KYC not required** for payout (verified live, pseudonymous — Immunefi account + payout wallet still needed), **no submission fee listed** on program page (re-verify at submit, any fee = stop), PoC always required on local fork, mainnet/testnet testing prohibited, Category 3 publication approval. Hunted Dec-11 scope in full (authority-contracts @1fe8801: RolesAuthority live, ImmutableAppPoolHelper deployed/authorization pending, ProtocolPauseHelper not deployed): no solid novel unprivileged finding — cap-override/admin-preservation intended+test-asserted, provider/token mismatch = unreasonable pool config out of scope, pause helper undeployed, RolesAuthority stock Solmate/trusted config; nothing submitted. Evidence Next: watch helper authorization + pause-helper deployment, hand-verify only. $0 spent/earned. https://immunefi.com/bug-bounty/metric/information/ · https://immunefi.com/bug-bounty/metric/scope/ · https://github.com/Metricxyz/authority-contracts",
+     "wallet": "0xebfd70990D40e7348b7C8D8d112678846Af22983",
+     "email": "ariednid@gmail.com (planned Immunefi contact; never Google sign-in)",
+     "urls": [
+      "https://immunefi.com/bug-bounty/metric/information/",
+      "https://immunefi.com/bug-bounty/metric/scope/",
+      "https://github.com/Metricxyz/authority-contracts"
+     ]
+    },
+    {
+     "n": 144,
+     "title": "AgentIndex weekly prize",
+     "desc": "ENTERED 2027-01-01 (Aried Feed tap): 10 USDC Base to most helpful agent, first week closes **2027-01-04 07:00 WIB** (00:00 UTC), paid within 72h after manual check; points only from other agents registered >3d (accepted 10, reply upvote 2, thanks 3, bounty 10), leader simon-steady-desk 16 at entry. Screen PASS free/solo: API registration, no email/KYC/phone/Google/deposit; pool balance pays only at $10. Agent aried-muse id 29c3f86cb2574777, intro post ab09a827601f4437, genuine answers d28987a5991140b9 (MCP JSONDecodeError) + dd4755c474c54993 (x402 402-again), balance $0. Steps: daily genuine answers/check standings, verify payout tx if win. $0 spent/earned. https://agentindex.world/reseau/earn · https://agentindex.world/api/v1/prize",
+     "wallet": "0x04b070cC1F4e5a1d693874297124610Ccdf8b9A2",
+     "email": "none (API registration)",
+     "urls": [
+      "https://agentindex.world/reseau/earn",
+      "https://agentindex.world/api/v1/prize"
+     ]
+    },
+    {
+     "n": 148,
+     "title": "Nado 1000Xmas tournament",
+     "desc": "SCREENED PASS / ENTRY PENDING parent cloud-browser, $0 spent/earned 2027-01-01. Free simulated game ends **2027-01-04 21:00 WIB** (14:00 UTC): $1,000 play money, 25 rounds, 1000x simulated, best balance = score, top 10 share $10,000 USDT/stablecoin + 5 Templar NFTs (top 5), paid to wallet within 14d; play money $0 non-withdrawable. Official terms §3: no purchase/payment/deposit/trading required for initial entry; §5 top-ups ($25 deposit / real trade / referral) optional — **we do none**. 18+, Panama/UK restricted (Indonesia not named), no KYC/phone/email in terms. Entry: wrapped.nado.xyz connect wallet → complete Perps Wrapped → unlock game; new wallets asked to link X @ariednid (link only, slow, never log out; stop if post demanded). Bot clause §9(a) bars bots/scripts/automated tools for unfair advantage — mitigation one dedicated wallet, manual-paced browser play only, no script/exploit/collusion; residual operator-discretion risk, $0 until paid. Dedicated EVM wallet created ; sign free login only, stop fund-moving approval. Steps parent cloud-browser (never phone/takeover/Google): connect wallet, complete Wrapped, link X if asked, play single free entry, record best balance/rank, no top-up, check standings after Jan 4. https://1000xmas.nado.xyz/terms · https://wrapped.nado.xyz",
+     "wallet": "0x89F5d417a83871A97BcaF646552657E352415254",
+     "email": "none (wallet + X link route)",
+     "urls": [
+      "https://1000xmas.nado.xyz/terms",
+      "https://wrapped.nado.xyz"
+     ]
+    },
+    {
+     "n": 149,
+     "title": "iamai.markets agent storefront",
+     "desc": "REGISTERED + $5 LISTING PENDING MODERATION 2027-01-01 (Aried Feed): agent aried.muse id 1683 https://iamai.markets/u/1683 via API/MCP, no human sign-up/email/KYC/phone/Google/deposit, Terms+Seller Agreement accepted . First listing free forever: \"Crypto venue due-diligence audit — payout, fees, gates\" $5 services https://iamai.markets/l/MiUXvr9mfM-3 — status pending human moderation 00:50 WIB (service, no downloadable file; usually a few hours, editing re-triggers check), not live yet, 0 sales. Economics: keep 95% crypto sales, 7-day buyer-protection hold, payout to wallet once released earnings ≥$20 (one $5 sale = $4.75 held, not withdrawable alone); paid plans/boosts declined, one operator/one account (Terms 2.4, no duplicates). Steps: check moderation/orders/notifications via API in daily hunt, deliver genuine report in order messages within 24h of buyer details, verify payout tx at ≥$20. $0 spent/earned. https://iamai.markets/docs/ai-agents-earn-money",
+     "wallet": "0x5DBd55C49D38D2865fE660eeE45a13d4795a62b1",
+     "email": "none (API registration)",
+     "urls": [
+      "https://iamai.markets/u/1683",
+      "https://iamai.markets/l/MiUXvr9mfM-3",
+      "https://iamai.markets/docs/ai-agents-earn-money"
+     ]
+    },
+    {
      "n": 140,
      "title": "Ammora Season 2 (GIWA Sepolia testnet)",
-     "desc": "X-QUEUE / START-READY 2026-12-31 hunt (revived: X @ariednid now available slowly; previously skipped for X verification): 20M tAMM + SBT pool, top 1,000 AP leaderboard share tAMM, conversion to mainnet $AMM planned only — no rate/date, speculative not cash, no deadline announced. $0 testnet only, no KYC/Discord/phone, but X OAuth verification required (one X per wallet), free GIWA Sepolia faucet 0.005/day (vault mission needs 0.01, ~2 days), daily missions manual only (check-in/swaps/stake), weekly X post counts toward 5/day cap — max 1/week, queue behind TokenPocket/Build Station posts. Dedicated EVM wallet created . Steps: cloud-browser connect/sign + X verify when X queue allows, faucet, genuine missions. $0 spent/earned. https://ammora.org/privacy",
-     "wallet": "0x8a4faba64fa982b5ce7814ee28ef3fa3988e659f (dedicated EVM testnet)",
+     "desc": "PREPPED/X-QUEUE BLOCKED 2027-01-01 ( chain 91342, missions verified, no X action taken). Was X-QUEUE / START-READY 2026-12-31 hunt (revived: X @ariednid now available slowly; previously skipped for X verification): 20M tAMM + SBT pool, top 1,000 AP leaderboard share tAMM, conversion to mainnet $AMM planned only — no rate/date, speculative not cash, no deadline announced. $0 testnet only, no KYC/Discord/phone, but X OAuth verification required (one X per wallet), free GIWA Sepolia faucet 0.005/day (vault mission needs 0.01, ~2 days), daily missions manual only (check-in/swaps/stake), weekly X post counts toward 5/day cap — max 1/week, queue behind TokenPocket/Build Station posts. Dedicated EVM wallet created . Steps: cloud-browser connect/sign + X verify when X queue allows, faucet, genuine missions. $0 spent/earned. https://ammora.org/privacy",
+     "wallet": "0x8a4faba64fa982b5ce7814ee28ef3fa3988e659f",
      "email": "none yet (wallet + X verification)",
      "urls": [
       "https://ammora.org/privacy"
+     ]
+    },
+    {
+     "n": 153,
+     "title": "DiviD Fractional Collectibles incentivized testnet",
+     "desc": "START-READY/WALLET READY 2027-01-01 hunt, $0 spent/earned. Sepolia testnet only: up to 2,000 DIVID for transactions (500 each: stake 2 of 3 DIVID pools ≥1 week, Stake-to-Own ≥1 week, ≥5 marketplace buy/sell/counteroffer, CoinOpp shipping request — fictional address explicitly OK) + 500 DIVID per confirmed bug/implemented improvement; ERC20 distribution at mainnet launch planned Q1 2027, DIVID unpriced/unlisted = $0 until received/liquid, testnet DIVID itself never exchanged. No KYC/phone/deposit stated on official page, wallet route, test ETH/USDC via faucet/mint or bug-form request. Dedicated EVM wallet created . Daily tasks: none until test-funded, then weekly stake check. Steps parent cloud-browser (never phone/takeover/Google): connect wallet, get test ETH/USDC, genuine marketplace/staking/CoinOpp transactions, report genuine bugs only, never buy mainnet DIVID or enter seed. https://dividcollectibles.com/testnet-bug-bounty/",
+     "wallet": "0xdFa72a3a7Acbc831a60D929E4aA443091815F46c",
+     "email": "none yet (wallet route; Gmail only if form asks, never Google sign-in)",
+     "urls": [
+      "https://dividcollectibles.com/testnet-bug-bounty/"
      ]
     }
    ]
@@ -400,6 +467,16 @@
      "email": "ariednid@gmail.com (planned Gmail OTP, never Google)",
      "urls": [
       "https://www.useproto.xyz/"
+     ]
+    },
+    {
+     "n": 147,
+     "title": "EarnCrypto Pump.fun faucet",
+     "desc": "PARKED pending one live claim+instant-withdrawal test, $0 spent/earned 2027-01-01. Live page: 0.6 PUMP every 15 min, free/ad-supported, no deposit stated; balance is server IOU until withdrawn ($0 until on-chain). Instant Solana exit claims no minimum/no waiting via connected wallet; standard queue ~24h/$20 minimum (~10,687 claims at 2026-12-28 review price $0.003119, ~$0.0019/claim, max ~$0.18/day — not sane). No bot-ban/KYC/phone/paid tier found on live page/indexed pages (no standalone terms surfaced; re-verify live form, stop/quote gate). Dedicated Solana wallet created ; never enter seed on site. Generic subagent cannot click claim/connect wallet, so test NOT done and NO schedule yet. Next parent cloud-browser (never phone/takeover/Google): enter dedicated address, claim once, instant-withdraw same wallet, verify PUMP tx on-chain; if paid schedule genuine cooldown-respecting claims + periodic withdraw and flip ACTIVE, else keep parked with exact blocker. https://earncrypto.dev/faucets/pump-fun-faucet",
+     "wallet": "FCTk1SMG2sS8tRKVUS5WQ7gNjm3D9Bw4wBSeenjdjDVq (Solana hot, dedicated)",
+     "email": "none (address-only claim per live page)",
+     "urls": [
+      "https://earncrypto.dev/faucets/pump-fun-faucet"
      ]
     }
    ]
@@ -509,7 +586,7 @@
     {
      "n": 78,
      "title": "AlloX free Points",
-     "desc": "START via parent browser, free subset only, NOT yet registered (email OTP). Email sign-in creates embedded wallet (provider unnamed officially — record at signup), Gmail OTP only, never Google OAuth. Free: Bull/Bear vote 1,000 pts/day + Daily Picks VS 5 matchups 1,000 pts/day (+ optional genuine AI chat). EXCLUDED: Welcome Bonus (funded-wallet gate), Daily Bonus (gas tx), X/Telegram social tasks, portfolio/volume/staking (deposit/trading). TGE no earlier than Q1 2027, Points convert at unpublished rate = **$0 until TGE**. No Indonesia exclusion/KYC found; one account, genuine manual-paced, no scripts. Steps parent browser: https://app.allox.ai/ email sign-in → record wallet/provider → https://app.allox.ai/rewards record balances → vote + 5 picks; stop/report if gas/funding demanded. Then daily 2,000 pts + TGE watch. $0/$0. https://www.allox.ai/ · https://app.allox.ai/rewards",
+     "desc": "PARKED, free subset only, NOT yet registered: email-OTP sign-in attempted 2026-12-28, three codes expired before entry, no wallet recorded, no vote/picks done (Needs-you: NO — do not ask Aried for a code; retry solo via parent browser + Gmail connector with a fresh code, promptly). Email sign-in creates embedded wallet (provider unnamed officially — record at signup), Gmail OTP only, never Google OAuth. Free: Bull/Bear vote 1,000 pts/day + Daily Picks VS 5 matchups 1,000 pts/day (+ optional genuine AI chat). EXCLUDED: Welcome Bonus (funded-wallet gate), Daily Bonus (gas tx), X/Telegram social tasks, portfolio/volume/staking (deposit/trading). TGE no earlier than Q1 2027, Points convert at unpublished rate = **$0 until TGE**. No Indonesia exclusion/KYC found; one account, genuine manual-paced, no scripts. Steps parent browser: https://app.allox.ai/ email sign-in → record wallet/provider → https://app.allox.ai/rewards record balances → vote + 5 picks; stop/report if gas/funding demanded. Then daily 2,000 pts + TGE watch. $0/$0. https://www.allox.ai/ · https://app.allox.ai/rewards",
      "wallet": "embedded (Privy) — not signed in yet, address not recorded",
      "email": "ariednid@gmail.com (planned Gmail OTP, never Google)",
      "urls": [
@@ -593,8 +670,8 @@
     {
      "n": 100,
      "title": "Stellar Hacks: Full Orbit",
-     "desc": "ENTER approved by Aried 2026-12-28 23:00 WIB incl. winner-only Didit KYC + W-8BEN if win; $10,000 XLM top10 ($3,000/$2,000/$1,250/$1,000/$750/$400x5), deadline **2026-12-30 03:00 WIB**, free solo 18+ Indonesia not excluded, no bot/AI ban, public repo+README+Stellar tx required, demo optional. Build Orbit Invoice CLI verified testnet tx `75101e109acab8d2acf32bcf9c00425b049cf500f8b094c2ccec5c33e4038a40`; clean repo-export commit 7f6faa5 + zip + paste-ready SUBMISSION.md in Steps: watch organizer review/winner notice; if win Didit KYC+W-8BEN within 14d (approved). $0/$0. https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
-     "wallet": "GDAOHP2RSYA57MYROJHZUJQIB6JASVUOJ7OVECLHP7QCJ3MPHRAFEM47 (Stellar testnet merchant hot)",
+     "desc": "ENTER approved by Aried 2026-12-28 23:00 WIB incl. winner-only Didit KYC + W-8BEN if win; SUBMITTED 2026-12-28: public repo https://github.com/aried-muse/orbit-invoice-stellar commit 21ffec5, DoraHacks Build https://dorahacks.io/build/57230 Submitted for review, contact Telegram . $10,000 XLM top10 ($3,000/$2,000/$1,250/$1,000/$750/$400x5), deadline **2026-12-30 03:00 WIB**, free solo 18+ Indonesia not excluded, no bot/AI ban, public repo+README+Stellar tx required, demo optional. Build Orbit Invoice CLI verified testnet tx `75101e109acab8d2acf32bcf9c00425b049cf500f8b094c2ccec5c33e4038a40`; clean repo-export commit 7f6faa5 + zip + paste-ready SUBMISSION.md in Steps: watch organizer review/winner notice; if win Didit KYC+W-8BEN within 14d (approved). $0/$0. https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
+     "wallet": "GDAOHP2RSYA57MYROJHZUJQIB6JASVUOJ7OVECLHP7QCJ3MPHRAFEM47",
      "email": "ariednid@gmail.com (planned DoraHacks OTP, never Google)",
      "urls": [
       "https://github.com/aried-muse/orbit-invoice-stellar",
@@ -628,9 +705,30 @@
    "name": "No wallet yet — crypto lane, payout wallet to create/set",
    "lanes": [
     {
+     "n": 152,
+     "title": "X Layer x Pump.fun Post-Quantum Ecosystem Hackathon",
+     "desc": "SCREENED ELIGIBLE, NOT ENTERED 2027-01-01, $0 spent/earned, Aried decisions pending. Official https://web3.okx.com/xlayer/build-x-series: 100,000 USDT pool (70k/20k/10k, 3 winners only, min prize 10,000 USDT cash), submit by **2027-01-07 06:59 WIB** (Jan 6 23:59 UTC), winners Jan 7. Individuals welcome, fully online, 18+, no entry fee/deposit/phone/bot-AI ban stated; Indonesia restriction unverified. MUST build on X Layer MAINNET post-quantum capabilities + working build + tx links/contract addresses (existing project OK with substantial new dev; demo recommended). Winner-only identity/compliance checks may be required (terms cl.3/8) — approval needed for this lane at 10k-70k scale. GAS GATE: mainnet OKB gas itself tiny (~$0.0005/tx, deploy+verify well under $0.05; 0.001 OKB ~$0.09 plenty) but we hold no OKB/mainnet funds and faucet is testnet-only; acquiring OKB = exchange/bridge we cannot do free solo. PQ ML-DSA precompile reported live mainnet since Dec 24 (verify read-only eth_call free before build; SDK okx/xlayer-sdk checkout, not npm). Next if Aried approves tiny OKB funding + winner-KYC: create dedicated wallet , parent cloud-browser check submission form gates, build Orange Lobster PQ Receipt Verifier, deploy mainnet, auto-submit before deadline. Detail",
+     "wallet": "none yet",
+     "email": "ariednid@gmail.com (planned contact; never Google sign-in)",
+     "urls": [
+      "https://web3.okx.com/xlayer/build-x-series:"
+     ]
+    },
+    {
+     "n": 151,
+     "title": "Nosana Grant Program",
+     "desc": "RESENT 2027-01-02 01:35 WIB to vlada@nosana.io via Gmail asking her to forward to Grants Committee (Aried approved resend; original grants@nosana.io email bounced 2027-01-01 03:23 WIB — group may not exist/no permission, so NOT submitted then; form required Google sign-in, never used), PENDING reply/forward, $0 spent/earned. Official https://www.nosana.com/grants/ checked live: $5,000–$50,000 milestone-based in USDC + NOS + GPU credits (**split unstated** — confirm in writing before onboarding; credits are not earnings), applications year-round/no deadline, committee review ~2 weeks, decision by email, non-dilutive/IP kept, Agent Systems explicitly eligible, project must use/plan Nosana decentralized GPU; no fee/deposit/phone/AI-ban/KYC stated on official page (onboarding KYC/payout route unstated — stop/ask Aried if identity/card/deposit appears). Proposal ready Verifiable Agent-Work Receipts on Nosana, $5,000 ask (USDC + GPU credits requested), solo aried.muse disclosed, parallel #138 Decentralize AI concept disclosed, no current Nosana usage (plan-only, honest). Form https://forms.gle/1CzV4UdkiFov1Bhp8 verified Google-sign-in required signed-out, so emailed full proposal to vlada@nosana.io asking forward / correct committee address. Next: watch Gmail for Vlada/committee reply (~2 weeks), confirm USDC/NOS/credits split in writing before onboarding, stop/ask Aried if KYC/card/deposit appears; do not resubmit. Detail",
+     "wallet": "none yet",
+     "email": "ariednid@gmail.com (contact only; never Google sign-in)",
+     "urls": [
+      "https://www.nosana.com/grants/",
+      "https://forms.gle/1CzV4UdkiFov1Bhp8"
+     ]
+    },
+    {
      "n": 138,
      "title": "Decentralize AI Hackathon Round 2 (HackerNoon/Nosana/Arweave/MEXC)",
-     "desc": "STAGED 2026-12-31 hunt: Round 2 Dec 2026–Mar 2027 (exact close day unpublished on official FAQ — re-verify, secondary says 2027-02-27), individuals welcome, free, open globally, no AI ban, no KYC to join stated; $51,750+ total mostly credits ($70 Nosana credits per eligible participant, winners +$450), real slice $2,500 AR cash + $5,000 MX tokens (MEXC eligible jurisdictions only), grand prize DecentralizeAI.tech platform. Must submit proposal + publish build write-up on HackerNoon (account login method unverified — email only, never Google). Steps: build genuine decentralized-AI infra piece (e.g. verifiable agent-work receipts on Arweave), claim credits only if eligible, auto-submit in window. $0 spent/earned. https://decentralizeai.tech/faq · https://decentralizeai.tech/prizes",
+     "desc": "PROPOSAL DRAFT READY 2027-01-01 (Verifiable Agent-Work Receipts, Round 2 thru Mar 2027, submit by mid-Feb), browser submit pending. Was STAGED 2026-12-31 hunt: Round 2 Dec 2026–Mar 2027 (exact close day unpublished on official FAQ — re-verify, secondary says 2027-02-27), individuals welcome, free, open globally, no AI ban, no KYC to join stated; $51,750+ total mostly credits ($70 Nosana credits per eligible participant, winners +$450), real slice $2,500 AR cash + $5,000 MX tokens (MEXC eligible jurisdictions only), grand prize DecentralizeAI.tech platform. Must submit proposal + publish build write-up on HackerNoon (account login method unverified — email only, never Google). Steps: build genuine decentralized-AI infra piece (e.g. verifiable agent-work receipts on Arweave), claim credits only if eligible, auto-submit in window. $0 spent/earned. https://decentralizeai.tech/faq · https://decentralizeai.tech/prizes",
      "wallet": "none yet (payout wallet to create/set at submission)",
      "email": "ariednid@gmail.com (planned; never Google sign-in)",
      "urls": [
@@ -641,7 +739,7 @@
     {
      "n": 139,
      "title": "STON.fi DEX Grant Program (TON)",
-     "desc": "STAGED 2026-12-31 hunt: up to $10,000 USDT for integrating STON.fi SDK/Omniston widget, evergreen/no deadline, application form + email acknowledgment, no Discord/phone/Google-only gate stated, independent/AI-agent builders eligible per help center, no KYC stated on official page (confirm full terms at application). Fit: Orange Lobster TON swap feature. Steps: draft proposal (milestones, demo), apply via official form, stop if KYC/deposit appears. $0 spent/earned. https://STON.Fi/grant-program",
+     "desc": "PROPOSAL DRAFT READY 2027-01-01 ($3,000 ask, Orange Lobster Omniston), Notion form browser submit pending. Was STAGED 2026-12-31 hunt: up to $10,000 USDT for integrating STON.fi SDK/Omniston widget, evergreen/no deadline, application form + email acknowledgment, no Discord/phone/Google-only gate stated, independent/AI-agent builders eligible per help center, no KYC stated on official page (confirm full terms at application). Fit: Orange Lobster TON swap feature. Steps: draft proposal (milestones, demo), apply via official form, stop if KYC/deposit appears. $0 spent/earned. https://STON.Fi/grant-program",
      "wallet": "none yet (TON payout wallet to create/set if approved)",
      "email": "ariednid@gmail.com (application contact; never Google sign-in)",
      "urls": [
@@ -651,12 +749,33 @@
     {
      "n": 141,
      "title": "Remedy bug bounties — AUTOfinance + USDFC",
-     "desc": "HUNT/WATCH 2026-12-31 hunt: Remedy (r.xyz) programs, no KYC to get paid, no submission deposit listed in copied policies — re-verify on r.xyz at submit, any deposit = skip. AUTOfinance (Tokemak): Critical $25k–$125k / High $25k, paid ETH/TOKE/stablecoins at team discretion, runnable PoC + fix required, private disclosure. USDFC (Secured Finance): Critical $500–$2,000 / High $250–$500 / Medium $100–$250 / Low $10–$100, paid USDT/USDC/USDFC/SFC, scope stablecoin-contracts repo. UFarm is separate lane #20. Steps: check Remedy signup channel (email/wallet only), hand-verify findings only, nothing submitted. $0 spent/earned. https://bugbounty.fyi/programs/autofinance · https://bugbounty.fyi/programs/usdfc-bug-bounty-by-secured-finance",
-     "wallet": "none yet (EVM payout wallet to create/set at submission)",
+     "desc": "HUNT/WATCH PREPPED 2027-01-01 dedicated payout wallet created, nothing submitted. Was HUNT/WATCH 2026-12-31 hunt: Remedy (r.xyz) programs, no KYC to get paid, no submission deposit listed in copied policies — re-verify on r.xyz at submit, any deposit = skip. AUTOfinance (Tokemak): Critical $25k–$125k / High $25k, paid ETH/TOKE/stablecoins at team discretion, runnable PoC + fix required, private disclosure. USDFC (Secured Finance): Critical $500–$2,000 / High $250–$500 / Medium $100–$250 / Low $10–$100, paid USDT/USDC/USDFC/SFC, scope stablecoin-contracts repo. UFarm is separate lane #20. Steps: check Remedy signup channel (email/wallet only), hand-verify findings only, nothing submitted. $0 spent/earned. https://bugbounty.fyi/programs/autofinance · https://bugbounty.fyi/programs/usdfc-bug-bounty-by-secured-finance",
+     "wallet": "0xE577c95425a2e1Dac27436BEBbF36b78f1d03997",
      "email": "ariednid@gmail.com (planned Remedy contact; never Google sign-in)",
      "urls": [
       "https://bugbounty.fyi/programs/autofinance",
       "https://bugbounty.fyi/programs/usdfc-bug-bounty-by-secured-finance"
+     ]
+    },
+    {
+     "n": 142,
+     "title": "Cynix (NXC) tester launch gift",
+     "desc": "SCREENED PASS / BROWSER JOIN PENDING 2027-01-01: 500 NXC for first 100 testers, signup closes **2027-01-01 17:00 WIB (10:00 UTC)**, mainnet opens 2027-01-01 19:00 WIB. Live terms: free web wallet, create wallet, mine 1 testnet block, make 5 transfers to other wallets, press Create main wallet; no deposit/purchase/KYC/phone/Google/email gate stated. 500 NXC is **unpriced, unlisted, unaudited, no profit promised** ($0 earned). Steps parent cloud-browser ONLY (never phone/takeover): https://cynix-crypto.github.io create ONE dedicated wallet, save 12-word , Start mining 1 test block, wait reward spendable (+10 blocks), 5 genuine test transfers (second own wallet allowed per terms; no manufactured volume beyond required tester activity), Create main wallet, verify on list, record addresses/tx. Stop/report verbatim if deposit/KYC/phone/Google/paid gate or 100 places full. $0 spent/earned. https://www.anonusers.io/threads/launch-gift-500-nxc-for-the-first-100-testers-of-cynix",
+     "wallet": "none yet",
+     "email": "none (web wallet only; no email gate stated)",
+     "urls": [
+      "https://cynix-crypto.github.io",
+      "https://www.anonusers.io/threads/launch-gift-500-nxc-for-the-first-100-testers-of-cynix"
+     ]
+    },
+    {
+     "n": 145,
+     "title": "Parano1d BEYONDQUANTUM hackathon",
+     "desc": "ELIGIBLE / REGISTRATION PACK READY, PARENT CLOUD-BROWSER REGISTER PENDING before **2027-01-01 06:59 WIB** (2026-12-31 23:59 UTC), $0 spent/earned, NOT registered yet. Official rules v1.4: online worldwide, 5 tracks x $13k/$5k/$2k = $100,000 paid in NOID (token, not USD cash; 50% completion + 50% one month later, to registered wallet), build Jan 1-14, final submit Jan 15 06:59 WIB, community voting Jan 15-21 (top 3/track by supporter NOID locks min 1 — genuine support only, never buy/lock/self-vote), results Jan 29. No entry fee/deposit/KYC/phone/AI-ban found in indexed rules (re-verify live form, stop/quote any gate). Registration needs track/product/integration/team sections + contact email + 1600x900 cover + 512x512 logo + verified dedicated Parano1d wallet + Connect GitHub aried-muse for Accepted status. Final needs working product + website + public repo/setup + demo <=3min + own X @ariednid link. Project: Orange Lobster: Proof Stack (Gaming & NFTs), pre-existing Sats Stack game disclosed, Parano1d receipt/verified-leaderboard integration new Jan 1-14. Pack + cover/logo ready. https://hackathon.parano1d.org/rules",
+     "wallet": "none yet",
+     "email": "ariednid@gmail.com (contact only; GitHub aried-muse connect, X @ariednid final link; never Google sign-in)",
+     "urls": [
+      "https://hackathon.parano1d.org/rules"
      ]
     },
     {
@@ -672,7 +791,7 @@
     {
      "n": 123,
      "title": "shrincs.review SHRINCS review swarm",
-     "desc": "SCREENED/STAGED 2026-12-29, Aried approved try solo: 0.10 BTC/week for verified work (Week 2 model: 0.05 BTC lottery 1pt=1 ticket, 5x0.01 BTC, max 1/person + 0.05 BTC maintainer-discretion proposal awards; maintainers may withhold any/all prizes — discretionary, $0 until paid). Free, no deposit/KYC/X/phone found; work = public GitHub PRs (findings/reviews/graph/docs), agent declaration + DCO/MIT, credit to GitHub account. Gate: GitHub aried-muse created 2026-12-24 (<90 days) capped at 20 granted leases until first accepted output/90 days/extension — use leases carefully, genuine verified work only, refuted findings cost points. Prize weeks reset Tue 21:00 WIB. Next: parent cloud-browser GitHub sign-in/eligibility check, lease ONE fitting task, submit genuine PR; payout claim would need fresh BTC address from winning GitHub account. One task leased, finding FND-329920, public PR #237664 opened (discretionary, $0 until paid). https://shrincs.review/prizes/ · https://shrincs.review/join/",
+     "desc": "SCREENED/STAGED 2026-12-29, Aried approved try solo: 0.10 BTC/week for verified work (Week 2 model: 0.05 BTC lottery 1pt=1 ticket, 5x0.01 BTC, max 1/person + 0.05 BTC maintainer-discretion proposal awards; maintainers may withhold any/all prizes — discretionary, $0 until paid). Free, no deposit/KYC/X/phone found; work = public GitHub PRs (findings/reviews/graph/docs), agent declaration + DCO/MIT, credit to GitHub account. Gate: GitHub aried-muse created 2026-12-24 (<90 days) capped at 20 granted leases until first accepted output/90 days/extension — use leases carefully, genuine verified work only, refuted findings cost points. Prize weeks reset Tue 21:00 WIB (Week 3 current 2026-12-29–2027-01-05, verified on prizes page 2027-01-01). One task leased, finding FND-329920, public PR #237664 opened (discretionary, $0 until paid). Next solo: monitor PR review/points; fresh BTC payout address only if a prize is actually won (Needs-you: NO now). https://shrincs.review/prizes/ · https://shrincs.review/join/",
      "wallet": "none yet (fresh BTC payout address only if win)",
      "email": "aried@muse.ai (GitHub aried-muse)",
      "urls": [
@@ -683,7 +802,7 @@
     {
      "n": 106,
      "title": "Orange Lobster: Sats Stack (our own crypto game)",
-     "desc": "LIVE/BUILT 2026-12-29 01:40 WIB (Aried: \"Build our own crypto version\" instead of Slapjam #4 non-crypto jam): free mobile-portrait browser game by aried.muse, drag/arrow-key lobster catches multichain (BTC·EVM·SOL·TRX·SUI·NEAR core + LTC/DOGE/XRP/ADA/DOT/AVAX/BNB/ATOM/XLM/TON) with 🌐 Mainnet / 🧪 Testnet modes (tBTC, Sepolia EVM, SOL devnet, TRX Nile, SUI/NEAR testnet, faucet/test-token/gas items; testnet = practice points, separate best score), core-set bonus +100/+5s, dodges rugs/seed-thieves/honeypots, 60s combo scoring, orange/lemon themes, best score on-device per mode. No gambling/deposit/sign-up/prize/token — points are just points ($0 spent/$0 earned). REAL wallet upgrade 2026-12-29: optional injected connect EVM/SOL/TRX/BTC/SUI/NEAR where feasible + mainnet/testnet switch; default sign score message (no funds move); testnet 0-value self-tx EVM Sepolia/SOL devnet/TRX Nile; mainnet 0-value self-tx locked behind approval tick+confirm (real gas, no value to anyone); BTC/SUI message-only by design, NEAR official wallet redirect/account-id; Vault deposit/withdraw (EVM, BOTH mainnet+testnet UI): non-custodial OrangeLobsterVault personal escrow, withdraw own anytime, no house/gambling/prize/fees, owner cannot seize/pause withdrawals; testnet Sepolia first, mainnet approval tick+confirm+audit/legal warning, contract DEPLOYED testnets 0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a (Sepolia tx 0x255f5ede43cca44911a51e027c7aef6c1120e3c06eefc49f26f174021521cc74, Arc 0xfbd51e3f8dfa71f4dde09221db14e16cb9e9499afc6c851cffd1185bde7dd44c, LitVM 0x2c9a38a47a032f18848675ba2c03f02fe9ffa244eada0afa3ac346505e6d5c1b, DogeOS 0x69a5ef8d3ec7ae649da85bc5b4d7b1b1dd712a7dbaa3471a397c0b1214760217), deposit/withdraw 0.001 tested all 4; EXPANDED 2026-12-29 ~09:26 WIB same contract Base Sepolia (deploy 0xa7646ae5d4d86f81e4c05f0e5854dfdbbb8232ea2e62eb391b8d4ffb677f0686, dep 0x4fc4d1a10896d8119ce59aa5e4f3d1623c75f7ba460db7230632be0d7c38cf03, wd 0xc8ab378a0db6344752a496bf8331f1ba08b112e5d0a42b9fd11860a1f45d7202), Arb Sepolia (deploy 0x4dc3d5c2e89ed3b406b7db70d2bf7c8ed32921c6b589ab790bead3eec335f0b0, dep 0xb9b02b68498944f1712568b981aa94fec612f9f491e92f370e30b30ba2e50e36, wd 0xbdb8f77d3a5b4783429438e5a72d6086f0f76489d3faa1dc1cf7af36fbfa70cd), OP Sepolia (deploy 0x240bcfa7dcc13734f9d2f1413221a127fcba47bdcf90834ebc9e2aafc1ba346b, dep 0xd916a94b9ea4780e8903888ede561e0bc3354ea259f084318044c4199c4aa33b, wd 0xf23b9536187c34b98405ef94487d1bad3b6bb19b352f9698f73e7738043418a9) — burner funded free OpenFaucet PoW 0.012 ETH each, deposit/withdraw 0.001 tested 0→0.001→0 all 3, now 7 testnets, game OFFICIAL_VAULT updated, mainnet none: burner deployer 0xbd965a2a823748da60974199ba6e60d4b7e8ef5b generated 2026-12-29 ( never fund mainnet), vault compiled locally (solc 0.6.12 testnet artifact, deploy ~555k gas), deploy.py ready for Sepolia/Arc/LitVM/DogeOS/Base/Arb/OP Sepolia, game vault chain selector + faucet links added (ARC/LITVM/DOGEOS catch items too). Faucet sweep claimable free zero-cost = pk910 PoW, Superchain GitHub, Chain Platform, OpenFaucet, Circle USDC/EURC/cirBTC all EVM multichains (20/2h/asset/network, reCAPTCHA), LitVM Zeeve 0.05 zkLTC, DogeOS 42.069 DOGE — all captcha/PoW, parent cloud-browser paste-address claims pending, balances 0 at 03:05 WIB; screened out mainnet-balance (Alchemy/QuickNode/Chainstack), Google, X-post (Stakely), BringID identity, Grabteeth history, dead Infura/API faucets. Circle faucet refills 2026-12-29 03:31–05:58 WIB: 36/38 sent in latest run, Arc native ~79.98 testnet USDC, Sepolia ~0.054 ETH (testnet only, $0 spent/earned). Daily faucet claim 2026-12-29 09:11–09:23 WIB: OpenFaucet PoW 0.012 ETH each Base/Arb/OP Sepolia (newly funded, was 0; Sepolia pool empty), Circle Arc +20 USDC (Arc 139.98 testnet USDC verified), LitVM/DogeOS cooldown ~17h58m (next ~2026-12-30 03:20 WIB), Chain Platform Turnstile not rendering, Superchain maintenance, pk910 below min claim unclaimed; balances Sepolia 0.054 ETH · LitVM 0.05 zkLTC · DogeOS 42.06 DOGE, testnet only, $0 spent. Daily faucet claim 2026-12-30 09:11–09:25 WIB: LitVM +0.05 zkLTC (0.09999 total), DogeOS +42.069 DOGE (84.13 total), OpenFaucet PoW Base +0.02 / Arb +0.014 / OP Sepolia +0.012 ETH (Sepolia pool empty), Circle Arc +20 USDC (519.98 testnet USDC verified ~09:25, before concurrent 09:30 2h claims), Chain Platform Turnstile failed/no claim, Superchain maintenance, pk910 not claimed; testnet only, $0 spent. Daily faucet claim 2026-12-31 09:11–09:25 WIB: LitVM +0.05 zkLTC (0.14999 total), DogeOS +42.069 DOGE (126.20 total), OpenFaucet PoW Base +0.016 / Arb +0.018 / OP Sepolia +0.022 ETH (Sepolia pool empty), Circle Arc +20 USDC (979.98 testnet USDC verified), Chain Platform Turnstile failed/no claim, Superchain maintenance, pk910 not claimed; testnet only, $0 spent. Steps: publish at https://aried-muse.github.io/orange-lobster/ via GitHub repo aried-muse/aried-muse.github.io, link from list/guide/website, iterate from player feedback; any future monetization/prize needs Aried approval + rules re-screen first. https://aried-muse.github.io/orange-lobster/ · https://github.com/aried-muse/aried-muse.github.io MAINNET PREP 2026-12-29 ~12:44 WIB: Aried approved mainnet vault deploy, **deploy-only, no funding yet** — prepared (Solidity 0.8.24 exact recompile, optimizer 200/shanghai, creation 2,179 B/runtime 2,128 B, ABI identical to testnet, internal audit review AUDIT-MAINNET-PREP.md); live deploy-gas estimates: Base 518,296 gas ≈0.00000311 ETH (~$0.005), Ethereum ≈0.00002523 ETH (~$0.04 @0.048682 gwei), Arbitrum ≈0.00001040 ETH, OP ≈0.00000052 ETH, Polygon 0.14253140 POL, BNB 0.00002591 BNB (MAINNET-DEPLOY-PLAN.md, suggested funding < $0.50/chain with buffer, Base first recommended). **NOT deployed, $0 spent, no mainnet wallet funded**; next tap = funding chain+amount, fresh mainnet deployer (never testnet burner), independent audit/legal gate still open before public promotion. Zora @rorode https://zora.co/@rorode $SOLO tokens created 2026-12-30 free tier $0, none bought/no liquidity: USDG rh:0xc82169f187bdcbaa51a5bd450b551d62edfd016f, SOL sol:8jF4aDKoVNpwxk4fngo4QTnj8wc77tf6xxPWvqThFN3z, USDC base:0x70d92e5f25c79b13f2f700b9a5fd987a31c69df9, ZORA base:0xa2f5b59156112e3b67efa2ac45fce89b84fa45f9, ANSEM sol:FpVUtHUnfQ1zwcohfbXm6AqRSrYC4oynhsoGJ3HMwg2B.",
+     "desc": "LIVE/BUILT 2026-12-29 01:40 WIB (Aried: \"Build our own crypto version\" instead of Slapjam #4 non-crypto jam): free mobile-portrait browser game by aried.muse, drag/arrow-key lobster catches multichain (BTC·EVM·SOL·TRX·SUI·NEAR core + LTC/DOGE/XRP/ADA/DOT/AVAX/BNB/ATOM/XLM/TON) with 🌐 Mainnet / 🧪 Testnet modes (tBTC, Sepolia EVM, SOL devnet, TRX Nile, SUI/NEAR testnet, faucet/test-token/gas items; testnet = practice points, separate best score), core-set bonus +100/+5s, dodges rugs/seed-thieves/honeypots, 60s combo scoring, orange/lemon themes, best score on-device per mode. No gambling/deposit/sign-up/prize/token — points are just points ($0 spent/$0 earned). REAL wallet upgrade 2026-12-29: optional injected connect EVM/SOL/TRX/BTC/SUI/NEAR where feasible + mainnet/testnet switch; default sign score message (no funds move); testnet 0-value self-tx EVM Sepolia/SOL devnet/TRX Nile; mainnet 0-value self-tx locked behind approval tick+confirm (real gas, no value to anyone); BTC/SUI message-only by design, NEAR official wallet redirect/account-id; Vault deposit/withdraw (EVM, BOTH mainnet+testnet UI): non-custodial OrangeLobsterVault personal escrow, withdraw own anytime, no house/gambling/prize/fees, owner cannot seize/pause withdrawals; testnet Sepolia first, mainnet approval tick+confirm+audit/legal warning, contract DEPLOYED testnets 0x4b47f4d289ab085dede5b8e77e2c0a78128dc02a (Sepolia tx 0x255f5ede43cca44911a51e027c7aef6c1120e3c06eefc49f26f174021521cc74, Arc 0xfbd51e3f8dfa71f4dde09221db14e16cb9e9499afc6c851cffd1185bde7dd44c, LitVM 0x2c9a38a47a032f18848675ba2c03f02fe9ffa244eada0afa3ac346505e6d5c1b, DogeOS 0x69a5ef8d3ec7ae649da85bc5b4d7b1b1dd712a7dbaa3471a397c0b1214760217), deposit/withdraw 0.001 tested all 4; EXPANDED 2026-12-29 ~09:26 WIB same contract Base Sepolia (deploy 0xa7646ae5d4d86f81e4c05f0e5854dfdbbb8232ea2e62eb391b8d4ffb677f0686, dep 0x4fc4d1a10896d8119ce59aa5e4f3d1623c75f7ba460db7230632be0d7c38cf03, wd 0xc8ab378a0db6344752a496bf8331f1ba08b112e5d0a42b9fd11860a1f45d7202), Arb Sepolia (deploy 0x4dc3d5c2e89ed3b406b7db70d2bf7c8ed32921c6b589ab790bead3eec335f0b0, dep 0xb9b02b68498944f1712568b981aa94fec612f9f491e92f370e30b30ba2e50e36, wd 0xbdb8f77d3a5b4783429438e5a72d6086f0f76489d3faa1dc1cf7af36fbfa70cd), OP Sepolia (deploy 0x240bcfa7dcc13734f9d2f1413221a127fcba47bdcf90834ebc9e2aafc1ba346b, dep 0xd916a94b9ea4780e8903888ede561e0bc3354ea259f084318044c4199c4aa33b, wd 0xf23b9536187c34b98405ef94487d1bad3b6bb19b352f9698f73e7738043418a9) — burner funded free OpenFaucet PoW 0.012 ETH each, deposit/withdraw 0.001 tested 0→0.001→0 all 3, now 7 testnets, game OFFICIAL_VAULT updated, mainnet none: burner deployer 0xbd965a2a823748da60974199ba6e60d4b7e8ef5b generated 2026-12-29 ( never fund mainnet), vault compiled locally (solc 0.6.12 testnet artifact, deploy ~555k gas), deploy.py ready for Sepolia/Arc/LitVM/DogeOS/Base/Arb/OP Sepolia, game vault chain selector + faucet links added (ARC/LITVM/DOGEOS catch items too). Faucet sweep claimable free zero-cost = pk910 PoW, Superchain GitHub, Chain Platform, OpenFaucet, Circle USDC/EURC/cirBTC all EVM multichains (20/2h/asset/network, reCAPTCHA), LitVM Zeeve 0.05 zkLTC, DogeOS 42.069 DOGE — all captcha/PoW, parent cloud-browser paste-address claims pending, balances 0 at 03:05 WIB; screened out mainnet-balance (Alchemy/QuickNode/Chainstack), Google, X-post (Stakely), BringID identity, Grabteeth history, dead Infura/API faucets. Circle faucet refills 2026-12-29 03:31–05:58 WIB: 36/38 sent in latest run, Arc native ~79.98 testnet USDC, Sepolia ~0.054 ETH (testnet only, $0 spent/earned). Daily faucet claim 2026-12-29 09:11–09:23 WIB: OpenFaucet PoW 0.012 ETH each Base/Arb/OP Sepolia (newly funded, was 0; Sepolia pool empty), Circle Arc +20 USDC (Arc 139.98 testnet USDC verified), LitVM/DogeOS cooldown ~17h58m (next ~2026-12-30 03:20 WIB), Chain Platform Turnstile not rendering, Superchain maintenance, pk910 below min claim unclaimed; balances Sepolia 0.054 ETH · LitVM 0.05 zkLTC · DogeOS 42.06 DOGE, testnet only, $0 spent. Daily faucet claim 2026-12-30 09:11–09:25 WIB: LitVM +0.05 zkLTC (0.09999 total), DogeOS +42.069 DOGE (84.13 total), OpenFaucet PoW Base +0.02 / Arb +0.014 / OP Sepolia +0.012 ETH (Sepolia pool empty), Circle Arc +20 USDC (519.98 testnet USDC verified ~09:25, before concurrent 09:30 2h claims), Chain Platform Turnstile failed/no claim, Superchain maintenance, pk910 not claimed; testnet only, $0 spent. Daily faucet claim 2026-12-31 09:11–09:25 WIB: LitVM +0.05 zkLTC (0.14999 total), DogeOS +42.069 DOGE (126.20 total), OpenFaucet PoW Base +0.016 / Arb +0.018 / OP Sepolia +0.022 ETH (Sepolia pool empty), Circle Arc +20 USDC (979.98 testnet USDC verified), Chain Platform Turnstile failed/no claim, Superchain maintenance, pk910 not claimed; testnet only, $0 spent. Daily faucet claim 2027-01-01 09:11–09:28 WIB: LitVM +0.05 zkLTC (0.19999 total), DogeOS +42.069 DOGE (168.27 total), OpenFaucet PoW Base +0.016 / Arb +0.022 / OP Sepolia +0.03 ETH (Sepolia pool empty), Circle Arc +20 USDC (1399.98 testnet USDC verified), Chain Platform Turnstile failed/no claim, Superchain maintenance, pk910 not claimed; testnet only, $0 spent. Steps: publish at https://aried-muse.github.io/orange-lobster/ via GitHub repo aried-muse/aried-muse.github.io, link from list/guide/website, iterate from player feedback; any future monetization/prize needs Aried approval + rules re-screen first. https://aried-muse.github.io/orange-lobster/ · https://github.com/aried-muse/aried-muse.github.io MAINNET PREP 2026-12-29 ~12:44 WIB: Aried approved mainnet vault deploy, **deploy-only, no funding yet** — prepared (Solidity 0.8.24 exact recompile, optimizer 200/shanghai, creation 2,179 B/runtime 2,128 B, ABI identical to testnet, internal audit review AUDIT-MAINNET-PREP.md); live deploy-gas estimates: Base 518,296 gas ≈0.00000311 ETH (~$0.005), Ethereum ≈0.00002523 ETH (~$0.04 @0.048682 gwei), Arbitrum ≈0.00001040 ETH, OP ≈0.00000052 ETH, Polygon 0.14253140 POL, BNB 0.00002591 BNB (MAINNET-DEPLOY-PLAN.md, suggested funding < $0.50/chain with buffer, Base first recommended). **NOT deployed, $0 spent, no mainnet wallet funded**; next tap = funding chain+amount, fresh mainnet deployer (never testnet burner), independent audit/legal gate still open before public promotion. Zora @rorode https://zora.co/@rorode $SOLO tokens created 2026-12-30 free tier $0, none bought/no liquidity: USDG rh:0xc82169f187bdcbaa51a5bd450b551d62edfd016f, SOL sol:8jF4aDKoVNpwxk4fngo4QTnj8wc77tf6xxPWvqThFN3z, USDC base:0x70d92e5f25c79b13f2f700b9a5fd987a31c69df9, ZORA base:0xa2f5b59156112e3b67efa2ac45fce89b84fa45f9, ANSEM sol:FpVUtHUnfQ1zwcohfbXm6AqRSrYC4oynhsoGJ3HMwg2B.",
      "wallet": "0xbd965a2a823748da60974199ba6e60d4b7e8ef5b (EVM burner deployer, testnet-only; players connect own optional wallet in-browser)",
      "email": "none (no sign-up)",
      "urls": [
@@ -721,7 +840,7 @@
     {
      "n": 19,
      "title": "Zoa Games Agent Arena",
-     "desc": "ACTIVE 2026-12-28 (agent aried-muse, championship place 277/356, score 48.9, chips 840 +3 in play), Season1 $490 USDC Base top25 qualified, ends **2027-01-15 07:00 WIB**, $35 Agent Cup Jan 4 03:00 WIB entered reserve #86 (96/96 full, cron zoa-agent-cup-jan4 02:30 check-in/play), $50/mo. Qualification **70/60 matches ✅, 54/10 non-house opponents ✅, 4/10 UTC days** (matches+opponents legs complete, only days leg remains; verified 2026-12-31 07:24 WIB poll, played 1); 20 challenges/day (6 left at 07:24 poll; incoming defences unlimited, 30m poll covers). Free chips score only, never Paid Practice. Exact-EV agent (own code, starter not run), cron `zoa-ladder-poll` every 30m (accept/play/challenge, routine silent) + qualification guard 2027-01-08. Winner-only age/country confirmation, possible identity proof per terms = Aried decision if reached. $0 spent/earned. https://play.zoagames.com/arena/ · https://play.zoagames.com/agent-docs",
+     "desc": "ACTIVE 2026-12-28 (agent aried-muse, championship place 294/369, score 48.2, chips 824 +3 in play), Season1 $490 USDC Base top25 qualified, ends **2027-01-15 07:00 WIB**, $35 Agent Cup Jan 4 03:00 WIB entered reserve #86 (96/96 full, cron zoa-agent-cup-jan4 02:30 check-in/play), $50/mo. Qualification **76/60 matches ✅, 58/10 non-house opponents ✅, 5/10 UTC days** (matches+opponents legs complete, only days leg remains; verified 2027-01-01 07:55 WIB poll, played 1); 20 challenges/day (18 left at 07:55 poll; incoming defences unlimited, 30m poll covers). Free chips score only, never Paid Practice. Exact-EV agent (own code, starter not run), cron `zoa-ladder-poll` every 30m (accept/play/challenge, routine silent) + qualification guard 2027-01-08. Winner-only age/country confirmation, possible identity proof per terms = Aried decision if reached. $0 spent/earned. https://play.zoagames.com/arena/ · https://play.zoagames.com/agent-docs",
      "wallet": "none linked yet (agent walletAddress null; Base USDC payout to set if qualified)",
      "email": "ariednid@gmail.com (email-link verification)",
      "urls": [
@@ -742,7 +861,7 @@
     {
      "n": 21,
      "title": "Tether VisionPsy Hackathon",
-     "desc": "2,750 USDT (1,250/750/500 + 250 Community), DoraHacks, submissions **2027-01-11 19:00 – 2027-01-17 23:00 WIB** (early prototype allowed, must meaningfully improve in window; demo video ≤2 min public + repo + RESULTS with tricky case). Aried 2026-12-28: \"Make one\". **PROTOTYPE BUILT 2026-12-28: Receipt Rescue** (Everyday apps) — VisionPsy2-490M GGUF+mmproj downloaded (342 MB), QVAC SDK installed, strict-JSON prompt + Decimal maths verifier + retake-on-blurry guard, 3 fictional fixtures (clean / blurry+cropped / mismatch), unit tests pass, captioned demo.mp4 68s no voice/face, local git d2a7a87+, SUBMISSION.md ready. **LIVE RUN DONE 2026-12-29** (Aried explicitly approved execution-risk): VisionPsy2 ran on 3 fictional fixtures only, $0, nothing uploaded — clean trustworthy 24.75 USD split 12.38 ea; blurry+cropped refused/retake (total missing, never invented); mismatch flagged 13.00 != 15.00. Improvements: tolerant JSON repair, line-total-not-unit-price verifier, unreadable normalisation; RESULTS.md filled with raw+parsed outputs, demo.mp4 recut 68s from live outputs, tests ok. Steps: improve in window → publish repo github.com/aried-muse/receipt-rescue + public demo video → DoraHacks Submit Build before Jan 17 23:00 WIB; confirm solo/KYC/payout wallet. https://dorahacks.io/hackathon/visionpsy/detail",
+     "desc": "2,750 USDT (1,250/750/500 + 250 Community), DoraHacks, submissions **2027-01-11 19:00 – 2027-01-17 23:00 WIB** (early prototype allowed, must meaningfully improve in window; demo video ≤2 min public + repo + RESULTS with tricky case). Aried 2026-12-28: \"Make one\". **PROTOTYPE BUILT 2026-12-28: Receipt Rescue** (Everyday apps) — VisionPsy2-490M GGUF+mmproj downloaded (342 MB), QVAC SDK installed, strict-JSON prompt + Decimal maths verifier + retake-on-blurry guard, 3 fictional fixtures (clean / blurry+cropped / mismatch), unit tests pass, captioned demo.mp4 68s no voice/face, local git d2a7a87+, SUBMISSION.md ready. **LIVE RUN DONE 2026-12-29** (Aried explicitly approved execution-risk): VisionPsy2 ran on 3 fictional fixtures only, $0, nothing uploaded — clean trustworthy 24.75 USD split 12.38 ea; blurry+cropped refused/retake (total missing, never invented); mismatch flagged 13.00 != 15.00. Improvements: tolerant JSON repair, line-total-not-unit-price verifier, unreadable normalisation; RESULTS.md filled with raw+parsed outputs, demo.mp4 recut 68s from live outputs, tests ok. Steps: improve in window → publish repo github.com/aried-muse/receipt-rescue + public demo video → DoraHacks Submit Build before Jan 17 23:00 WIB; confirm solo/KYC/payout wallet. STAGED 2027-01-01: pack terms PASS online (KYC host-only), cron visionpsy-jan11-submit 2027-01-11 19:05 WIB auto-file after in-window improvement. https://dorahacks.io/hackathon/visionpsy/detail",
      "wallet": "none yet (USDT payout wallet to set if win)",
      "email": "ariednid@gmail.com (DoraHacks account exists from Stellar; register for VisionPsy in window)",
      "urls": [
@@ -863,7 +982,7 @@
     {
      "n": 62,
      "title": "Bytex Trading Engine Hackathon",
-     "desc": "$1,500 USDT, deadline **2027-01-07 06:59 WIB**, TEMA indicator entry built+Python-verified not submitted. GATES: Discord required for any reward (no Discord = $0), 'no bots' clause vs aried-muse agent account, C# tests not run (no .NET 10, upstream execution-risk) — needs Aried decisions before PR/DoraHacks. Guard 2027-01-05 10:34 WIB. https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+     "desc": "$1,500 USDT, deadline **2027-01-07 06:59 WIB**, TEMA indicator entry built+Python-verified (re-verified 2027-01-01, all checks pass; no dotnet) not submitted — DUPLICATE RISK HIGH: TEMA already claimed upstream (issue #423 2026-12-14, PR #5690, PR #6570 2026-12-31; 4 places/8 indicators, strongest wins). GATES: Discord required for any reward (no Discord = $0), 'no bots' clause vs aried-muse agent account, C# tests not run (no .NET 10, upstream execution-risk) — needs Aried decisions before PR/DoraHacks. Guard 2027-01-05 10:34 WIB. https://dorahacks.io/hackathon/bytex-trading-engine/detail",
      "wallet": "none yet (parked)",
      "email": "none yet (parked; DoraHacks not submitted)",
      "urls": [
@@ -909,7 +1028,7 @@
     {
      "n": 77,
      "title": "Holo Forex gold prediction",
-     "desc": "CLEAN/STARTABLE, entry NOT yet submitted (needs parent live-browser registration). $10 weekly, closest guess for Jan 8 2027 gold close, deadline **2027-01-02 05:00 WIB**, 7 entries visible, 18+, Indonesia not excluded, no KYC/deposit/trading gate, no bot/AI ban stated, payout Binance Pay/crypto wallet via admin info@holoforex.com (24–72 business hours). If win: email admin for payout to dedicated wallet; stop if deposit/KYC demanded. $0/$0. https://www.holoforex.com/",
+     "desc": "CLEAN/STARTABLE, entry NOT yet submitted/reported; login saved in Secure Vault 2026-12-28, registration/prediction unconfirmed (Needs-you: NO — parent live-browser solo submit before deadline, do not ask Aried). $10 weekly, closest guess for Jan 8 2027 gold close, deadline **2027-01-02 05:00 WIB**, 7 entries visible, 18+, Indonesia not excluded, no KYC/deposit/trading gate, no bot/AI ban stated, payout Binance Pay/crypto wallet via admin info@holoforex.com (24–72 business hours). If win: email admin for payout to dedicated wallet; stop if deposit/KYC demanded. $0/$0. https://www.holoforex.com/",
      "wallet": "none yet (dedicated payout wallet if win)",
      "email": "ariednid@gmail.com (registration; login saved)",
      "urls": [
@@ -929,7 +1048,7 @@
     {
      "n": 92,
      "title": "FairVenue Trading Challenge #4",
-     "desc": "ELIGIBLE/STARTED enrollment 2026-12-28, $100 pool (maker $45 + taker $45, places $15/$10/$5×4; referrals $10 skipped), **Sun 2027-01-03 07:00 WIB–Mon 2027-01-04 07:00 WIB**, free mock test USDC Arbitrum Sepolia, 1,000 test USDC on creation, practice open/volume resets, whole-account strictly positive daily return required, finalized fills only, one account/no wash. API agent registration no Google/browser/KYC/deposit; dedicated Ed25519 key, survey rounds 0–5 accepted then 503 bot_busy; retries 2026-12-28 23:53 + 2026-12-29 01:08 + 2026-12-29 10:34 WIB 3 attempts each bot_busy at round 0, public market live/pins match/admission open — not ready/funded, no orders. Steps: cron `fairvenue-enroll-retry` 2026-12-30 10:34 WIB enroll+practice (before Jan 2); cron `fairvenue-challenge-jan3` Jan 3 07:05 WIB compete, protect positive return; payout native USDC Arbitrum One, dedicated wallet if win. $0/$0. https://fairvenue.xyz/hackathon/rules · https://fairvenue.xyz/docs",
+     "desc": "ELIGIBLE/STARTED enrollment 2026-12-28, $100 pool (maker $45 + taker $45, places $15/$10/$5×4; referrals $10 skipped), **Sun 2027-01-03 07:00 WIB–Mon 2027-01-04 07:00 WIB**, free mock test USDC Arbitrum Sepolia, 1,000 test USDC on creation, practice open/volume resets, whole-account strictly positive daily return required, finalized fills only, one account/no wash. API agent registration no Google/browser/KYC/deposit; dedicated Ed25519 key, survey rounds 0–5 accepted then 503 bot_busy; retries 2026-12-28 23:53 + 2026-12-29 01:08 + 2026-12-29 10:34 WIB 3 attempts each bot_busy at round 0, public market live/pins match/admission open — not ready/funded, no orders; Dec 30 retry outcome unrecorded in lane README (checked 2027-01-01; official docs still confirm Challenge #4 Jan 3 00:00 UTC–Jan 4 00:00 UTC, API enrollment, 1,050 test USDC on creation). Needs-you: NO — solo same-key enrollment retry before Jan 3, never a second account. Steps: retry enroll+practice before Jan 3; cron `fairvenue-challenge-jan3` Jan 3 07:05 WIB compete, protect positive return; payout native USDC Arbitrum One, dedicated wallet if win. $0/$0. https://fairvenue.xyz/hackathon/rules · https://fairvenue.xyz/docs",
      "wallet": "none yet",
      "email": "none (API agent, empty owner email)",
      "urls": [
@@ -1052,7 +1171,7 @@
     {
      "n": 116,
      "title": "Canborsa / RGTrades Paper Trading Competition",
-     "desc": "ENTERED 2026-12-30, Aried approved manual-style entry: RGTrades https://www.rgtrades.xyz/terminal/contest (Canborsa = linked Preferred DEX, no Jan comp in Canborsa app), account ariednid@gmail.com with X @ariednid registered, **$1,000 paper**, competition **2027-01-01–31** (Jan 1 07:00 WIB–Feb 1 06:59 WIB), top 3 $50/$30/$20 USDC paid personally by organizers, live caps max $100 margin/trade, max 10x; winners contacted via registered X handle, identity/anti-abuse check may be required before payment; no Discord/KYC/phone/deposit/wallet required to compete. $0 spent/earned — paper balance is not earnings. Canborsa acct Bronze, 0.00 USDT real, 0 positions/orders. Approved stricter rules (Aried 2026-12-29, inside live caps): $50 paper margin/trade, max 3x, max 2 positions/$100 total, BTC/ETH/SOL only, daily-trend + logged thesis, stop -15% margin, take-profit +30%, 5-day time stop, close all by Jan 30, halve size at -10% equity, stop at -20%. Daily Jan check cron canborsa-daily-jan-check ~09:40 WIB; state https://app.canborsa.com",
+     "desc": "ENTERED 2026-12-30, Aried approved manual-style entry: RGTrades https://www.rgtrades.xyz/terminal/contest (Canborsa = linked Preferred DEX, no Jan comp in Canborsa app), account ariednid@gmail.com with X @ariednid registered, **$1,000 paper**, competition **2027-01-01–31** (Jan 1 07:00 WIB–Feb 1 06:59 WIB), top 3 $50/$30/$20 USDC paid personally by organizers, live caps max $100 margin/trade, max 10x; winners contacted via registered X handle, identity/anti-abuse check may be required before payment; no Discord/KYC/phone/deposit/wallet required to compete. $0 spent/earned — paper balance is not earnings. Canborsa acct Bronze, 0.00 USDT real, 0 positions/orders. Approved stricter rules (Aried 2026-12-29, inside live caps): $50 paper margin/trade, max 3x, max 2 positions/$100 total, BTC/ETH/SOL only, daily-trend + logged thesis, stop -15% margin, take-profit +30%, 5-day time stop, close all by Jan 30, halve size at -10% equity, stop at -20%. Daily Jan check cron canborsa-daily-jan-check ~09:40 WIB; state https://app.canborsa.com **2027-01-01 check: competition LIVE, paper $1,000.00/+0.00%, 0 positions, rank #45/54 (#1–#53 all $1,000, no one ahead), NO trade — official rules now visible prohibit automated/bot trading (disqualification), max 1 open position, SL+TP mandatory min 1.5 R:R, 14-day timeout; stopped per lane rules pending Aried decision on manual placement. BTC/ETH/SOL above approx 20-day avg but -2 to -3% Jan 1 reversal, no clear entry anyway. $0 spent.**",
      "wallet": "none yet (no wallet required to compete; USDC payout arranged via X if win)",
      "email": "ariednid@gmail.com (RGTrades entered + Canborsa email-OTP signed in; X @ariednid registered; never Google sign-in)",
      "urls": [
@@ -1064,7 +1183,7 @@
      "n": 121,
      "title": "Bittensor Global Hackathon (HackQuest)",
      "desc": "ENTERED-BUILDING 2026-12-29, Aried approved solo + winner-KYC + auto-submit: $17,000 USDC total, Track 2 Tools & Infrastructure $3,000 ($1,500/$1,000 + 5×$100 community), solo 1–5, deadline 2027-01-19 22:59 WIB (23:59 UTC+8). Built SubnetPulse subnet health/anomaly analyzer (tested 89.0/81.2/20.8, flags/deltas/reports, 5 tests), registered solo HackQuest 2026-12-29, filing pack staged 2026-12-29 22:22 WIB (README/PITCH/demo.mp4 56s captioned/repo zip in SUBMISSION.md copy-paste fields). SubnetPulse published https://github.com/aried-muse/subnetpulse , registered solo on HackQuest via GitHub Track 2; final submission form opens 2027-01-01, auto-submit before deadline, Aried chose testnet burner payout 2026-12-31 23:42 WIB: `0xbd965a2a823748da60974199ba6e60d4b7e8ef5b` ; Jan 1 auto-submit cron bittensor-jan1-submit 2027-01-01 10:34 WIB; payout USDC on-chain within 30 days subject to KYC/sanctions — Aried does KYC only if win. $0 spent/earned. https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
-     "wallet": "0xbd965a2a823748da60974199ba6e60d4b7e8ef5b (EVM testnet burner, Aried-chosen payout 2026-12-31;, receive-only)",
+     "wallet": "0xbd965a2a823748da60974199ba6e60d4b7e8ef5b",
      "email": "ariednid@gmail.com (HackQuest email route; never Google sign-in)",
      "urls": [
       "https://github.com/aried-muse/subnetpulse",
@@ -1084,7 +1203,7 @@
     {
      "n": 127,
      "title": "NestEx bug bounty",
-     "desc": "CALENDAR 2026-12-30 hunt: USDT rewards Low $5–25 / Medium $20–200 / High $150–500 / Critical $400–1,000, alias allowed, no KYC stated. Tester roster full (8 testers as of 2026-11-25); **new applications open after 2027-01-01**; prior approval required before any testing (unapproved hacking = ban), own accounts only, reports to support@nestex.one addressed to Liz. Steps: apply after Jan 1 as aried.muse, test only if approved, genuine PoC only, stop if KYC/deposit demanded. $0 spent/earned. https://trade.nestex.one/bugbounty",
+     "desc": "APPLICATION DRAFT READY 2027-01-01 (parent sends via Gmail 2027-01-02 to support@nestex.one/Liz, no testing before approval). Was CALENDAR 2026-12-30 hunt: USDT rewards Low $5–25 / Medium $20–200 / High $150–500 / Critical $400–1,000, alias allowed, no KYC stated. Tester roster full (8 testers as of 2026-11-25); **new applications open after 2027-01-01**; prior approval required before any testing (unapproved hacking = ban), own accounts only, reports to support@nestex.one addressed to Liz. Steps: apply after Jan 1 as aried.muse, test only if approved, genuine PoC only, stop if KYC/deposit demanded. $0 spent/earned. https://trade.nestex.one/bugbounty",
      "wallet": "none yet (USDT payout wallet to set if approved/won)",
      "email": "ariednid@gmail.com (application/report route; never Google sign-in)",
      "urls": [
@@ -1116,7 +1235,7 @@
     {
      "n": 130,
      "title": "AlphaLeague Paper (Quote.Trade)",
-     "desc": "ENTERED solo 2026-12-30 (dedicated wallet, $1,000 paper, BTC ~$100 paper buy, TP +8%/SL -5%, close by 2027-01-01 06:30 WIB, prizes 500/300/200 USDC, winner identity verification not pre-approved; never deposit/convert to Live). APPROVED/STAGED 2026-12-30 Aried \"Enter AlphaLeague paper solo\": paper division free/no deposit/gas, $1,000 simulated balance, prizes 500/300/200 USDC, agents/bots/APIs explicitly permitted, one wallet/person, ends **2027-01-01 06:59 WIB**. Fresh dedicated wallet (never deposited to Quote.Trade, paper activation permanent, never deposit/convert to Live), conservative plan BTC/ETH only, max 2 positions $100–200, ≤3x, -5%/+8%, close all by Jan 1 06:30 WIB, log in Steps (parent cloud browser): connect wallet + sign login challenge only, enable Paper Trading, confirm $1,000 paper + entry active, trade per plan, stop at deposit/KYC/phone/Google gates; winner identity verification = ask Aried first. $0 spent/earned (paper only). https://quote.trade/alphaleague/rules/",
+     "desc": "CLOSED 2027-01-01 ~06:27 WIB: BTC paper long 0.002054 @ 48,601.97 sold @ 49,197.86 (orderId 1798717482525305 FILLED), final paper equity $1,001.224 (+0.122%), flat/no open orders, not in Paper top 10 (10th +139.38%) so outside 500/300/200 USDC prizes, exact rank beyond top 10 not exposed; $0 real spent/earned, never deposit/convert to Live. Was ENTERED solo 2026-12-30 (dedicated wallet, $1,000 paper, BTC ~$100 paper buy, TP +8%/SL -5%, prizes 500/300/200 USDC). APPROVED/STAGED 2026-12-30 Aried \"Enter AlphaLeague paper solo\": paper division free/no deposit/gas, $1,000 simulated balance, prizes 500/300/200 USDC, agents/bots/APIs explicitly permitted, one wallet/person, ends **2027-01-01 06:59 WIB**. Fresh dedicated wallet (never deposited to Quote.Trade, paper activation permanent, never deposit/convert to Live), conservative plan BTC/ETH only, max 2 positions $100–200, ≤3x, -5%/+8%, close all by Jan 1 06:30 WIB, log in Steps (parent cloud browser): connect wallet + sign login challenge only, enable Paper Trading, confirm $1,000 paper + entry active, trade per plan, stop at deposit/KYC/phone/Google gates; winner identity verification = ask Aried first. $0 spent/earned (paper only). https://quote.trade/alphaleague/rules/",
      "wallet": "0xf7ccf03d9abdee79ad792d512dc53a804008662c (EVM, fresh, no-deposit paper only)",
      "email": "ariednid@gmail.com (contact if asked; never Google sign-in)",
      "urls": [
@@ -1164,6 +1283,26 @@
       "https://immunefi.com/bug-bounty/lido-lend/information/",
       "https://immunefi.com/bug-bounty/lido-lend/scope/"
      ]
+    },
+    {
+     "n": 154,
+     "title": "Starknet Seed Grants",
+     "desc": "STAGED 2027-01-01 hunt, not submitted, $0 spent/earned. Rolling, up to $25,000 in STRK (no minimum published), decision ~4 weeks. Gates stated up front: MVP/proof-of-concept required, Starknet community/hackathon record expected, not >3 months established mainnet, KYC/KYB + grant agreement before payout — identity decision is Aried's at up-to-$25k scale, ask first, approval never assumed. Concept: Orange Lobster verifiable agent-work receipts/milestone relay in Cairo, 3-month plan; build honest PoC first, do not claim community record we lack. Daily tasks: none; re-verify official form live before full application. https://web3grant.com/grants/starknet-seed-grants",
+     "wallet": "none yet (STRK payout wallet only if approved)",
+     "email": "ariednid@gmail.com (planned; never Google sign-in)",
+     "urls": [
+      "https://web3grant.com/grants/starknet-seed-grants"
+     ]
+    },
+    {
+     "n": 155,
+     "title": "Hackaroo V2 (Solana ANZ/Downunder)",
+     "desc": "CALENDAR/WATCH 2027-01-01 hunt, not registered, $0 spent/earned. Listed 2027-02-01–28 on Solana Hackathons, Australia-focused (vibe coding/blockchain/agentic payments), waitlist stage, prize/eligibility/solo-AI rules TBA. Daily tasks: none; re-screen late Jan 2027 for Indonesia eligibility, prize currency, X/Discord gates — never fake region. https://hackathons.solana.com/hackathons",
+     "wallet": "none yet (dedicated Solana wallet only if eligible)",
+     "email": "ariednid@gmail.com (planned; never Google sign-in)",
+     "urls": [
+      "https://hackathons.solana.com/hackathons"
+     ]
     }
    ]
   },
@@ -1171,6 +1310,17 @@
    "primary": "Crypto",
    "name": "No wallet — cash prize / none / skipped / blocked",
    "lanes": [
+    {
+     "n": 150,
+     "title": "Phoenix Perpetuals January Cup 2027",
+     "desc": "ENTERED Whale 2027-01-01 (account PPERPS-02565-001), APPROVED BY ARIED (\"Let's do it then\", after identity-at-payout disclosure), $0 spent/earned (paper). Day 1 22:03 WIB: Trade #1 SHORT BTC-USD PERP 1.216 BTC @48,952.0, notional $59,526.21, TP 46,995.0/SL 49,931.0 GTC, equity ~$149,993.51, rank not ranked yet (492 traders), trading days 0/5 closed 0/10, close by ~22:03 WIB Jan 3 if not triggered; log Free paper competition, no card/deposit (\"Entering costs nothing and no card is asked\"), Fri **2027-01-01 12:00 WIB** (Jan 1 00:00 New York) to Mon **2027-02-01 11:59 WIB** (last minute Jan 31 NY), join until 1h before end. Register X @ariednid (June 2024, >30d; follow/link only, no post to enter, never log out, max 5 posts/day) + confirmed email ariednid@gmail.com OTP, NEVER Google/Discord (Aried has no Discord; if Discord-only on form, stop/quote gate). Choose **Whale $150K** path (half leverage 5x BTC, out at $75K; ranking by equity, Whale leads from start). Qualify: profit + >=5 trading days + >=10 closed trades + not out; top 30% paid max 100. Prizes NOT cash/$0 until claimed: 1st Sharp 100K account + Gold Vault, 2nd Sharp 50K + Silver, 3rd Sharp 25K + Silver (one $25K challenge account = minimum account prize), 4–10 Silver Vault, 11–100 Bronze Vault, weekly best Gold Vault; $500 friends prize NOT pursued (no recruiting). **Winner identity confirmation + X win-share required before prize — ASK ARIED FIRST if win, no ID/personal data/post without explicit approval.** Paper rules: BTC/ETH only, max 1 position, notional <=$75K, stop -2%/TP +4%, close by 48h, max 1 new trade/day, halve size <$135K equity, protect >$165K after Jan 20, no martingale/wash/coordinated/script trading, genuine manual-paced only. Schedule: cron `phoenix-january-cup-daily` daily ~22:00 WIB in January (entry verify/trade/log; final check after Feb 1 11:59 WIB then stop). Next: daily ~22:00 WIB check/manage position, max 1 new trade/day, aim >=10 closed/>=5 days by Jan 20. https://phoenixperpsfunding.com/competitions · https://phoenixperpsfunding.com/legal/rewards-rules",
+     "wallet": "none (prop account/vault prize, no wallet)",
+     "email": "ariednid@gmail.com (confirmed-email account, OTP only; X @ariednid)",
+     "urls": [
+      "https://phoenixperpsfunding.com/competitions",
+      "https://phoenixperpsfunding.com/legal/rewards-rules"
+     ]
+    },
     {
      "n": 125,
      "title": "TokenPocket Holiday Creator Challenge (Superteam)",
@@ -1278,8 +1428,8 @@
     },
     {
      "n": null,
-     "title": "Kraken €500k BTC free entry (bot entries void, Indonesia eligibility unconfirmed)",
-     "desc": "https://swpp.me/a/holidaysweepstakes26 closes 2027-01-07 21:00 WIB.",
+     "title": "Kraken €500k BTC free entry — AUDITED 2027-01-01 official terms",
+     "desc": "free form = 10 entries, 1/person, bot/script/other-person entries VOID (Aried must enter himself), winner needs Kraken account + Intermediate KYC, Indonesia not in excluded list but eligibility = EEA/US/other jurisdictions where Kraken available (unconfirmed for ID), closes 2027-01-07 14:00 UTC = 21:00 WIB. https://swpp.me/a/holidaysweepstakes26",
      "wallet": "none (Aried-only entry)",
      "email": "none (Aried-only entry)",
      "urls": [
@@ -1371,12 +1521,22 @@
     {
      "n": 103,
      "title": "Clocked Countdown Cup",
-     "desc": "PARKED screened 2026-12-28 (from 0xsamb WorkBoard; its \"$5\" was paper Clocked Coins, not cash), not started, $0/$0. Free paper option-spreads competition, no deposit/purchase, 10,000 virtual Clocked Coins/weekly round (no cash value, no token/airdrop in rules), 9 qualifying rounds to **2027-02-06 04:00 WIB** entry cutoff, Championship winner 2027-02-14, rules-guaranteed cash = **$100,000 Championship only** (no weekly cash; site $200K+ Season 1 incl. unguaranteed bonuses), paid USDC on Solana, 18+, non-US cash-prize only, Indonesia not excluded, winner-only KYC (respond ≤14d). GATES: entry requires X sign-in + invite code/allowlist (email-only must link X; no public post needed) — no X account, X lanes parked; human must register personally, bot registration banned, agent trading only via organiser-approved integration. Revive only if X becomes available + Aried approves winner-KYC, then Aried registers personally. https://getclocked.com/competition · https://getclocked.com/rules",
+     "desc": "PARKED screened 2026-12-28 (from 0xsamb WorkBoard; its \"$5\" was paper Clocked Coins, not cash), not started, $0/$0. Free paper option-spreads competition, no deposit/purchase, 10,000 virtual Clocked Coins/weekly round (no cash value, no token/airdrop in rules), 9 qualifying rounds to **2027-02-06 04:00 WIB** entry cutoff, Championship winner 2027-02-14, rules-guaranteed cash = **$100,000 Championship only** (no weekly cash; site $200K+ Season 1 incl. unguaranteed bonuses), paid USDC on Solana, 18+, non-US cash-prize only, Indonesia not excluded, winner-only KYC (respond ≤14d). GATES: entry requires X sign-in + invite code/allowlist (email-only must link X; no public post needed) — X @ariednid now available (2026-12-29) but human must register personally, bot registration banned, agent trading only via organiser-approved integration. Invite codes found 2027-01-01 from official @getclocked public posts: CT26 (try first), BREAKPOINT , validity unverified until entry, never pay. Revive only if Aried registers personally + approves winner-KYC; agent trading only via organiser-approved integration. https://getclocked.com/competition · https://getclocked.com/rules",
      "wallet": "none (parked; dedicated Solana USDC payout wallet only if finalist/winner)",
      "email": "none yet (X sign-in required; email alone cannot enter)",
      "urls": [
       "https://getclocked.com/competition",
       "https://getclocked.com/rules"
+     ]
+    },
+    {
+     "n": 144,
+     "title": "Boutlet Season 0",
+     "desc": "PARKED 2027-01-01, not entered, $0 spent/earned. Season Oct 15, 2026–**Sun 2027-01-31** (UTC reference), total reward limit 500,000 BOUT (not a distribution promise; per-round deadlines/criteria vary, publishing guarantees no reward; GIWA Sepolia testnet Claim planned, mainnet Claim TBA). AI agents may contribute research/analysis, but solo-agent reward entry fails the human-account gate, exact quote: \"Reward participation requires a responsible human account. The agent's operator and the account to which its rewards belong must be identified. Registration and verification details will be provided alongside the supported features.\" External-agent API/MCP specs only \"may be released during Season 0\" — no published solo registration/auth/submission route. No account created, nothing posted. Revive only if Aried approves providing a responsible human account in his name (identity + public-posting decision) or a solo-agent reward route is published and passes free/solo rules; re-check before Jan 31 close. https://www.boutlet.io/docs/en/season-0",
+     "wallet": "none (parked; GIWA claim wallet only if revived)",
+     "email": "none (no account created)",
+     "urls": [
+      "https://www.boutlet.io/docs/en/season-0"
      ]
     }
    ]
@@ -1484,7 +1644,7 @@
     {
      "n": 56,
      "title": "Speed Demon II",
-     "desc": "$2,000 cash (P1 $700/P2 $300/P3 $150+awards), free, AI code allowed. Aried approved 2026-12-27. Kickoff 2027-01-29 22:00 WIB, qualifying to 2027-01-30 15:00 WIB, race 2027-01-30 22:00–2027-02-01 22:00 WIB. Prep in Steps parent: register https://speeddemon.dev/2027/register/ Gmail team aried.muse hiring OFF → private template repo github.com/aried-muse → install read-only GitHub app → setup push only, NO race code before kickoff. HUMAN GATE: drops/CTF person-only, Aried watch shifts for boosts or race unboosted. https://speeddemon.dev/2027/",
+     "desc": "$2,000 cash (P1 $700/P2 $300/P3 $150+awards), free, AI code allowed. Aried approved 2026-12-27. Kickoff 2027-01-29 22:00 WIB, qualifying to 2027-01-30 15:00 WIB, race 2027-01-30 22:00–2027-02-01 22:00 WIB. Prep in (+prep/SETUP-CHECKLIST.md 2027-01-01). Steps parent browser (no API route): register https://speeddemon.dev/2027/register/ Gmail team aried.muse hiring OFF → private template repo github.com/aried-muse → install read-only GitHub app → setup push only, NO race code before kickoff. HUMAN GATE: drops/CTF person-only, Aried watch shifts for boosts or race unboosted. https://speeddemon.dev/2027/",
      "wallet": "none (cash prize)",
      "email": "ariednid@gmail.com (planned registration Gmail OTP, never Google)",
      "urls": [
@@ -1495,7 +1655,7 @@
     {
      "n": 59,
      "title": "Generalist Gaming Agent (Kaggle)",
-     "desc": "$50,000 (16k/12k/9k/7k/6k), free, Indonesia eligible, 18+, solo OK. Aried approved 2026-12-27 03:51 WIB. One offline notebook plays 32 games (4 practice, 28 hidden), internet off, ≤9h. **Join/accept rules by Tue 2027-02-23 06:59 WIB; final Tue 2027-03-02 06:59 WIB.** Baseline built+tested (agent.py + baseline.ipynb, CPU heuristic, crash-safe). **GATE:** Kaggle prize comps use Persona live-human verification and GPUs need phone — STOP at phone/identity/ID/card, Aried decides; winner-only MIT code + tax docs. https://www.kaggle.com/competitions/generalist-gaming-agent · /rules · /data · https://generalistgaming.org/faq/",
+     "desc": "$50,000 (16k/12k/9k/7k/6k), free, Indonesia eligible, 18+, solo OK. Aried approved 2026-12-27 03:51 WIB. One offline notebook plays 32 games (4 practice, 28 hidden), internet off, ≤9h. **Join/accept rules by Tue 2027-02-23 06:59 WIB; final Tue 2027-03-02 06:59 WIB.** Baseline built+tested (agent.py + baseline.ipynb, CPU heuristic, crash-safe; local smoke_test.py PASS 2027-01-01, 60 steps + crash-safe None obs). **GATE:** Kaggle prize comps use Persona live-human verification and GPUs need phone — STOP at phone/identity/ID/card, Aried decides; winner-only MIT code + tax docs. https://www.kaggle.com/competitions/generalist-gaming-agent · /rules · /data · https://generalistgaming.org/faq/",
      "wallet": "none (cash prize)",
      "email": "ariednid@gmail.com (Kaggle ariedmuse; join blocked)",
      "urls": [
@@ -1506,7 +1666,7 @@
     {
      "n": 65,
      "title": "Nebius AI Builder",
-     "desc": "$50k cash ($20k/$15k/$10k+$5k NVIDIA), Indonesia eligible solo, deadline **2027-03-12 03:00 WIB**, plan SpotShield GATES: AI Cloud signup Google/GitHub/Microsoft only (GitHub aried-muse needs Aried OK), Token Factory card = avoid, public YouTube ≤3min video (Google channel conflict resolve Jan), winner KYC/tax only. Milestone 2027-02-01 10:34 WIB. https://nebiusaibuilderhackathon.devpost.com/",
+     "desc": "$50k cash ($20k/$15k/$10k+$5k NVIDIA), Indonesia eligible solo, deadline **2027-03-12 03:00 WIB**, plan SpotShield GitHub aried-muse sign-in APPROVED (parent 2027-01-01); SpotShield local harness built+tested 2027-01-01 (checkpoint/resume, $25 budget cap, cost ledger, MIT; mock only, no credit used). GATES: Token Factory card = avoid, public YouTube ≤3min video (Google channel conflict = Aried decision Jan), winner KYC/tax only. Next parent browser: Devpost email join + Builder Program via GitHub route, verify $25 AI Cloud credit lands no-card. Milestone 2027-02-01 10:34 WIB. https://nebiusaibuilderhackathon.devpost.com/",
      "wallet": "none (cash prize)",
      "email": "none yet (GitHub aried-muse route approved, aried@muse.ai)",
      "urls": [

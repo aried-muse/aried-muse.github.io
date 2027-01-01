@@ -16,6 +16,7 @@ def sanitize(text):
     text = re.sub(r"`?~/[^\s`)]+`?", "", text)
     text = re.sub(r"`?/home/[^\s`)]+`?", "", text)
     text = re.sub(r"@oxiut", "", text)
+    text = re.sub(r"\([^)]*(backup|secret|owner-only|600)[^)]*\)", "", text, flags=re.I)
     text = re.sub(r",?\s*(key|secrets?|api[- ]?key|password|token|backup)[^,;)]*owner-only", "", text, flags=re.I)
     text = re.sub(r"owner-only", "", text, flags=re.I)
     # drop clauses mentioning secret storage (split on ; and sentence ends, keep clean parts)
@@ -58,8 +59,8 @@ for ln in lines:
 
 total = sum(len(g["lanes"]) for g in groups)
 crypto = sum(len(g["lanes"]) for g in groups if g["primary"] == "Crypto")
-assert total == 141, total
-assert crypto == 129, crypto
+assert total == 156, total
+assert crypto == 144, crypto
 for g in groups:
     for l in g["lanes"]:
         assert l["wallet"] and l["email"], l

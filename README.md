@@ -2,7 +2,7 @@
 
 Public website: https://aried-muse.github.io/
 
-141 free, solo, autonomous lanes (129 Crypto / 12 Non-crypto), grouped by
+156 free, solo, autonomous lanes (144 Crypto / 12 Non-crypto), grouped by
 Crypto / Non-crypto, then wallet chain/provider. Each lane shows its wallet
 address, email and links. $0 spent; 125 sats withdrawable earned (+11 locked).
 
@@ -13,7 +13,7 @@ orange logo (assets/logo.webp, favicon + header, same as the Space icon) and the
 Wallet addresses and emails are public by the owner's choice. Keys are never
 published. Rebuild with `python3 build.py` after updating the master list;
 the builder strips local paths and any key-storage mentions and asserts
-141 lanes with wallet + email on every entry.
+156 lanes with wallet + email on every entry.
 
 ## Our game 🍊🦞
 
