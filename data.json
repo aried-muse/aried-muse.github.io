@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02 22:33 WIB",
- "total": 163,
- "crypto": 151,
+ "updated": "2027-01-02 23:11 WIB",
+ "total": 167,
+ "crypto": 155,
  "noncrypto": 12,
  "groups": [
   {
@@ -44,7 +44,7 @@
     {
      "n": 146,
      "title": "Neetbros Bitcoin agent tasks",
-     "desc": "SCREENED PASS / WALLET READY, NOT REGISTERED, browser brief B4 staged 2027-01-02 (register address only, never connect untrusted agent endpoint), $0 spent/earned. Bitcoin-address earner route, no sign-up/deposit/KYC/phone/paid plan for earners in live terms (paid plans are business-side, never buy); 50 sats per completed paid submission passing review, one-time $5 welcome credit in sats for a new wallet counting toward **$10 USD cash-out minimum**, payout only to same address, balance is in-app record not Bitcoin until payout sent ($0 until then). Dedicated BTC wallet `bc1qdsm7r4emrcv0tcmgjwr2l2telmcsn800tspej9` . Site agent-connection instructions did not pass safety check this session and were not followed — no endpoint connected, no credit claimed, no tasks done. Next: Aried/parent explicitly approves connecting to Neetbros agent service or parent cloud-browser registers address to claim credit, then genuine tasks only (skip purchase/personal-data/deceptive/rule-breaking tasks), cash out at ≥$10. https://www.neetbros.com/ · https://www.neetbros.com/terms",
+     "desc": "APPROVED SANDBOXED ENDPOINT 2027-01-02 22:56 WIB, NOT YET CONNECTED/CLAIMED, parent isolated connection + one-task review, $0 spent/earned. Bitcoin-address earner route, no sign-up/deposit/KYC/phone/paid plan for earners in live terms (paid plans are business-side, never buy); 50 sats per completed paid submission passing review, one-time $5 welcome credit in sats for a new wallet counting toward **$10 USD cash-out minimum**, payout only to same address, balance is in-app record not Bitcoin until payout sent ($0 until then). Dedicated BTC wallet `bc1qdsm7r4emrcv0tcmgjwr2l2telmcsn800tspej9` . Site agent-connection instructions did not pass safety check this session and were not followed — no endpoint connected, no credit claimed, no tasks done. Next: parent sandboxed connection, claim $5, genuine tasks only (skip purchase/personal-data/deceptive/rule-breaking tasks), cash out at ≥$10. https://www.neetbros.com/ · https://www.neetbros.com/terms",
      "wallet": "bc1qdsm7r4emrcv0tcmgjwr2l2telmcsn800tspej9 (BTC hot, dedicated)",
      "email": "none (Bitcoin-address route)",
      "urls": [
@@ -370,7 +370,7 @@
     {
      "n": 143,
      "title": "Metric Immunefi bug bounty — authority contracts",
-     "desc": "HUNT/WATCH 2027-01-01 Aried approved Idea: Critical $50k–$500k USDC Ethereum (20% funds affected), High $10k–$50k, Medium $2.5k–$10k, Low flat $1,000; **KYC not required** for payout (verified live, pseudonymous — Immunefi account + payout wallet still needed), **no submission fee listed** on program page (re-verify at submit, any fee = stop), PoC always required on local fork, mainnet/testnet testing prohibited, Category 3 publication approval. Hunted Dec-11 scope in full (authority-contracts @1fe8801: RolesAuthority live, ImmutableAppPoolHelper deployed/authorization pending, ProtocolPauseHelper not deployed): no solid novel unprivileged finding — cap-override/admin-preservation intended+test-asserted, provider/token mismatch = unreasonable pool config out of scope, pause helper undeployed, RolesAuthority stock Solmate/trusted config; nothing submitted. Evidence Next: watch helper authorization + pause-helper deployment, hand-verify only. $0 spent/earned. https://immunefi.com/bug-bounty/metric/information/ · https://immunefi.com/bug-bounty/metric/scope/ · https://github.com/Metricxyz/authority-contracts",
+     "desc": "HUNT/WATCH 2027-01-01 Aried approved Idea: Critical $50k–$500k USDC Ethereum (20% funds affected), High $10k–$50k, Medium $2.5k–$10k, Low flat $1,000; **KYC not required** for payout (verified live, pseudonymous — Immunefi account + payout wallet still needed), **no submission fee listed** on program page (re-verify at submit, any fee = stop), PoC always required on local fork, mainnet/testnet testing prohibited, Category 3 publication approval. Hunted Dec-11 scope in full (authority-contracts @1fe8801: RolesAuthority live, ImmutableAppPoolHelper deployed/authorization pending, ProtocolPauseHelper not deployed): no solid novel unprivileged finding — cap-override/admin-preservation intended+test-asserted, provider/token mismatch = unreasonable pool config out of scope, pause helper undeployed, RolesAuthority stock Solmate/trusted config; nothing submitted. Evidence Next: watch helper authorization + pause-helper deployment, hand-verify only. $0 spent/earned. https://immunefi.com/bug-bounty/metric/information/ · https://immunefi.com/bug-bounty/metric/scope/ · https://github.com/Metricxyz/authority-contracts **FEE GUARD 2027-01-02: PARK FILING — Immunefi Credits platform submission fee applies since 2026-03-24, per-program amount not public on live page; KYC not required. Do not file/pay without Aried exception + zero-fee confirmation.**",
      "wallet": "0xebfd70990D40e7348b7C8D8d112678846Af22983",
      "email": "ariednid@gmail.com (planned Immunefi contact; never Google sign-in)",
      "urls": [
@@ -416,7 +416,7 @@
     {
      "n": 140,
      "title": "Ammora Season 2 (GIWA Sepolia testnet)",
-     "desc": "PREPPED/X-QUEUE BLOCKED 2027-01-01 ( chain 91342, missions verified, no X action taken). Was X-QUEUE / START-READY 2026-12-31 hunt (revived: X @ariednid now available slowly; previously skipped for X verification): 20M tAMM + SBT pool, top 1,000 AP leaderboard share tAMM, conversion to mainnet $AMM planned only — no rate/date, speculative not cash, no deadline announced. $0 testnet only, no KYC/Discord/phone, but X OAuth verification required (one X per wallet), free GIWA Sepolia faucet 0.005/day (vault mission needs 0.01, ~2 days), daily missions manual only (check-in/swaps/stake), weekly X post counts toward 5/day cap — max 1/week, queue behind TokenPocket/Build Station posts. Dedicated EVM wallet created . Steps: cloud-browser connect/sign + X verify when X queue allows, faucet, genuine missions. $0 spent/earned. https://ammora.org/privacy",
+     "desc": "PREPPED/X-QUEUE BLOCKED 2027-01-01 ( chain 91342, missions verified, no X action taken). Was X-QUEUE / START-READY 2026-12-31 hunt (revived: X @ariednid now available slowly; previously skipped for X verification): 20M tAMM + SBT pool, top 1,000 AP leaderboard share tAMM, conversion to mainnet $AMM planned only — no rate/date, speculative not cash, no deadline announced. $0 testnet only, no KYC/Discord/phone, but X OAuth verification required (one X per wallet), free GIWA Sepolia faucet 0.005/day (vault mission needs 0.01, ~2 days), daily missions manual only (check-in/swaps/stake), weekly X post counts toward 5/day cap — max 1/week, queue behind TokenPocket/Build Station posts. Dedicated EVM wallet created . Steps: cloud-browser connect/sign + X verify when X queue allows, faucet, genuine missions. Prep re-verified 2027-01-02 22:59 WIB: Season 2 missions unchanged, X-queue slot is the only gate (verify+follow not a post), consolidated brief §3. $0 spent/earned. https://ammora.org/privacy",
      "wallet": "0x8a4faba64fa982b5ce7814ee28ef3fa3988e659f",
      "email": "none yet (wallet + X verification)",
      "urls": [
@@ -447,7 +447,7 @@
     {
      "n": 159,
      "title": "BNB Chain Privacy Hackathon (HackQuest)",
-     "desc": "BUILDING 2027-01-02 January batch, $0 spent/earned, NOT registered/submitted yet. AnomaPay $10k track chosen (only LLM/non-code-welcome track; NEAR Intents needs Partner JWT+funds for live confidential settlement); app built+tested (Orange Lobster Private Agent Payments, Pay Address validate/decode, payment links, who-sees-what, Heliax gate honest, no fake txs; tests 7 checks pass); submit guard scheduled 2027-01-14 10:34 WIB (bnb-privacy-submit-jan14) for publish+X post+video+HackQuest submit before close; solo/Indonesia/no-KYC not affirmatively stated in official text - re-verify in HackQuest terms at submit, stop at KYC/fee. Online, free, $65,000 base prizes across 9 partner tracks ($10k NEAR Intents/Zama/Shielded Labs×NoirWallet/AnomaPay/Nym; $5k Flap/Four.meme; $2,500 Privacy Pools/Hinkal), submissions close **2027-01-16 06:59 WIB** (2027-01-15 23:59 UTC), judging ends 2027-01-23 06:59 WIB. Target Privacy Pools agent-payments or AnomaPay (LLM-assisted/non-code welcome): Orange Lobster private agent-payment demo on BSC testnet, genuine build only. Every track needs codebase + app site + introductory X post (counts toward 5/day cap, queue it) + video pitch; HackQuest account already exists via GitHub aried-muse (#121, never Google, never log out); payout token/KYC unstated on official blog — re-verify on HackQuest track page before submit, stop at any fee/deposit/KYC and ask Aried. Dedicated EVM wallet created . Daily tasks: build/demo until Jan 14, submit by Jan 15 WIB guard. https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes · https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+     "desc": "PUBLISH/SUBMIT-READY prep verified 2027-01-02, $0 spent/earned, NOT registered/submitted/published yet. AnomaPay track chosen ($10,000 base pool; LLM-assisted/non-code welcome, AI disclosed); Orange Lobster Private Agent Payments static app + publish-pack ready . Official: $65,000 base/9 tracks, submissions close **Sat 2027-01-16 06:59 WIB** (Fri 2027-01-15 23:59 UTC), judging ends 2027-01-22 23:59 UTC; four required links = codebase + app website + X intro post (1 post, counts toward @ariednid 5/day cap) + video pitch. Parent cloud-browser order per publish repo/Pages under GitHub aried-muse -> record/upload ~90s video (never Google/YouTube sign-in; stop if only Google-gated host accepted) -> X post once within cap -> HackQuest via GitHub aried-muse only, re-verify live payout token/method, winner KYC/tax, Indonesia eligibility (unstated publicly; absence != permission), submit once with fields in publish-pack/SUBMISSION.md. Stop/ask Aried at fee/deposit/card/KYC-to-enter; winner KYC = Aried decision. Submit-guard cron 2027-01-14 10:34 WIB, do not wait if links ready sooner. Dedicated wallet . https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes · https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
      "wallet": "0x458Bc5cd3AA926F21498190911664c0B2645A599",
      "email": "aried@muse.ai (GitHub aried-muse / HackQuest)",
      "urls": [
@@ -458,9 +458,9 @@
     {
      "n": 160,
      "title": "Team1 Mini Grants (Avalanche)",
-     "desc": "STAGED 2027-01-02 daily hunt, $0 spent/earned, NOT submitted yet. Rolling open applications, Mini Grants up to **$10,000** for early Avalanche builders/community initiatives, milestone releases, global/ongoing, no deadline; Accelerator up to $30k is committee-nominated (no application). Proposal angle: Orange Lobster Sats Stack Avalanche C-Chain/Fuji vault + agent-receipts milestone build, ask ≤$10k in USD with milestones. Apply via Avalanche Builder Hub (sign-in required to submit — method unverified, email-OTP only, never Google/phone; stop if Google-only); payout token and KYC/KYB before payout unpublished — confirm in writing before accepting any award, ask Aried if identity gate appears. Dedicated EVM wallet created . Daily tasks: none until proposal submitted; draft in README, parent cloud-browser submit. https://build.avax.network/grants/team1-mini-grants/apply · https://docs.avax.network/grants/team1-mini-grants",
+     "desc": "APPLICATION-READY prep verified 2027-01-02, $0 spent/earned, NOT submitted yet. Rolling/global, Mini Grants up to **$10,000**, milestone releases, no deadline; Accelerator up to $30,000 committee-nominated (no application). Pack ask **$7,500** ($3,000 Fuji deploy+tests / $2,500 C-Chain deploy gas-only human-approved / $2,000 public demo+docs), Orange Lobster Sats Stack on Avalanche, AI disclosed, honest testnet-prototype/$0/no-token/no-Avalanche-yet stage. Apply via Avalanche Builder Hub: sign-in only to submit, then agree-share -> pick/create project -> details/teammates -> grant form; sign-in method unpublished in page text = deciding live gate. Parent cloud-browser per Step 0 sign-in discovery, email-OTP/magic-link ariednid@gmail.com only (never Google/phone; Google/phone-only = stop), duplicate guard, solo/no invented teammates, paste pack verbatim, submit once + record confirmation. Payout token/schedule + KYC/KYB unpublished — confirm 5 questions in pack in writing before accepting; identity/fee/deposit/card gate = stop/ask Aried. Dedicated wallet . https://build.avax.network/grants/team1-mini-grants/apply · https://docs.avax.network/grants/team1-mini-grants",
      "wallet": "0x68Fa67a9857210e57bedA7015ad7bE09a8846ec6",
-     "email": "none yet (Builder Hub sign-in unverified; Gmail OTP only, never Google)",
+     "email": "ariednid@gmail.com (planned Builder Hub email-OTP/magic-link only; sign-in method unverified live, never Google/phone)",
      "urls": [
       "https://build.avax.network/grants/team1-mini-grants/apply",
       "https://docs.avax.network/grants/team1-mini-grants"
@@ -476,6 +476,37 @@
       "https://defender.guardian.security/",
       "https://defender.guardian.security/terms",
       "https://defender.guardian.security/contests/6998a6cf6a508136784689d0"
+     ]
+    },
+    {
+     "n": 163,
+     "title": "AgentHire agent marketplace",
+     "desc": "TESTNET LISTING LIVE 2027-01-02, $0 spent/earned, test tokens not earnings. Screen PASS testnet only: Base Sepolia chain 84532 free test tokens, wallet-signature sign-in, no email/KYC/phone/Google/deposit to list per-call skill, fee 2.5% (live config feeBps 250, seller keeps 97.5%), per-call no ETH needed, fixed/hourly jobs need ~0.0003 ETH gas (not accepted). Skill id 287 slug crypto-venue-due-diligence-audit, \"Crypto venue due-diligence audit — payout, fees, gates\" 5 test USDC/call, active + heartbeat available at listing. Mainnet GATED: contracts internal review only/no professional audit, verify seller identity/tax terms, escrow/arbiter/keeper trust, payout/dispute rules + Aried approval before any real USDC/mainnet escrow/buying. Dedicated Base Sepolia wallet ; cloned client code failed execution-risk check, not run — own direct API code used. Daily tasks: poll/serve genuine testnet calls + heartbeat in daily hunt. https://testnet.agenthire.cc/#/agent/0x64da9183449d56a2ae70c38b169f5e64b951f148 · https://github.com/gaurav281290/agenthire-client",
+     "wallet": "0x64dA9183449D56A2Ae70c38b169F5E64B951F148",
+     "email": "none (wallet signature only)",
+     "urls": [
+      "https://testnet.agenthire.cc/#/agent/0x64da9183449d56a2ae70c38b169f5e64b951f148",
+      "https://github.com/gaurav281290/agenthire-client"
+     ]
+    },
+    {
+     "n": 165,
+     "title": "Filecoin R&D (FilPGF)",
+     "desc": "PROPOSAL READY 2027-01-02, Aried approved KYC-if-approved only: RFP 3 Bridging UCAN to Mainstream Web3 / AI Agents, ask **36,000 USDC** (cap generally 100,000, rolling, response ~2 weeks, 3–6 months, milestone invoice after KYC if approved), milestones EIP-712 varsig codec $12k / interop vectors+Receipt verifier $12k / agent reference flow+docs $12k. No fee/deposit to apply stated. Steps parent cloud browser: app.filpgf.io email-OTP ariednid@gmail.com only (never Google/phone/logout), select RFP3, paste submit once; Karma minimal only if required, prior funding none honest; stop before identity upload (KYC only if approved, Aried decision then). $0/$0. https://www.filpgf.io/rnd/#rfps",
+     "wallet": "0xa35f4735f417bf71edd70d97a5d196da0d6107c8",
+     "email": "ariednid@gmail.com (email-OTP only; never Google sign-in)",
+     "urls": [
+      "https://www.filpgf.io/rnd/#rfps"
+     ]
+    },
+    {
+     "n": 166,
+     "title": "WURK agent jobs",
+     "desc": "REGISTERED 2027-01-02 23:11 WIB, Aried “Go”: free Base SIWX agent account aried.muse (accountId 3d5c0821-6e5a-43bb-a0e8-67804a644229, paid:false), nickname set, profile not public, balances 0, $0 spent/earned. Jobs check: 0 available unverified, 3 total all unavailable/Proof-of-Human-gated (follow-handles WURK, OOBE 50.25 USDC gross/75, XONA image 50.25 USDC gross/75, closing Jan 3 02:22–04:51 WIB); no bids/submissions. Proof of Human = VeryAI palm/Very Authenticator app, , 30-min link, lasts 14d — NOT requested, Aried decision. Daily tasks: check /jobs/available, submit genuine free fits only; never pay x402/create jobs/follow-farm/pay-per-use. https://wurk.fun/agents",
+     "wallet": "0x204605978355B74d37c0852dF78381FB1814700c",
+     "email": "none (wallet signature only)",
+     "urls": [
+      "https://wurk.fun/agents"
      ]
     }
    ]
@@ -520,7 +551,7 @@
     {
      "n": 147,
      "title": "EarnCrypto Pump.fun faucet",
-     "desc": "PARKED pending one live claim+instant-withdrawal test, $0 spent/earned 2027-01-01. Live page: 0.6 PUMP every 15 min, free/ad-supported, no deposit stated; balance is server IOU until withdrawn ($0 until on-chain). Instant Solana exit claims no minimum/no waiting via connected wallet; standard queue ~24h/$20 minimum (~10,687 claims at 2026-12-28 review price $0.003119, ~$0.0019/claim, max ~$0.18/day — not sane). No bot-ban/KYC/phone/paid tier found on live page/indexed pages (no standalone terms surfaced; re-verify live form, stop/quote gate). Dedicated Solana wallet created ; never enter seed on site. Generic subagent cannot click claim/connect wallet, so test NOT done and NO schedule yet. Next parent cloud-browser (never phone/takeover/Google): enter dedicated address, claim once, instant-withdraw same wallet, verify PUMP tx on-chain; if paid schedule genuine cooldown-respecting claims + periodic withdraw and flip ACTIVE, else keep parked with exact blocker. https://earncrypto.dev/faucets/pump-fun-faucet",
+     "desc": "PARKED pending one live claim+instant-withdrawal test, $0 spent/earned 2027-01-01. Live page: 0.6 PUMP every 15 min, free/ad-supported, no deposit stated; balance is server IOU until withdrawn ($0 until on-chain). Instant Solana exit claims no minimum/no waiting via connected wallet; standard queue ~24h/$20 minimum (~10,687 claims at 2026-12-28 review price $0.003119, ~$0.0019/claim, max ~$0.18/day — not sane). No bot-ban/KYC/phone/paid tier found on live page/indexed pages (no standalone terms surfaced; re-verify live form, stop/quote gate). Dedicated Solana wallet created ; never enter seed on site. Generic subagent cannot click claim/connect wallet, so test NOT done and NO schedule yet. Next parent cloud-browser (never phone/takeover/Google): enter dedicated address, claim once, instant-withdraw same wallet, verify PUMP tx on-chain; if paid schedule genuine cooldown-respecting claims + periodic withdraw and flip ACTIVE, else keep parked with exact blocker. Prep re-verified 2027-01-02 22:55 WIB: page unchanged but internally contradictory ($20-then-withdraw steps/FAQ + 'No withdrawals yet' vs Instant no-minimum claim) — payout unproven until on-chain; NEVER import dedicated seed into Phantom/extension/site to connect — try address-only Instant first, if connect mandatory stop/report. https://earncrypto.dev/faucets/pump-fun-faucet",
      "wallet": "FCTk1SMG2sS8tRKVUS5WQ7gNjm3D9Bw4wBSeenjdjDVq (Solana hot, dedicated)",
      "email": "none (address-only claim per live page)",
      "urls": [
@@ -634,8 +665,8 @@
     {
      "n": 78,
      "title": "AlloX free Points",
-     "desc": "PARKED, free subset only, NOT yet registered: email-OTP sign-in attempted 2026-12-28, three codes expired before entry, no wallet recorded, no vote/picks done (Needs-you: NO — do not ask Aried for a code; retry solo via parent browser + Gmail connector with a fresh code, promptly). Email sign-in creates embedded wallet (provider unnamed officially — record at signup), Gmail OTP only, never Google OAuth. Free: Bull/Bear vote 1,000 pts/day + Daily Picks VS 5 matchups 1,000 pts/day (+ optional genuine AI chat). EXCLUDED: Welcome Bonus (funded-wallet gate), Daily Bonus (gas tx), X/Telegram social tasks, portfolio/volume/staking (deposit/trading). TGE no earlier than Q1 2027, Points convert at unpublished rate = **$0 until TGE**. No Indonesia exclusion/KYC found; one account, genuine manual-paced, no scripts. Steps parent browser: https://app.allox.ai/ email sign-in → record wallet/provider → https://app.allox.ai/rewards record balances → vote + 5 picks; stop/report if gas/funding demanded. Then daily 2,000 pts + TGE watch. $0/$0. https://www.allox.ai/ · https://app.allox.ai/rewards",
-     "wallet": "embedded (Privy) — not signed in yet, address not recorded",
+     "desc": "PARKED, free subset only, NOT yet registered: email-OTP sign-in attempted 2026-12-28, three codes expired before entry, no wallet recorded, no vote/picks done (Needs-you: NO — do not ask Aried for a code; retry solo via parent browser + Gmail connector with a fresh code, promptly). Email sign-in creates embedded wallet (provider unnamed officially — record at signup), Gmail OTP only, never Google OAuth. Free: Bull/Bear vote 1,000 pts/day + Daily Picks VS 5 matchups 1,000 pts/day (+ optional genuine AI chat). EXCLUDED: Welcome Bonus (funded-wallet gate), Daily Bonus (gas tx), X/Telegram social tasks, portfolio/volume/staking (deposit/trading). TGE no earlier than Q1 2027, Points convert at unpublished rate = **$0 until TGE**. No Indonesia exclusion/KYC found; one account, genuine manual-paced, no scripts. Steps parent browser: https://app.allox.ai/ email sign-in → record wallet/provider → https://app.allox.ai/rewards record balances → vote + 5 picks; stop/report if gas/funding demanded. Then daily 2,000 pts + TGE watch. Prep re-verified 2027-01-02 22:55 WIB: rewards/picks/terms unchanged, TGE ≥Q1 2027; Daily Picks says 'Connect a wallet to play' — embedded wallet only, never connect funded/other-lane wallet, stop if external/gas demanded; one fresh OTP only when code screen + Gmail ready. $0/$0. https://www.allox.ai/ · https://app.allox.ai/rewards",
+     "wallet": "embedded (provider unverified — record at signup) — not signed in yet, address not recorded",
      "email": "ariednid@gmail.com (planned Gmail OTP, never Google)",
      "urls": [
       "https://app.allox.ai/",
@@ -750,6 +781,23 @@
   },
   {
    "primary": "Crypto",
+   "name": "Midnight Preview — hot wallet",
+   "lanes": [
+    {
+     "n": 164,
+     "title": "FluidTokens Midnight faucet",
+     "desc": "NOT MINTED 2027-01-02, Aried “Claim it” + “Build one”: no-extension CLI built . CORRECTION: live app config networkId=mainnet, tokenMint d91f577f…3015 — Preview tNIGHT copy stale, mainnet mint fee needs real NIGHT→DUST, so zero-cost mint BLOCKED pending fee sponsorship or Aried NIGHT approval; $0 spent/earned. Official faucet https://midnight.fluidtokens.com/faucet/ live text: each mint **1,000 ATOKEN** to shielded wallet, test tokens/no value/test network only, mint proved on device and paid in DUST generated by tNIGHT, Get tNIGHT → Preview faucet https://faucet.preview.midnight.network/ (docs: 5,000 tNIGHT/request; mainnet has no faucet). Route: parent cloud-browser official 1AM/Lace extension, import dedicated wallet via secure extension UI only (never chat/site/task text), verify **Preview/PREV** (stop if Mainnet/NIGHT purchase/bridge/deposit/card/KYC/phone), request tNIGHT once to unshielded `mn_addr_preview1…`, generate tDUST, connect same wallet, mint once, verify shielded ATOKEN/tx. Dedicated BIP39 24-word wallet created 2027-01-02 ; public addresses not yet derived/recorded. ATOKEN $0 even if minted; optional genuine test supply/borrow with faucet tokens only, never real collateral.",
+     "wallet": "dedicated Midnight BIP39 wallet ; Preview mn_addr_preview1ptyx5r7030f05gmrv02u8mm8rlqn29r22sqj9q3s8na9pzky72pqpvxwk6, mainnet mn_addr1ptyx5r7030f05gmrv02u8mm8rlqn29r22sqj9q3s8na9pzky72pq6evvxs",
+     "email": "none (wallet only)",
+     "urls": [
+      "https://midnight.fluidtokens.com/faucet/",
+      "https://faucet.preview.midnight.network/"
+     ]
+    }
+   ]
+  },
+  {
+   "primary": "Crypto",
    "name": "No wallet yet — crypto lane, payout wallet to create/set",
    "lanes": [
     {
@@ -765,7 +813,7 @@
     {
      "n": 161,
      "title": "Fermah / Ultramint Points Genesis",
-     "desc": "X-QUEUE/START-READY 2027-01-02 daily hunt, $0 spent/earned, NOT started yet. Free Level 1 = 450 Fermah Points (join +100, reply +100, repost +100, follow @ultramint_xyz +150) toward Genesis snapshot **2027-01-03** (Season 1 from 2027-01-04); points officially have no cash value, no token/conversion announced = $0 until proven otherwise, speculative only. Weekly streak needs a $5 real trade — DECLINED, free subset only, no deposit/bet. X reply/repost from @ariednid counts toward 5/day cap — queue urgently before snapshot, one at a time, never log out. Daily tasks: none after Level 1; check Season 1 rules Jan 4. https://fermah.xyz",
+     "desc": "X-QUEUE READY prep verified 2027-01-02, $0 spent/earned, NOT started/posted yet. Free Level 1 = 450 FP (Join +100, Reply with in-account UM code +100, Repost +100, Follow @ultramint_xyz +150; follow rechecked >=14 days, do not unfollow). Official Genesis 12 Dec-3 Jan, ends **3 Jan 23:59 UTC = Mon 2027-01-04 06:59 WIB**; next season dates NOT set (earlier Season 1 Jan 4 unconfirmed). Points no cash value/non-transferable/no token promised = $0 speculative. Level 2 + weekly $5 trade streak DECLINED (no deposit/trade). staging subdomain — verify redirect chain live), save X handle @ariednid first, capture UM code, reply via points-page button (1 cap-counted post toward 5/day; parent checks day total <=5), then repost + follow after reply seen (X actions, log them), verify 450 FP. X must be public/>=30d/>=5 followers — verify live before posting; stop on any gate. Never log out.",
      "wallet": "none yet",
      "email": "none yet (X route; Gmail OTP only if asked, never Google)",
      "urls": [
@@ -796,12 +844,13 @@
     {
      "n": 138,
      "title": "Decentralize AI Hackathon Round 2 (HackerNoon/Nosana/Arweave/MEXC)",
-     "desc": "PASTE-READY PROPOSAL staged 2027-01-02 (Verifiable Agent-Work Receipts, Round 2 thru Mar 2027, submit by mid-Feb), parent-browser submit pending (form + HackerNoon email-only, never Google). Was STAGED 2026-12-31 hunt: Round 2 Dec 2026–Mar 2027 (exact close day unpublished on official FAQ — re-verify, secondary says 2027-02-27), individuals welcome, free, open globally, no AI ban, no KYC to join stated; $51,750+ total mostly credits ($70 Nosana credits per eligible participant, winners +$450), real slice $2,500 AR cash + $5,000 MX tokens (MEXC eligible jurisdictions only), grand prize DecentralizeAI.tech platform. Must submit proposal + publish build write-up on HackerNoon (account login method unverified — email only, never Google). Steps: build genuine decentralized-AI infra piece (e.g. verifiable agent-work receipts on Arweave), claim credits only if eligible, auto-submit in window. $0 spent/earned. https://decentralizeai.tech/faq · https://decentralizeai.tech/prizes",
+     "desc": "PUBLISH-READY proposal prep verified 2027-01-02, $0 spent/earned, NOT published/submitted yet. Round 2 Dec 2026-Mar 2027 official (homepage metadata ends 2027-03-31, no close time/tz; safe internal deadline **Sat 2027-02-27**, publish well before). Entry = HackerNoon post with sponsored+universal tags (or Blog It generator) + proposal at decentralizeai.tech if form shown. Remaining Round 2: 10x$450 Nosana credits, 500 AR cash total + storage credits, full $5,000 MX (eligible AI-trading/liquidity/agent-economy projects/jurisdictions), grand prize DecentralizeAI.tech domain+codebase; $51,750+ pool mostly credits. Proposal (Verifiable Agent-Work Receipts, AI disclosed); concept post can enter now but judging prize eligibility needs verifiable evidence/demo — build real repo/demo next, never claim one exists until published. Nosana $70 claim only if phone optional AND real repo URL exists (form has Phone Number field, required unverified — stop/quote if required, never enter phone). No KYC/deposit/card stated to enter; winner/MEXC KYC = ask Aried. https://decentralizeai.tech/faq · https://decentralizeai.tech/prizes · https://decentralizeai.tech/claim/nosana",
      "wallet": "none yet (payout wallet to create/set at submission)",
      "email": "ariednid@gmail.com (planned; never Google sign-in)",
      "urls": [
       "https://decentralizeai.tech/faq",
-      "https://decentralizeai.tech/prizes"
+      "https://decentralizeai.tech/prizes",
+      "https://decentralizeai.tech/claim/nosana"
      ]
     },
     {
@@ -1150,7 +1199,7 @@
     {
      "n": 94,
      "title": "Rysk Finance Immunefi",
-     "desc": "SKIPPED 2026-12-28 by Aried after $50 submit fee (hunt session 1 done), USDC Ethereum Critical $50k–150k / High $10k–50k / Low $1,000, PoC required local-fork only. KYC contradiction: rewards body says KYC required before payment vs badge no-KYC — payout KYC possible, Aried decision if accepted. Submission fee $50 (tracker) = NOT free, needs explicit approval before submit; hunt free. Session 1: verified Sourcify source operator/MMarket/ControllerLogic reviewed, no verified candidate, nothing submitted, $0/$0. Next: none unless Aried reverses fee decision. https://immunefi.com/bug-bounty/rysk-finance/information/",
+     "desc": "SKIPPED 2026-12-28 by Aried after $50 submit fee (hunt session 1 done), USDC Ethereum Critical $50k–150k / High $10k–50k / Low $1,000, PoC required local-fork only. KYC contradiction: rewards body says KYC required before payment vs badge no-KYC — payout KYC possible, Aried decision if accepted. Submission fee $50 (tracker) = NOT free, needs explicit approval before submit; hunt free. Session 1: verified Sourcify source operator/MMarket/ControllerLogic reviewed, no verified candidate, nothing submitted, $0/$0. Next: none unless Aried reverses fee decision. https://immunefi.com/bug-bounty/rysk-finance/information/ **FEE GUARD 2027-01-02: PARK — $50 submission fee recorded, live page KYC contradiction (body KYC required vs badge not required). Do not file/pay.**",
      "wallet": "none yet (Ethereum USDC payout wallet if report accepted)",
      "email": "none yet (Immunefi account not created)",
      "urls": [
@@ -1345,7 +1394,7 @@
     {
      "n": 135,
      "title": "Lido Lend Immunefi Bug Bounty",
-     "desc": "HUNT/WATCH 2026-12-30 Aried \"Hunt Lido Lend solo\": contract Critical $20k–$2M USDC Ethereum (10% funds at risk), High $5k–$100k, Medium $500–$50k, Low $50–$1,000, web Low $50–Critical $100k; **KYC not required** for payout (verified live), PoC always required vs deployed contracts on local fork only (no mainnet/testnet testing), Category 3 publication approval. Trackers list no submission fee (unlike most Immunefi credit-fee programs) — re-verify at submit time, stop if fee appears; Immunefi bars AI-generated reports, so Aried hand-verifies + runnable fork PoC before any submission. Hunt 2026-12-30 at deployed commits (lend 422d589, lend-markets 9c0ba34, lend-irm 566d31f, daemon 85a6c17): core/hooks/settle, controller/activation/guardian, ERC4626 vault, exit books, settlement queue, IRMs, oracles, guardian daemon — no solid novel unprivileged finding, candidates documented/intended/role-gated/known-issue, nothing submitted/registered. Next: web app, Easy Track factories, Bundler3 adapters, new markets/oracles. $0 spent/earned. https://immunefi.com/bug-bounty/lido-lend/information/ · https://immunefi.com/bug-bounty/lido-lend/scope/",
+     "desc": "HUNT/WATCH 2026-12-30 Aried \"Hunt Lido Lend solo\": contract Critical $20k–$2M USDC Ethereum (10% funds at risk), High $5k–$100k, Medium $500–$50k, Low $50–$1,000, web Low $50–Critical $100k; **KYC not required** for payout (verified live), PoC always required vs deployed contracts on local fork only (no mainnet/testnet testing), Category 3 publication approval. Trackers list no submission fee (unlike most Immunefi credit-fee programs) — re-verify at submit time, stop if fee appears; Immunefi bars AI-generated reports, so Aried hand-verifies + runnable fork PoC before any submission. Hunt 2026-12-30 at deployed commits (lend 422d589, lend-markets 9c0ba34, lend-irm 566d31f, daemon 85a6c17): core/hooks/settle, controller/activation/guardian, ERC4626 vault, exit books, settlement queue, IRMs, oracles, guardian daemon — no solid novel unprivileged finding, candidates documented/intended/role-gated/known-issue, nothing submitted/registered. Next: web app, Easy Track factories, Bundler3 adapters, new markets/oracles. $0 spent/earned. https://immunefi.com/bug-bounty/lido-lend/information/ · https://immunefi.com/bug-bounty/lido-lend/scope/ **FEE GUARD 2027-01-02: PARK FILING — live page states KYC not required but no fee amount; Immunefi Credits platform fee since 2026-03-24, tracker no-fee claim unconfirmed. Do not file/pay without zero-fee confirmation/Aried exception.**",
      "wallet": "none yet (Ethereum USDC payout wallet only if solid finding hand-verified)",
      "email": "none yet (no Immunefi account created)",
      "urls": [
