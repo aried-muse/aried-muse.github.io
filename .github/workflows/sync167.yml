@@ -1,0 +1,32 @@
+name: sync167
+on:
+  push:
+    paths:
+      - '.github/workflows/sync167.yml'
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip sync167
+        run: |
+          set -e
+          rm -rf /tmp/sync167 && mkdir -p /tmp/sync167
+          unzip -q aried-muse-github-io-sync167.zip -d /tmp/sync167
+          if [ -d /tmp/sync167/aried-muse-github-io-sync167 ]; then SRC=/tmp/sync167/aried-muse-github-io-sync167; else SRC=/tmp/sync167; fi
+          echo "SRC=$SRC"
+          ls -la "$SRC"
+          cp -a "$SRC"/. .
+          rm -f aried-muse-github-io-sync167.zip
+          rm -f .github/workflows/sync167.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Sync 167 lanes" || echo "nothing to commit"
+          git push
