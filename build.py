@@ -59,15 +59,15 @@ for ln in lines:
 
 total = sum(len(g["lanes"]) for g in groups)
 crypto = sum(len(g["lanes"]) for g in groups if g["primary"] == "Crypto")
-assert total == 156, total
-assert crypto == 144, crypto
+assert total == 163, total
+assert crypto == 151, crypto
 for g in groups:
     for l in g["lanes"]:
         assert l["wallet"] and l["email"], l
         blob = json.dumps(l)
         assert "~/" not in blob and "/home/" not in blob and not BAD.search(blob), l
 
-updated_m = re.search(r"Updated: ([0-9-]+ [0-9:]+ WIB)", SRC.read_text())
+updated_m = re.search(r"Updated: ([0-9-]+(?: [0-9:]+)? WIB)", SRC.read_text())
 data = {"updated": updated_m.group(1) if updated_m else "2026-12-29 07:11 WIB", "total": total, "crypto": crypto,
         "noncrypto": total - crypto, "groups": groups}
 (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
